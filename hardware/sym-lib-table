@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "pcie_mod")(type "KiCad")(uri "${KIPRJMOD}/pcie_mod.kicad_sym")(options "")(descr ""))
+  (lib (name "Nvidia_SXM2")(type "KiCad")(uri "${KIPRJMOD}/Nvidia_SXM2.kicad_sym")(options "")(descr ""))
+)
