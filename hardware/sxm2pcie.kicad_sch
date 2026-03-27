@@ -98,26 +98,7 @@
 					)
 				)
 			)
-			(symbol "Card_PCIe_x16_1_1"
-				(rectangle
-					(start -15.24 0)
-					(end 15.24 -34.29)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(text "PCIe Device\nPower/optbus"
-					(at 0.254 -26.416 0)
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
+			(symbol "Card_PCIe_x16_1_0"
 				(pin passive inverted
 					(at -19.05 -19.05 0)
 					(length 3.81)
@@ -136,10 +117,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at 19.05 -13.97 180)
 					(length 3.81)
-					(name "JTAG2"
+					(name "TCK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -154,10 +135,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at 19.05 -16.51 180)
 					(length 3.81)
-					(name "JTAG3"
+					(name "TDI"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -172,10 +153,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin input line
 					(at 19.05 -19.05 180)
 					(length 3.81)
-					(name "JTAG4"
+					(name "TDO"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -190,10 +171,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at 19.05 -21.59 180)
 					(length 3.81)
-					(name "JTAG5"
+					(name "TMS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -262,10 +243,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin output line
 					(at 19.05 -11.43 180)
 					(length 3.81)
-					(name "JTAG1"
+					(name "~{TRST}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -371,10 +352,10 @@
 					)
 				)
 			)
-			(symbol "Card_PCIe_x16_2_1"
+			(symbol "Card_PCIe_x16_1_1"
 				(rectangle
-					(start -11.43 0)
-					(end 11.43 -109.22)
+					(start -15.24 0)
+					(end 15.24 -34.29)
 					(stroke
 						(width 0)
 						(type solid)
@@ -383,14 +364,16 @@
 						(type background)
 					)
 				)
-				(text "PCIe Device\nx16 / 1"
-					(at 0.254 -101.854 0)
+				(text "PCIe Device\nPower/optbus"
+					(at 0.254 -26.416 0)
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
+			)
+			(symbol "Card_PCIe_x16_2_0"
 				(pin output clock
 					(at 15.24 -3.81 180)
 					(length 3.81)
@@ -412,7 +395,7 @@
 				(pin output inverted_clock
 					(at 15.24 -6.35 180)
 					(length 3.81)
-					(name "REFCLK-"
+					(name "~{REFCLK-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -430,7 +413,7 @@
 				(pin input line
 					(at 15.24 -10.16 180)
 					(length 3.81)
-					(name "PERp0"
+					(name "HR0+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -445,10 +428,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -12.7 180)
 					(length 3.81)
-					(name "PERn0"
+					(name "~{HR0-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -466,7 +449,6 @@
 				(pin no_connect line
 					(at -15.24 -90.17 0)
 					(length 3.81)
-					(hide yes)
 					(name "RSVD"
 						(effects
 							(font
@@ -485,7 +467,7 @@
 				(pin input line
 					(at 15.24 -21.59 180)
 					(length 3.81)
-					(name "PERp1"
+					(name "HR1+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -500,10 +482,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -24.13 180)
 					(length 3.81)
-					(name "PERn1"
+					(name "~{HR1-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -521,7 +503,7 @@
 				(pin input line
 					(at 15.24 -33.02 180)
 					(length 3.81)
-					(name "PERp2"
+					(name "HR2+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -536,10 +518,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -35.56 180)
 					(length 3.81)
-					(name "PERn2"
+					(name "~{HR2-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -557,7 +539,7 @@
 				(pin input line
 					(at 15.24 -44.45 180)
 					(length 3.81)
-					(name "PERp3"
+					(name "HR3+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -572,10 +554,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -46.99 180)
 					(length 3.81)
-					(name "PERn3"
+					(name "~{HR3-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -593,7 +575,6 @@
 				(pin no_connect line
 					(at -15.24 -87.63 0)
 					(length 3.81)
-					(hide yes)
 					(name "RSVD"
 						(effects
 							(font
@@ -612,7 +593,6 @@
 				(pin no_connect non_logic
 					(at -15.24 -92.71 0)
 					(length 3.81)
-					(hide yes)
 					(name "RSVD"
 						(effects
 							(font
@@ -631,7 +611,7 @@
 				(pin input line
 					(at 15.24 -55.88 180)
 					(length 3.81)
-					(name "PERp4"
+					(name "HR4+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -646,10 +626,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -58.42 180)
 					(length 3.81)
-					(name "PERn4"
+					(name "~{HR4-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -667,7 +647,7 @@
 				(pin input line
 					(at 15.24 -67.31 180)
 					(length 3.81)
-					(name "PERp5"
+					(name "HR5+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -682,10 +662,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -69.85 180)
 					(length 3.81)
-					(name "PERn5"
+					(name "~{HR5-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -703,7 +683,7 @@
 				(pin input line
 					(at 15.24 -78.74 180)
 					(length 3.81)
-					(name "PERp6"
+					(name "HR6+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -718,10 +698,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -81.28 180)
 					(length 3.81)
-					(name "PERn6"
+					(name "~{HR6-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -739,7 +719,7 @@
 				(pin input line
 					(at 15.24 -90.17 180)
 					(length 3.81)
-					(name "PERp7"
+					(name "HR7+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -754,10 +734,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -92.71 180)
 					(length 3.81)
-					(name "PERn7"
+					(name "~{HR7-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -775,7 +755,6 @@
 				(pin no_connect line
 					(at -15.24 -82.55 0)
 					(length 3.81)
-					(hide yes)
 					(name "RSVD"
 						(effects
 							(font
@@ -792,9 +771,9 @@
 					)
 				)
 				(pin output line
-					(at 15.24 -17.78 180)
+					(at 15.24 -15.24 180)
 					(length 3.81)
-					(name "PETp0"
+					(name "HT0+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -809,10 +788,10 @@
 						)
 					)
 				)
-				(pin output line
-					(at 15.24 -15.24 180)
+				(pin output inverted
+					(at 15.24 -17.78 180)
 					(length 3.81)
-					(name "PETn0"
+					(name "~{HT0-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -830,7 +809,6 @@
 				(pin no_connect non_logic
 					(at -15.24 -3.81 0)
 					(length 3.81)
-					(hide yes)
 					(name "~{PRSNT2}"
 						(effects
 							(font
@@ -849,7 +827,7 @@
 				(pin output line
 					(at 15.24 -26.67 180)
 					(length 3.81)
-					(name "PETp1"
+					(name "HT1+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -864,10 +842,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -29.21 180)
 					(length 3.81)
-					(name "PETn1"
+					(name "~{HT1-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -885,7 +863,7 @@
 				(pin output line
 					(at 15.24 -38.1 180)
 					(length 3.81)
-					(name "PETp2"
+					(name "HT2+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -900,10 +878,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -40.64 180)
 					(length 3.81)
-					(name "PETn2"
+					(name "~{HT2-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -921,7 +899,7 @@
 				(pin output line
 					(at 15.24 -49.53 180)
 					(length 3.81)
-					(name "PETp3"
+					(name "HT3+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -936,10 +914,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -52.07 180)
 					(length 3.81)
-					(name "PETn3"
+					(name "~{HT3-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -957,7 +935,6 @@
 				(pin no_connect line
 					(at -15.24 -85.09 0)
 					(length 3.81)
-					(hide yes)
 					(name "RSVD"
 						(effects
 							(font
@@ -976,7 +953,6 @@
 				(pin no_connect non_logic
 					(at -15.24 -6.35 0)
 					(length 3.81)
-					(hide yes)
 					(name "~{PRSNT2}"
 						(effects
 							(font
@@ -995,7 +971,7 @@
 				(pin output line
 					(at 15.24 -60.96 180)
 					(length 3.81)
-					(name "PETp4"
+					(name "HT4+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1010,10 +986,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -63.5 180)
 					(length 3.81)
-					(name "PETn4"
+					(name "~{HT4-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1031,7 +1007,7 @@
 				(pin output line
 					(at 15.24 -72.39 180)
 					(length 3.81)
-					(name "PETp5"
+					(name "HT5+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1046,10 +1022,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -74.93 180)
 					(length 3.81)
-					(name "PETn5"
+					(name "~{HT5-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1067,7 +1043,7 @@
 				(pin output line
 					(at 15.24 -83.82 180)
 					(length 3.81)
-					(name "PETp6"
+					(name "HT6+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1082,10 +1058,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -86.36 180)
 					(length 3.81)
-					(name "PETn6"
+					(name "~{HT6-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1103,7 +1079,7 @@
 				(pin output line
 					(at 15.24 -95.25 180)
 					(length 3.81)
-					(name "PETp7"
+					(name "HT7+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1118,10 +1094,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -97.79 180)
 					(length 3.81)
-					(name "PETn7"
+					(name "~{HT7-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1139,7 +1115,6 @@
 				(pin no_connect non_logic
 					(at -15.24 -8.89 0)
 					(length 3.81)
-					(hide yes)
 					(name "~{PRSNT2}"
 						(effects
 							(font
@@ -1174,10 +1149,10 @@
 					)
 				)
 			)
-			(symbol "Card_PCIe_x16_3_1"
+			(symbol "Card_PCIe_x16_2_1"
 				(rectangle
 					(start -11.43 0)
-					(end 11.43 -104.14)
+					(end 11.43 -109.22)
 					(stroke
 						(width 0)
 						(type solid)
@@ -1186,18 +1161,19 @@
 						(type background)
 					)
 				)
-				(text "PCIe Device\nx16 / 2"
-					(at 0.254 -95.504 0)
+				(text "PCIe Device\nx16 / 1"
+					(at 0.254 -101.854 0)
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
+			)
+			(symbol "Card_PCIe_x16_3_0"
 				(pin no_connect non_logic
 					(at -15.24 -91.44 0)
 					(length 3.81)
-					(hide yes)
 					(name "RSVD"
 						(effects
 							(font
@@ -1216,7 +1192,7 @@
 				(pin input line
 					(at 15.24 -3.81 180)
 					(length 3.81)
-					(name "PERp8"
+					(name "HR8+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1231,10 +1207,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -6.35 180)
 					(length 3.81)
-					(name "PERn8"
+					(name "~{HR8-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1252,7 +1228,7 @@
 				(pin input line
 					(at 15.24 -15.24 180)
 					(length 3.81)
-					(name "PERp9"
+					(name "HR9+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1267,10 +1243,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -17.78 180)
 					(length 3.81)
-					(name "PERn9"
+					(name "~{HR9-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1288,7 +1264,7 @@
 				(pin input line
 					(at 15.24 -26.67 180)
 					(length 3.81)
-					(name "PERp10"
+					(name "HR10+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1303,10 +1279,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -29.21 180)
 					(length 3.81)
-					(name "PERn10"
+					(name "~{HR10-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1324,7 +1300,7 @@
 				(pin input line
 					(at 15.24 -38.1 180)
 					(length 3.81)
-					(name "PERp11"
+					(name "HR11+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1339,10 +1315,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -40.64 180)
 					(length 3.81)
-					(name "PERn11"
+					(name "~{HR11-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1360,7 +1336,7 @@
 				(pin input line
 					(at 15.24 -49.53 180)
 					(length 3.81)
-					(name "PERp12"
+					(name "HR12+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1375,10 +1351,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -52.07 180)
 					(length 3.81)
-					(name "PERn12"
+					(name "~{HR12-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1396,7 +1372,7 @@
 				(pin input line
 					(at 15.24 -60.96 180)
 					(length 3.81)
-					(name "PERp13"
+					(name "HR13+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1411,10 +1387,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -63.5 180)
 					(length 3.81)
-					(name "PERn13"
+					(name "~{HR13-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1432,7 +1408,7 @@
 				(pin input line
 					(at 15.24 -72.39 180)
 					(length 3.81)
-					(name "PERp14"
+					(name "HR14+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1447,10 +1423,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -74.93 180)
 					(length 3.81)
-					(name "PERn14"
+					(name "~{HR14-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1468,7 +1444,7 @@
 				(pin input line
 					(at 15.24 -83.82 180)
 					(length 3.81)
-					(name "PERp15"
+					(name "HR15+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1483,10 +1459,10 @@
 						)
 					)
 				)
-				(pin input line
+				(pin input inverted
 					(at 15.24 -86.36 180)
 					(length 3.81)
-					(name "PERn15"
+					(name "~{HR15-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1504,7 +1480,7 @@
 				(pin output line
 					(at 15.24 -8.89 180)
 					(length 3.81)
-					(name "PETp8"
+					(name "HT8+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1519,10 +1495,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -11.43 180)
 					(length 3.81)
-					(name "PETn8"
+					(name "~{HT8-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1540,7 +1516,7 @@
 				(pin output line
 					(at 15.24 -20.32 180)
 					(length 3.81)
-					(name "PETp9"
+					(name "HT9+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1555,10 +1531,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -22.86 180)
 					(length 3.81)
-					(name "PETn9"
+					(name "~{HT9-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1576,7 +1552,7 @@
 				(pin output line
 					(at 15.24 -31.75 180)
 					(length 3.81)
-					(name "PETp10"
+					(name "HT10+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1591,10 +1567,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -34.29 180)
 					(length 3.81)
-					(name "PETn10"
+					(name "~{HT10-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1612,7 +1588,7 @@
 				(pin output line
 					(at 15.24 -43.18 180)
 					(length 3.81)
-					(name "PETp11"
+					(name "HT11+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1627,10 +1603,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -45.72 180)
 					(length 3.81)
-					(name "PETn11"
+					(name "~{HT11-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1648,7 +1624,7 @@
 				(pin output line
 					(at 15.24 -54.61 180)
 					(length 3.81)
-					(name "PETp12"
+					(name "HT12+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1663,10 +1639,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -57.15 180)
 					(length 3.81)
-					(name "PETn12"
+					(name "~{HT12-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1684,7 +1660,7 @@
 				(pin output line
 					(at 15.24 -66.04 180)
 					(length 3.81)
-					(name "PETp13"
+					(name "HT13+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1699,10 +1675,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -68.58 180)
 					(length 3.81)
-					(name "PETn13"
+					(name "~{HT13-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1720,7 +1696,7 @@
 				(pin output line
 					(at 15.24 -77.47 180)
 					(length 3.81)
-					(name "PETp14"
+					(name "HT14+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1735,10 +1711,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -80.01 180)
 					(length 3.81)
-					(name "PETn14"
+					(name "~{HT14-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1756,7 +1732,7 @@
 				(pin output line
 					(at 15.24 -88.9 180)
 					(length 3.81)
-					(name "PETp15"
+					(name "HT15+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1771,10 +1747,10 @@
 						)
 					)
 				)
-				(pin output line
+				(pin output inverted
 					(at 15.24 -91.44 180)
 					(length 3.81)
-					(name "PETn15"
+					(name "~{HT15-}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1810,7 +1786,6 @@
 				(pin no_connect non_logic
 					(at -15.24 -88.9 0)
 					(length 3.81)
-					(hide yes)
 					(name "RSVD"
 						(effects
 							(font
@@ -1841,6 +1816,27 @@
 							(font
 								(size 1.27 1.27)
 							)
+						)
+					)
+				)
+			)
+			(symbol "Card_PCIe_x16_3_1"
+				(rectangle
+					(start -11.43 0)
+					(end 11.43 -104.14)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text "PCIe Device\nx16 / 2"
+					(at 0.254 -95.504 0)
+					(effects
+						(font
+							(size 1.27 1.27)
 						)
 					)
 				)
@@ -2271,283 +2267,283 @@
 			)
 		)
 		(pin "B46"
-			(uuid "4e3b4163-1559-4f6d-b4b3-9d2ed2f436dc")
+			(uuid "4e3b4163-1559-4f6d-b4b3-9d2ed2f436dd")
 		)
 		(pin "[A51,A54,A55,A58,A59,A62,A63,A66,A67,A70,A71,A74,A75,A78,A79,A82,B49,B52,B53,B56,B57,B60,B61,B64,B65,B68,B69,B72,B73,B76,B77,B80]"
-			(uuid "ce9db093-31cb-4cfc-b633-2337896276a4")
+			(uuid "ce9db093-31cb-4cfc-b633-2337896276a5")
 		)
 		(pin "B67"
-			(uuid "1fef23c2-940a-48aa-a0e8-0ce25232acfe")
+			(uuid "1fef23c2-940a-48aa-a0e8-0ce25232acff")
 		)
 		(pin "A32"
-			(uuid "032c78aa-021f-4768-802d-a1f611c7c083")
+			(uuid "032c78aa-021f-4768-802d-a1f611c7c084")
 		)
 		(pin "A5"
-			(uuid "a97a855b-d60a-433e-ac40-b185f40dc8e4")
+			(uuid "a97a855b-d60a-433e-ac40-b185f40dc8e5")
 		)
 		(pin "A1"
-			(uuid "c0b18603-1f04-4437-ad34-dded483f263a")
+			(uuid "c0b18603-1f04-4437-ad34-dded483f263b")
 		)
 		(pin "[A9,A10,B8]"
-			(uuid "f6ec0b1b-a4e2-4c62-a26d-1ce336f2b263")
+			(uuid "f6ec0b1b-a4e2-4c62-a26d-1ce336f2b264")
 		)
 		(pin "[A4,B4,B7]"
-			(uuid "cb5022af-e1d1-4fd4-a717-c4d4bb51d5df")
+			(uuid "cb5022af-e1d1-4fd4-a717-c4d4bb51d5e0")
 		)
 		(pin "A44"
-			(uuid "0f4858af-632a-4c6c-9229-021edf11c1ac")
+			(uuid "0f4858af-632a-4c6c-9229-021edf11c1ad")
 		)
 		(pin "A43"
-			(uuid "c214bf0f-f7b5-4498-bcd5-c4f8bee2c43c")
+			(uuid "c214bf0f-f7b5-4498-bcd5-c4f8bee2c43d")
 		)
 		(pin "B10"
-			(uuid "80736f46-e0af-4916-a90b-4be51d30314f")
+			(uuid "80736f46-e0af-4916-a90b-4be51d303150")
 		)
 		(pin "B9"
-			(uuid "9d7dbeb8-cae1-4b2b-943f-7d62f681d7f2")
+			(uuid "9d7dbeb8-cae1-4b2b-943f-7d62f681d7f3")
 		)
 		(pin "A69"
-			(uuid "75f8e274-b659-4589-bad4-7cceec1b76f3")
+			(uuid "75f8e274-b659-4589-bad4-7cceec1b76f4")
 		)
 		(pin "A48"
-			(uuid "90e33304-c424-4b7b-afcd-a81486ea20a7")
+			(uuid "90e33304-c424-4b7b-afcd-a81486ea20a8")
 		)
 		(pin "B24"
-			(uuid "0ccdee05-8169-4665-9496-f62d3fd85f3c")
+			(uuid "0ccdee05-8169-4665-9496-f62d3fd85f3d")
 		)
 		(pin "A73"
-			(uuid "06b855b3-6ea5-480f-bed8-5dbc8a4931c5")
+			(uuid "06b855b3-6ea5-480f-bed8-5dbc8a4931c6")
 		)
 		(pin "B62"
-			(uuid "5126d70e-4ab2-4601-9dbe-820ad226e7ad")
+			(uuid "5126d70e-4ab2-4601-9dbe-820ad226e7ae")
 		)
 		(pin "B63"
-			(uuid "96204324-e731-4f15-b222-d9cfd83bc834")
+			(uuid "96204324-e731-4f15-b222-d9cfd83bc835")
 		)
 		(pin "B78"
-			(uuid "b0a718fd-e2df-42f6-9441-512d7428d1e1")
+			(uuid "b0a718fd-e2df-42f6-9441-512d7428d1e2")
 		)
 		(pin "B12"
-			(uuid "928ec256-a0ba-445d-a80a-d7c1ade70b3f")
+			(uuid "928ec256-a0ba-445d-a80a-d7c1ade70b40")
 		)
 		(pin "A61"
-			(uuid "3d1baff9-77bb-4f88-aaf0-de4a009ebb83")
+			(uuid "3d1baff9-77bb-4f88-aaf0-de4a009ebb84")
 		)
 		(pin "A64"
-			(uuid "f5e5b3d6-783a-436b-9cb7-665cbf86d984")
+			(uuid "f5e5b3d6-783a-436b-9cb7-665cbf86d985")
 		)
 		(pin "B75"
-			(uuid "e5896b9c-7ba1-4536-9b1f-6a2b5d4c170b")
+			(uuid "e5896b9c-7ba1-4536-9b1f-6a2b5d4c170c")
 		)
 		(pin "B70"
-			(uuid "1d9f5624-af65-4956-8068-ce97ad4f4ea5")
+			(uuid "1d9f5624-af65-4956-8068-ce97ad4f4ea6")
 		)
 		(pin "A47"
-			(uuid "e468f1dd-bc58-4a9c-8db0-80555f24ed28")
+			(uuid "e468f1dd-bc58-4a9c-8db0-80555f24ed29")
 		)
 		(pin "A16"
-			(uuid "1f1d5106-e16c-472d-9ea9-06dabe880df3")
+			(uuid "1f1d5106-e16c-472d-9ea9-06dabe880df4")
 		)
 		(pin "A65"
-			(uuid "084061c8-75f3-411a-a766-afbac4928740")
+			(uuid "084061c8-75f3-411a-a766-afbac4928741")
 		)
 		(pin "B50"
-			(uuid "3dc1d9ee-f4bc-4b33-a915-5f1ed15f73e5")
+			(uuid "3dc1d9ee-f4bc-4b33-a915-5f1ed15f73e6")
 		)
 		(pin "B58"
-			(uuid "a0216e8e-baa1-4966-8003-d678c9c8563d")
+			(uuid "a0216e8e-baa1-4966-8003-d678c9c8563e")
 		)
 		(pin "A80"
-			(uuid "32ff7a52-d4e8-4d3a-b17f-7c9f81f526ee")
+			(uuid "32ff7a52-d4e8-4d3a-b17f-7c9f81f526ef")
 		)
 		(pin "A81"
-			(uuid "a406f8d5-24e7-4f4a-8b4e-9d39044dfdce")
+			(uuid "a406f8d5-24e7-4f4a-8b4e-9d39044dfdcf")
 		)
 		(pin "B71"
-			(uuid "38ea3ec5-e143-4edb-984c-4f2004856045")
+			(uuid "38ea3ec5-e143-4edb-984c-4f2004856046")
 		)
 		(pin "A14"
-			(uuid "7d6ea0a0-8eb0-48e0-9c3d-3d3acc250304")
+			(uuid "7d6ea0a0-8eb0-48e0-9c3d-3d3acc250305")
 		)
 		(pin "A40"
-			(uuid "34dc4730-3380-414a-b310-cd1242e57a45")
+			(uuid "34dc4730-3380-414a-b310-cd1242e57a46")
 		)
 		(pin "B14"
-			(uuid "ccc01e61-6570-4f4d-bd4a-d4e1f97f542b")
+			(uuid "ccc01e61-6570-4f4d-bd4a-d4e1f97f542c")
 		)
 		(pin "B15"
-			(uuid "e665fb3b-1a1a-4582-9e7c-bbf7b50a71c7")
+			(uuid "e665fb3b-1a1a-4582-9e7c-bbf7b50a71c8")
 		)
 		(pin "B17"
-			(uuid "6382761f-fd68-458c-b1fa-8c751ab2cadf")
+			(uuid "6382761f-fd68-458c-b1fa-8c751ab2cae0")
 		)
 		(pin "B19"
-			(uuid "502ddd3d-b49b-4ee3-a1c8-9efe6ba5f89c")
+			(uuid "502ddd3d-b49b-4ee3-a1c8-9efe6ba5f89d")
 		)
 		(pin "B20"
-			(uuid "dc91c38c-d5fe-4305-adaf-9676f313266f")
+			(uuid "dc91c38c-d5fe-4305-adaf-9676f3132670")
 		)
 		(pin "A39"
-			(uuid "e1486fdc-4f7c-4380-8e6a-77ff10d0071a")
+			(uuid "e1486fdc-4f7c-4380-8e6a-77ff10d0071b")
 		)
 		(pin "B23"
-			(uuid "5cab2c49-eb98-42ed-a7f4-60b1783062f9")
+			(uuid "5cab2c49-eb98-42ed-a7f4-60b1783062fa")
 		)
 		(pin "A11"
-			(uuid "ee925434-f0f9-4f33-ae67-2f222a822e4d")
+			(uuid "ee925434-f0f9-4f33-ae67-2f222a822e4e")
 		)
 		(pin "A8"
-			(uuid "24375306-7815-4129-8bb3-b749c043ad64")
+			(uuid "24375306-7815-4129-8bb3-b749c043ad65")
 		)
 		(pin "[A2-A3,B1-B3]"
-			(uuid "55014217-744d-492c-a79a-71387f4df9e7")
+			(uuid "55014217-744d-492c-a79a-71387f4df9e8")
 		)
 		(pin "B11"
-			(uuid "632f11d6-cdbc-4a71-b276-bee263b9bce1")
+			(uuid "632f11d6-cdbc-4a71-b276-bee263b9bce2")
 		)
 		(pin "A36"
-			(uuid "cf841483-4a59-4ff1-bac4-98016729b4af")
+			(uuid "cf841483-4a59-4ff1-bac4-98016729b4b0")
 		)
 		(pin "A35"
-			(uuid "80ac4465-af94-4161-80f6-b74f48d9267a")
+			(uuid "80ac4465-af94-4161-80f6-b74f48d9267b")
 		)
 		(pin "A13"
-			(uuid "29c1d916-1f91-4580-84b8-bc10ddcb0896")
+			(uuid "29c1d916-1f91-4580-84b8-bc10ddcb0897")
 		)
 		(pin "A30"
-			(uuid "84de8ae5-6faf-4cf8-929a-54b939f19446")
+			(uuid "84de8ae5-6faf-4cf8-929a-54b939f19447")
 		)
 		(pin "A19"
-			(uuid "f40c9a7d-468c-4016-8b0b-3916f590cebd")
+			(uuid "f40c9a7d-468c-4016-8b0b-3916f590cebe")
 		)
 		(pin "B33"
-			(uuid "bf519e9e-5cd5-4bc4-8f9c-b4a2bf62c4de")
+			(uuid "bf519e9e-5cd5-4bc4-8f9c-b4a2bf62c4df")
 		)
 		(pin "A77"
-			(uuid "b0e8e57b-a1ad-4c2b-adf1-c77e23dd1f38")
+			(uuid "b0e8e57b-a1ad-4c2b-adf1-c77e23dd1f39")
 		)
 		(pin "A76"
-			(uuid "98b4eaea-d1b9-4255-9242-d0c695c7b37a")
+			(uuid "98b4eaea-d1b9-4255-9242-d0c695c7b37b")
 		)
 		(pin "A29"
-			(uuid "2e621e01-c321-4e11-aa29-5d1876b57fd2")
+			(uuid "2e621e01-c321-4e11-aa29-5d1876b57fd3")
 		)
 		(pin "A33"
-			(uuid "f2c474ed-3bde-4830-8044-9ef644fe0831")
+			(uuid "f2c474ed-3bde-4830-8044-9ef644fe0832")
 		)
 		(pin "B28"
-			(uuid "a191e4fa-bcd5-404e-8e0b-7763ce8de7fe")
+			(uuid "a191e4fa-bcd5-404e-8e0b-7763ce8de7ff")
 		)
 		(pin "A57"
-			(uuid "f7f4c4dc-8c7c-4e17-b27e-0038ea4d97d8")
+			(uuid "f7f4c4dc-8c7c-4e17-b27e-0038ea4d97d9")
 		)
 		(pin "A68"
-			(uuid "d9822fec-fb2e-4ee1-9e10-c95bc8199b8b")
+			(uuid "d9822fec-fb2e-4ee1-9e10-c95bc8199b8c")
 		)
 		(pin "B6"
-			(uuid "ecfb9cd8-2fdb-4311-8fc6-8fdef0dbd4d2")
+			(uuid "ecfb9cd8-2fdb-4311-8fc6-8fdef0dbd4d3")
 		)
 		(pin "B5"
-			(uuid "0af46d84-c6a4-4fe1-8672-2fad8548f51a")
+			(uuid "0af46d84-c6a4-4fe1-8672-2fad8548f51b")
 		)
 		(pin "A26"
-			(uuid "20a0e89e-0a59-484e-81a0-6f7933e9845f")
+			(uuid "20a0e89e-0a59-484e-81a0-6f7933e98460")
 		)
 		(pin "A21"
-			(uuid "bd6b871a-d9d4-4121-9511-2538c3b2890c")
+			(uuid "bd6b871a-d9d4-4121-9511-2538c3b2890d")
 		)
 		(pin "B54"
-			(uuid "e307b241-a388-47c1-b954-7b7aefb7c4e7")
+			(uuid "e307b241-a388-47c1-b954-7b7aefb7c4e8")
 		)
 		(pin "A17"
-			(uuid "ab34afa3-c1ab-4c8e-a977-ea5afa6a76df")
+			(uuid "ab34afa3-c1ab-4c8e-a977-ea5afa6a76e0")
 		)
 		(pin "B82"
-			(uuid "5220a0c8-f0ad-4ab4-a293-01692dcbba7c")
+			(uuid "5220a0c8-f0ad-4ab4-a293-01692dcbba7d")
 		)
 		(pin "B66"
-			(uuid "cb5b5d94-8cd4-458c-94b6-c866bef1f31a")
+			(uuid "cb5b5d94-8cd4-458c-94b6-c866bef1f31b")
 		)
 		(pin "B79"
-			(uuid "429595ab-471b-48a3-a0f9-42f23ff3a4db")
+			(uuid "429595ab-471b-48a3-a0f9-42f23ff3a4dc")
 		)
 		(pin "B74"
-			(uuid "3407075d-df0d-4cb4-9820-831dd95f42bb")
+			(uuid "3407075d-df0d-4cb4-9820-831dd95f42bc")
 		)
 		(pin "A60"
-			(uuid "cca0bdc0-298a-4003-b5cf-8ac5201aebee")
+			(uuid "cca0bdc0-298a-4003-b5cf-8ac5201aebef")
 		)
 		(pin "B55"
-			(uuid "6643a6bf-05b6-42af-9808-aaa1575a01a0")
+			(uuid "6643a6bf-05b6-42af-9808-aaa1575a01a1")
 		)
 		(pin "A56"
-			(uuid "493b0c2b-bc54-46dd-8b37-bbc0c1c6c645")
+			(uuid "493b0c2b-bc54-46dd-8b37-bbc0c1c6c646")
 		)
 		(pin "B48"
-			(uuid "8e456fec-7486-4636-a70e-ee7266444b7b")
+			(uuid "8e456fec-7486-4636-a70e-ee7266444b7c")
 		)
 		(pin "B42"
-			(uuid "a4b73634-3da8-4fd3-9ca1-bfc75b43fa0e")
+			(uuid "a4b73634-3da8-4fd3-9ca1-bfc75b43fa0f")
 		)
 		(pin "B38"
-			(uuid "fea573f9-d6e8-4b04-a43a-7c34a22a89a5")
+			(uuid "fea573f9-d6e8-4b04-a43a-7c34a22a89a6")
 		)
 		(pin "B41"
-			(uuid "e56ab232-8e15-476e-a616-c9fd7718a4ff")
+			(uuid "e56ab232-8e15-476e-a616-c9fd7718a500")
 		)
 		(pin "B37"
-			(uuid "f8dd2ba2-71b2-4677-b182-129cd07a9e16")
+			(uuid "f8dd2ba2-71b2-4677-b182-129cd07a9e17")
 		)
 		(pin "B81"
-			(uuid "7a211821-8423-4c20-9b88-60e8c2216839")
+			(uuid "7a211821-8423-4c20-9b88-60e8c221683a")
 		)
 		(pin "B34"
-			(uuid "73c63326-2d3d-4f8e-b27c-996919952faf")
+			(uuid "73c63326-2d3d-4f8e-b27c-996919952fb0")
 		)
 		(pin "A53"
-			(uuid "b7addb16-01c0-4798-a8a4-b209d22be864")
+			(uuid "b7addb16-01c0-4798-a8a4-b209d22be865")
 		)
 		(pin "A52"
-			(uuid "b7e4c98d-cc7b-41bf-840c-7321b3f28b15")
+			(uuid "b7e4c98d-cc7b-41bf-840c-7321b3f28b16")
 		)
 		(pin "A25"
-			(uuid "e7f1a989-b13d-447f-a6a1-cedb51f1b2b0")
+			(uuid "e7f1a989-b13d-447f-a6a1-cedb51f1b2b1")
 		)
 		(pin "[A12,A15,A18,A20,A23,A24,A27,A28,A31,A34,A37,A38,A41,A42,A45,A46,A49,B16,B18,B21,B22,B25,B26,B29,B32,B35,B36,B39,B40,B43,B44,B47]"
-			(uuid "f46bb469-771c-4d6e-b2cb-57da1db6e32d")
+			(uuid "f46bb469-771c-4d6e-b2cb-57da1db6e32e")
 		)
 		(pin "A50"
-			(uuid "b377122a-5a3f-4f2c-8ef0-86bcd9a136b1")
+			(uuid "b377122a-5a3f-4f2c-8ef0-86bcd9a136b2")
 		)
 		(pin "B45"
-			(uuid "908804a3-c19d-4f99-9f7f-08e1b0a6fe2e")
+			(uuid "908804a3-c19d-4f99-9f7f-08e1b0a6fe2f")
 		)
 		(pin "A22"
-			(uuid "d1517c36-5799-4992-a047-bca164e9aac7")
+			(uuid "d1517c36-5799-4992-a047-bca164e9aac8")
 		)
 		(pin "B59"
-			(uuid "1233979a-e1a5-4e8a-bc5e-e0f1f8063e29")
+			(uuid "1233979a-e1a5-4e8a-bc5e-e0f1f8063e2a")
 		)
 		(pin "B30"
-			(uuid "19bba52d-a839-4323-8971-2b36755378e7")
+			(uuid "19bba52d-a839-4323-8971-2b36755378e8")
 		)
 		(pin "B31"
-			(uuid "1b4b08f9-ae68-4485-8dad-c92efb219cb4")
+			(uuid "1b4b08f9-ae68-4485-8dad-c92efb219cb5")
 		)
 		(pin "B27"
-			(uuid "d2afad8f-928b-42f8-a239-0f4e876c8e91")
+			(uuid "d2afad8f-928b-42f8-a239-0f4e876c8e92")
 		)
 		(pin "B51"
-			(uuid "82539b83-5efb-4f26-aae0-8e89f8350ad8")
+			(uuid "82539b83-5efb-4f26-aae0-8e89f8350ad9")
 		)
 		(pin "A72"
-			(uuid "5fcc0215-17e3-4c2e-9bf8-8d04ff1bd7b6")
+			(uuid "5fcc0215-17e3-4c2e-9bf8-8d04ff1bd7b7")
 		)
 		(pin "A7"
-			(uuid "1c3eed46-76a9-4e96-8028-6e0d252b0be9")
+			(uuid "1c3eed46-76a9-4e96-8028-6e0d252b0bea")
 		)
 		(pin "A6"
-			(uuid "63fbde0f-afc5-4198-bd6b-45bdbcf021ec")
+			(uuid "63fbde0f-afc5-4198-bd6b-45bdbcf021ed")
 		)
 		(instances
 			(project "sxm2pcie"
@@ -2626,283 +2622,283 @@
 			)
 		)
 		(pin "B46"
-			(uuid "4e3b4163-1559-4f6d-b4b3-9d2ed2f436dc")
+			(uuid "4e3b4163-1559-4f6d-b4b3-9d2ed2f436de")
 		)
 		(pin "[A51,A54,A55,A58,A59,A62,A63,A66,A67,A70,A71,A74,A75,A78,A79,A82,B49,B52,B53,B56,B57,B60,B61,B64,B65,B68,B69,B72,B73,B76,B77,B80]"
-			(uuid "ce9db093-31cb-4cfc-b633-2337896276a4")
+			(uuid "ce9db093-31cb-4cfc-b633-2337896276a6")
 		)
 		(pin "B67"
-			(uuid "1fef23c2-940a-48aa-a0e8-0ce25232acfe")
+			(uuid "1fef23c2-940a-48aa-a0e8-0ce25232ad00")
 		)
 		(pin "A32"
-			(uuid "032c78aa-021f-4768-802d-a1f611c7c083")
+			(uuid "032c78aa-021f-4768-802d-a1f611c7c085")
 		)
 		(pin "A5"
-			(uuid "a97a855b-d60a-433e-ac40-b185f40dc8e4")
+			(uuid "a97a855b-d60a-433e-ac40-b185f40dc8e6")
 		)
 		(pin "A1"
-			(uuid "c0b18603-1f04-4437-ad34-dded483f263a")
+			(uuid "c0b18603-1f04-4437-ad34-dded483f263c")
 		)
 		(pin "[A9,A10,B8]"
-			(uuid "f6ec0b1b-a4e2-4c62-a26d-1ce336f2b263")
+			(uuid "f6ec0b1b-a4e2-4c62-a26d-1ce336f2b265")
 		)
 		(pin "[A4,B4,B7]"
-			(uuid "cb5022af-e1d1-4fd4-a717-c4d4bb51d5df")
+			(uuid "cb5022af-e1d1-4fd4-a717-c4d4bb51d5e1")
 		)
 		(pin "A44"
-			(uuid "0f4858af-632a-4c6c-9229-021edf11c1ac")
+			(uuid "0f4858af-632a-4c6c-9229-021edf11c1ae")
 		)
 		(pin "A43"
-			(uuid "c214bf0f-f7b5-4498-bcd5-c4f8bee2c43c")
+			(uuid "c214bf0f-f7b5-4498-bcd5-c4f8bee2c43e")
 		)
 		(pin "B10"
-			(uuid "80736f46-e0af-4916-a90b-4be51d30314f")
+			(uuid "80736f46-e0af-4916-a90b-4be51d303151")
 		)
 		(pin "B9"
-			(uuid "9d7dbeb8-cae1-4b2b-943f-7d62f681d7f2")
+			(uuid "9d7dbeb8-cae1-4b2b-943f-7d62f681d7f4")
 		)
 		(pin "A69"
-			(uuid "75f8e274-b659-4589-bad4-7cceec1b76f3")
+			(uuid "75f8e274-b659-4589-bad4-7cceec1b76f5")
 		)
 		(pin "A48"
-			(uuid "90e33304-c424-4b7b-afcd-a81486ea20a7")
+			(uuid "90e33304-c424-4b7b-afcd-a81486ea20a9")
 		)
 		(pin "B24"
-			(uuid "0ccdee05-8169-4665-9496-f62d3fd85f3c")
+			(uuid "0ccdee05-8169-4665-9496-f62d3fd85f3e")
 		)
 		(pin "A73"
-			(uuid "06b855b3-6ea5-480f-bed8-5dbc8a4931c5")
+			(uuid "06b855b3-6ea5-480f-bed8-5dbc8a4931c7")
 		)
 		(pin "B62"
-			(uuid "5126d70e-4ab2-4601-9dbe-820ad226e7ad")
+			(uuid "5126d70e-4ab2-4601-9dbe-820ad226e7af")
 		)
 		(pin "B63"
-			(uuid "96204324-e731-4f15-b222-d9cfd83bc834")
+			(uuid "96204324-e731-4f15-b222-d9cfd83bc836")
 		)
 		(pin "B78"
-			(uuid "b0a718fd-e2df-42f6-9441-512d7428d1e1")
+			(uuid "b0a718fd-e2df-42f6-9441-512d7428d1e3")
 		)
 		(pin "B12"
-			(uuid "928ec256-a0ba-445d-a80a-d7c1ade70b3f")
+			(uuid "928ec256-a0ba-445d-a80a-d7c1ade70b41")
 		)
 		(pin "A61"
-			(uuid "3d1baff9-77bb-4f88-aaf0-de4a009ebb83")
+			(uuid "3d1baff9-77bb-4f88-aaf0-de4a009ebb85")
 		)
 		(pin "A64"
-			(uuid "f5e5b3d6-783a-436b-9cb7-665cbf86d984")
+			(uuid "f5e5b3d6-783a-436b-9cb7-665cbf86d986")
 		)
 		(pin "B75"
-			(uuid "e5896b9c-7ba1-4536-9b1f-6a2b5d4c170b")
+			(uuid "e5896b9c-7ba1-4536-9b1f-6a2b5d4c170d")
 		)
 		(pin "B70"
-			(uuid "1d9f5624-af65-4956-8068-ce97ad4f4ea5")
+			(uuid "1d9f5624-af65-4956-8068-ce97ad4f4ea7")
 		)
 		(pin "A47"
-			(uuid "e468f1dd-bc58-4a9c-8db0-80555f24ed28")
+			(uuid "e468f1dd-bc58-4a9c-8db0-80555f24ed2a")
 		)
 		(pin "A16"
-			(uuid "1f1d5106-e16c-472d-9ea9-06dabe880df3")
+			(uuid "1f1d5106-e16c-472d-9ea9-06dabe880df5")
 		)
 		(pin "A65"
-			(uuid "084061c8-75f3-411a-a766-afbac4928740")
+			(uuid "084061c8-75f3-411a-a766-afbac4928742")
 		)
 		(pin "B50"
-			(uuid "3dc1d9ee-f4bc-4b33-a915-5f1ed15f73e5")
+			(uuid "3dc1d9ee-f4bc-4b33-a915-5f1ed15f73e7")
 		)
 		(pin "B58"
-			(uuid "a0216e8e-baa1-4966-8003-d678c9c8563d")
+			(uuid "a0216e8e-baa1-4966-8003-d678c9c8563f")
 		)
 		(pin "A80"
-			(uuid "32ff7a52-d4e8-4d3a-b17f-7c9f81f526ee")
+			(uuid "32ff7a52-d4e8-4d3a-b17f-7c9f81f526f0")
 		)
 		(pin "A81"
-			(uuid "a406f8d5-24e7-4f4a-8b4e-9d39044dfdce")
+			(uuid "a406f8d5-24e7-4f4a-8b4e-9d39044dfdd0")
 		)
 		(pin "B71"
-			(uuid "38ea3ec5-e143-4edb-984c-4f2004856045")
+			(uuid "38ea3ec5-e143-4edb-984c-4f2004856047")
 		)
 		(pin "A14"
-			(uuid "7d6ea0a0-8eb0-48e0-9c3d-3d3acc250304")
+			(uuid "7d6ea0a0-8eb0-48e0-9c3d-3d3acc250306")
 		)
 		(pin "A40"
-			(uuid "34dc4730-3380-414a-b310-cd1242e57a45")
+			(uuid "34dc4730-3380-414a-b310-cd1242e57a47")
 		)
 		(pin "B14"
-			(uuid "ccc01e61-6570-4f4d-bd4a-d4e1f97f542b")
+			(uuid "ccc01e61-6570-4f4d-bd4a-d4e1f97f542d")
 		)
 		(pin "B15"
-			(uuid "e665fb3b-1a1a-4582-9e7c-bbf7b50a71c7")
+			(uuid "e665fb3b-1a1a-4582-9e7c-bbf7b50a71c9")
 		)
 		(pin "B17"
-			(uuid "6382761f-fd68-458c-b1fa-8c751ab2cadf")
+			(uuid "6382761f-fd68-458c-b1fa-8c751ab2cae1")
 		)
 		(pin "B19"
-			(uuid "502ddd3d-b49b-4ee3-a1c8-9efe6ba5f89c")
+			(uuid "502ddd3d-b49b-4ee3-a1c8-9efe6ba5f89e")
 		)
 		(pin "B20"
-			(uuid "dc91c38c-d5fe-4305-adaf-9676f313266f")
+			(uuid "dc91c38c-d5fe-4305-adaf-9676f3132671")
 		)
 		(pin "A39"
-			(uuid "e1486fdc-4f7c-4380-8e6a-77ff10d0071a")
+			(uuid "e1486fdc-4f7c-4380-8e6a-77ff10d0071c")
 		)
 		(pin "B23"
-			(uuid "5cab2c49-eb98-42ed-a7f4-60b1783062f9")
+			(uuid "5cab2c49-eb98-42ed-a7f4-60b1783062fb")
 		)
 		(pin "A11"
-			(uuid "ee925434-f0f9-4f33-ae67-2f222a822e4d")
+			(uuid "ee925434-f0f9-4f33-ae67-2f222a822e4f")
 		)
 		(pin "A8"
-			(uuid "24375306-7815-4129-8bb3-b749c043ad64")
+			(uuid "24375306-7815-4129-8bb3-b749c043ad66")
 		)
 		(pin "[A2-A3,B1-B3]"
-			(uuid "55014217-744d-492c-a79a-71387f4df9e7")
+			(uuid "55014217-744d-492c-a79a-71387f4df9e9")
 		)
 		(pin "B11"
-			(uuid "632f11d6-cdbc-4a71-b276-bee263b9bce1")
+			(uuid "632f11d6-cdbc-4a71-b276-bee263b9bce3")
 		)
 		(pin "A36"
-			(uuid "cf841483-4a59-4ff1-bac4-98016729b4af")
+			(uuid "cf841483-4a59-4ff1-bac4-98016729b4b1")
 		)
 		(pin "A35"
-			(uuid "80ac4465-af94-4161-80f6-b74f48d9267a")
+			(uuid "80ac4465-af94-4161-80f6-b74f48d9267c")
 		)
 		(pin "A13"
-			(uuid "29c1d916-1f91-4580-84b8-bc10ddcb0896")
+			(uuid "29c1d916-1f91-4580-84b8-bc10ddcb0898")
 		)
 		(pin "A30"
-			(uuid "84de8ae5-6faf-4cf8-929a-54b939f19446")
+			(uuid "84de8ae5-6faf-4cf8-929a-54b939f19448")
 		)
 		(pin "A19"
-			(uuid "f40c9a7d-468c-4016-8b0b-3916f590cebd")
+			(uuid "f40c9a7d-468c-4016-8b0b-3916f590cebf")
 		)
 		(pin "B33"
-			(uuid "bf519e9e-5cd5-4bc4-8f9c-b4a2bf62c4de")
+			(uuid "bf519e9e-5cd5-4bc4-8f9c-b4a2bf62c4e0")
 		)
 		(pin "A77"
-			(uuid "b0e8e57b-a1ad-4c2b-adf1-c77e23dd1f38")
+			(uuid "b0e8e57b-a1ad-4c2b-adf1-c77e23dd1f3a")
 		)
 		(pin "A76"
-			(uuid "98b4eaea-d1b9-4255-9242-d0c695c7b37a")
+			(uuid "98b4eaea-d1b9-4255-9242-d0c695c7b37c")
 		)
 		(pin "A29"
-			(uuid "2e621e01-c321-4e11-aa29-5d1876b57fd2")
+			(uuid "2e621e01-c321-4e11-aa29-5d1876b57fd4")
 		)
 		(pin "A33"
-			(uuid "f2c474ed-3bde-4830-8044-9ef644fe0831")
+			(uuid "f2c474ed-3bde-4830-8044-9ef644fe0833")
 		)
 		(pin "B28"
-			(uuid "a191e4fa-bcd5-404e-8e0b-7763ce8de7fe")
+			(uuid "a191e4fa-bcd5-404e-8e0b-7763ce8de800")
 		)
 		(pin "A57"
-			(uuid "f7f4c4dc-8c7c-4e17-b27e-0038ea4d97d8")
+			(uuid "f7f4c4dc-8c7c-4e17-b27e-0038ea4d97da")
 		)
 		(pin "A68"
-			(uuid "d9822fec-fb2e-4ee1-9e10-c95bc8199b8b")
+			(uuid "d9822fec-fb2e-4ee1-9e10-c95bc8199b8d")
 		)
 		(pin "B6"
-			(uuid "ecfb9cd8-2fdb-4311-8fc6-8fdef0dbd4d2")
+			(uuid "ecfb9cd8-2fdb-4311-8fc6-8fdef0dbd4d4")
 		)
 		(pin "B5"
-			(uuid "0af46d84-c6a4-4fe1-8672-2fad8548f51a")
+			(uuid "0af46d84-c6a4-4fe1-8672-2fad8548f51c")
 		)
 		(pin "A26"
-			(uuid "20a0e89e-0a59-484e-81a0-6f7933e9845f")
+			(uuid "20a0e89e-0a59-484e-81a0-6f7933e98461")
 		)
 		(pin "A21"
-			(uuid "bd6b871a-d9d4-4121-9511-2538c3b2890c")
+			(uuid "bd6b871a-d9d4-4121-9511-2538c3b2890e")
 		)
 		(pin "B54"
-			(uuid "e307b241-a388-47c1-b954-7b7aefb7c4e7")
+			(uuid "e307b241-a388-47c1-b954-7b7aefb7c4e9")
 		)
 		(pin "A17"
-			(uuid "ab34afa3-c1ab-4c8e-a977-ea5afa6a76df")
+			(uuid "ab34afa3-c1ab-4c8e-a977-ea5afa6a76e1")
 		)
 		(pin "B82"
-			(uuid "5220a0c8-f0ad-4ab4-a293-01692dcbba7c")
+			(uuid "5220a0c8-f0ad-4ab4-a293-01692dcbba7e")
 		)
 		(pin "B66"
-			(uuid "cb5b5d94-8cd4-458c-94b6-c866bef1f31a")
+			(uuid "cb5b5d94-8cd4-458c-94b6-c866bef1f31c")
 		)
 		(pin "B79"
-			(uuid "429595ab-471b-48a3-a0f9-42f23ff3a4db")
+			(uuid "429595ab-471b-48a3-a0f9-42f23ff3a4dd")
 		)
 		(pin "B74"
-			(uuid "3407075d-df0d-4cb4-9820-831dd95f42bb")
+			(uuid "3407075d-df0d-4cb4-9820-831dd95f42bd")
 		)
 		(pin "A60"
-			(uuid "cca0bdc0-298a-4003-b5cf-8ac5201aebee")
+			(uuid "cca0bdc0-298a-4003-b5cf-8ac5201aebf0")
 		)
 		(pin "B55"
-			(uuid "6643a6bf-05b6-42af-9808-aaa1575a01a0")
+			(uuid "6643a6bf-05b6-42af-9808-aaa1575a01a2")
 		)
 		(pin "A56"
-			(uuid "493b0c2b-bc54-46dd-8b37-bbc0c1c6c645")
+			(uuid "493b0c2b-bc54-46dd-8b37-bbc0c1c6c647")
 		)
 		(pin "B48"
-			(uuid "8e456fec-7486-4636-a70e-ee7266444b7b")
+			(uuid "8e456fec-7486-4636-a70e-ee7266444b7d")
 		)
 		(pin "B42"
-			(uuid "a4b73634-3da8-4fd3-9ca1-bfc75b43fa0e")
+			(uuid "a4b73634-3da8-4fd3-9ca1-bfc75b43fa10")
 		)
 		(pin "B38"
-			(uuid "fea573f9-d6e8-4b04-a43a-7c34a22a89a5")
+			(uuid "fea573f9-d6e8-4b04-a43a-7c34a22a89a7")
 		)
 		(pin "B41"
-			(uuid "e56ab232-8e15-476e-a616-c9fd7718a4ff")
+			(uuid "e56ab232-8e15-476e-a616-c9fd7718a501")
 		)
 		(pin "B37"
-			(uuid "f8dd2ba2-71b2-4677-b182-129cd07a9e16")
+			(uuid "f8dd2ba2-71b2-4677-b182-129cd07a9e18")
 		)
 		(pin "B81"
-			(uuid "7a211821-8423-4c20-9b88-60e8c2216839")
+			(uuid "7a211821-8423-4c20-9b88-60e8c221683b")
 		)
 		(pin "B34"
-			(uuid "73c63326-2d3d-4f8e-b27c-996919952faf")
+			(uuid "73c63326-2d3d-4f8e-b27c-996919952fb1")
 		)
 		(pin "A53"
-			(uuid "b7addb16-01c0-4798-a8a4-b209d22be864")
+			(uuid "b7addb16-01c0-4798-a8a4-b209d22be866")
 		)
 		(pin "A52"
-			(uuid "b7e4c98d-cc7b-41bf-840c-7321b3f28b15")
+			(uuid "b7e4c98d-cc7b-41bf-840c-7321b3f28b17")
 		)
 		(pin "A25"
-			(uuid "e7f1a989-b13d-447f-a6a1-cedb51f1b2b0")
+			(uuid "e7f1a989-b13d-447f-a6a1-cedb51f1b2b2")
 		)
 		(pin "[A12,A15,A18,A20,A23,A24,A27,A28,A31,A34,A37,A38,A41,A42,A45,A46,A49,B16,B18,B21,B22,B25,B26,B29,B32,B35,B36,B39,B40,B43,B44,B47]"
-			(uuid "f46bb469-771c-4d6e-b2cb-57da1db6e32d")
+			(uuid "f46bb469-771c-4d6e-b2cb-57da1db6e32f")
 		)
 		(pin "A50"
-			(uuid "b377122a-5a3f-4f2c-8ef0-86bcd9a136b1")
+			(uuid "b377122a-5a3f-4f2c-8ef0-86bcd9a136b3")
 		)
 		(pin "B45"
-			(uuid "908804a3-c19d-4f99-9f7f-08e1b0a6fe2e")
+			(uuid "908804a3-c19d-4f99-9f7f-08e1b0a6fe30")
 		)
 		(pin "A22"
-			(uuid "d1517c36-5799-4992-a047-bca164e9aac7")
+			(uuid "d1517c36-5799-4992-a047-bca164e9aac9")
 		)
 		(pin "B59"
-			(uuid "1233979a-e1a5-4e8a-bc5e-e0f1f8063e29")
+			(uuid "1233979a-e1a5-4e8a-bc5e-e0f1f8063e2b")
 		)
 		(pin "B30"
-			(uuid "19bba52d-a839-4323-8971-2b36755378e7")
+			(uuid "19bba52d-a839-4323-8971-2b36755378e9")
 		)
 		(pin "B31"
-			(uuid "1b4b08f9-ae68-4485-8dad-c92efb219cb4")
+			(uuid "1b4b08f9-ae68-4485-8dad-c92efb219cb6")
 		)
 		(pin "B27"
-			(uuid "d2afad8f-928b-42f8-a239-0f4e876c8e91")
+			(uuid "d2afad8f-928b-42f8-a239-0f4e876c8e93")
 		)
 		(pin "B51"
-			(uuid "82539b83-5efb-4f26-aae0-8e89f8350ad8")
+			(uuid "82539b83-5efb-4f26-aae0-8e89f8350ada")
 		)
 		(pin "A72"
-			(uuid "5fcc0215-17e3-4c2e-9bf8-8d04ff1bd7b6")
+			(uuid "5fcc0215-17e3-4c2e-9bf8-8d04ff1bd7b8")
 		)
 		(pin "A7"
-			(uuid "1c3eed46-76a9-4e96-8028-6e0d252b0be9")
+			(uuid "1c3eed46-76a9-4e96-8028-6e0d252b0beb")
 		)
 		(pin "A6"
-			(uuid "63fbde0f-afc5-4198-bd6b-45bdbcf021ec")
+			(uuid "63fbde0f-afc5-4198-bd6b-45bdbcf021ee")
 		)
 		(instances
 			(project "sxm2pcie"
