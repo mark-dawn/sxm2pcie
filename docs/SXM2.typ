@@ -1,18 +1,25 @@
 #let pins_pcie = csv("SXM2_1.tsv", delimiter: "\t")
+#let pins_nvlk = csv("SXM2_2.tsv", delimiter: "\t")
 
-#let hatch = tiling(size: (8pt, 8pt))[
-	#place(line(stroke: gray, start: (-2%, 102%), end: (102%, -2%)))
+#let hatch(linecolor, bgcolor) = tiling(size: (8pt, 8pt))[
+	#place(square(fill: bgcolor, width: 102%, height: 102%))
+	#place(line(stroke: linecolor, start: (-2%, 102%), end: (102%, -2%)))
 ]
 
 #let color_pin(pin) = {
 	if pin == "GND" { table.cell(fill: black, text(pin, fill: white)) }
 	else if pin == "12V" { table.cell(fill: red, pin) }
 	else if pin == "5V" { table.cell(fill: red.lighten(30%), pin) }
-	else if "CLK" in pin { table.cell(fill: yellow.lighten(35%), "RF_" + pin) }
-	else if "HSi" in pin { table.cell(fill: blue.lighten(45%), pin) }
-	else if "HSo" in pin { table.cell(fill: green.lighten(45%), pin) }
-	else if pin.at(0) == "J" { table.cell(fill: purple.lighten(45%), pin.slice(1)) }
-	else if "RSV" in pin { table.cell(fill: hatch, pin) }
+	else if "I2C" in pin { table.cell(fill: purple.lighten(65%), pin.slice(3)) }
+	else if "CLK" in pin { table.cell(fill: yellow.lighten(35%), pin) }
+	else if pin.contains(regex("(NV\d|HS)i.*")) {
+		table.cell(fill: blue.lighten(25% *  18/(8+2*float(pin.match(regex("[NV\dHS]*i([0-9]+)[+-]")).captures.at(0)))), pin)
+	}
+	else if pin.contains(regex("(NV\d|HS)o.*")) {
+		table.cell(fill: green.lighten(25% * 18/(8+2*float(pin.match(regex("[NV\dHS]*o([0-9]+)[+-]")).captures.at(0)))), pin)
+	}
+	else if pin.at(0) == "J" { table.cell(fill: hatch(gray, purple.lighten(85%)), pin.slice(1)) }
+	else if "RSV" in pin { table.cell(fill: hatch(gray, white), pin) }
 	else if pin == "TMPOV-" { table.cell(fill: orange, text(pin, fill: red.darken(40%))) }
 	else { pin } // sideband
 }
@@ -29,9 +36,9 @@
 
 
 = NVIDIA SXM2 Connector
-
+== Connector 1
 #{
-	set text(size: 10pt)
+	set text(size: 8pt)
 	show regex(".*-"): it => overline(it.text.slice(0,-1))
 	show regex(".*\+"): it => it.text.slice(0,-1)
 	table(
@@ -41,5 +48,20 @@
 		table.header("", ..pins_pcie.first()),
 		table.hline(stroke: rgb("4D4C5B")),
 		..process_pins(pins_pcie).flatten()
+	)
+}
+
+== Connector 2
+#{
+	set text(size: 8pt)
+	show regex(".*-"): it => overline(it.text.slice(0,-1))
+	show regex(".*\+"): it => it.text.slice(0,-1)
+	table(
+		columns: pins_nvlk.first().len() + 1,
+		stroke: none,
+		align: center,
+		table.header("", ..pins_nvlk.first()),
+		table.hline(stroke: rgb("4D4C5B")),
+		..process_pins(pins_nvlk).flatten()
 	)
 }
