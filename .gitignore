@@ -3,3 +3,5 @@
 *-backups
 .history
 .zed
+*.csv
+convert_pin.py
