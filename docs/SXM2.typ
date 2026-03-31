@@ -13,10 +13,14 @@
 	else if "I2C" in pin { table.cell(fill: purple.lighten(65%), pin.slice(3)) }
 	else if "CLK" in pin { table.cell(fill: yellow.lighten(35%), pin) }
 	else if pin.contains(regex("(NV\d|HS)i.*")) {
-		table.cell(fill: blue.lighten(25% *  18/(8+2*float(pin.match(regex("[NV\dHS]*i([0-9]+)[+-]")).captures.at(0)))), pin)
+		let (type, lane) = pin.match(regex("(NV|HS)\d?i([0-9]+)[+-]")).captures
+		let maxlane = if type == "NV" { 8 } else { 16 }
+		table.cell(fill: blue.lighten(9% * (1 + 10 * float(lane) / maxlane)), pin)
 	}
 	else if pin.contains(regex("(NV\d|HS)o.*")) {
-		table.cell(fill: green.lighten(25% * 18/(8+2*float(pin.match(regex("[NV\dHS]*o([0-9]+)[+-]")).captures.at(0)))), pin)
+		let (type, lane) = pin.match(regex("(NV|HS)\d?o([0-9]+)[+-]")).captures
+		let maxlane = if type == "NV" { 8 } else { 16 }
+		table.cell(fill: green.lighten(9% * (1 + 10 * float(lane) / maxlane)), pin)
 	}
 	else if pin.at(0) == "J" { table.cell(fill: hatch(gray, purple.lighten(85%)), pin.slice(1)) }
 	else if "RSV" in pin { table.cell(fill: hatch(gray, white), pin) }
