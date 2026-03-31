@@ -38,7 +38,7 @@
 = NVIDIA SXM2 Connector
 == Connector 1
 #{
-	set text(size: 8pt)
+	set text(size: 9pt)
 	show regex(".*-"): it => overline(it.text.slice(0,-1))
 	show regex(".*\+"): it => it.text.slice(0,-1)
 	table(
@@ -53,7 +53,7 @@
 
 == Connector 2
 #{
-	set text(size: 8pt)
+	set text(size: 9pt)
 	show regex(".*-"): it => overline(it.text.slice(0,-1))
 	show regex(".*\+"): it => it.text.slice(0,-1)
 	table(
