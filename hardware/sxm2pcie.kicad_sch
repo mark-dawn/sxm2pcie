@@ -5,6 +5,166 @@
 	(uuid "7736022a-ad1f-429f-9204-0148684ab97d")
 	(paper "A4")
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 90.17 99.06) (xy 115.57 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08ee3f7f-0ee5-487f-8c6b-be50c1004c93")
+	)
+	(bus
+		(pts
+			(xy 90.17 104.14) (xy 115.57 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b371f66-2c26-4930-8280-7f8cb57b5654")
+	)
+	(wire
+		(pts
+			(xy 90.17 72.39) (xy 106.68 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16930536-3735-4a84-a389-99a6a2c60b70")
+	)
+	(bus
+		(pts
+			(xy 99.06 118.11) (xy 90.17 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ed939f1-9745-4afd-a75d-3f5274584cdb")
+	)
+	(wire
+		(pts
+			(xy 90.17 67.31) (xy 101.6 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28f25f1d-3631-4f1b-a456-dbeb85fa2a83")
+	)
+	(wire
+		(pts
+			(xy 90.17 96.52) (xy 115.57 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38e46cf2-7df1-474f-8463-e4777f4c71fe")
+	)
+	(wire
+		(pts
+			(xy 101.6 67.31) (xy 101.6 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79d4fab0-d4f7-407a-bdca-c8d4537a0b1e")
+	)
+	(bus
+		(pts
+			(xy 90.17 101.6) (xy 115.57 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d3eed74-1c8f-482b-afd6-197fec1a5e04")
+	)
+	(wire
+		(pts
+			(xy 104.14 69.85) (xy 104.14 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6e83c85-1e07-447c-ba4f-aab06c27b422")
+	)
+	(wire
+		(pts
+			(xy 101.6 49.53) (xy 115.57 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf940728-6bb2-428d-af52-e8d8abb498e2")
+	)
+	(wire
+		(pts
+			(xy 106.68 54.61) (xy 106.68 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c547eea0-c657-462a-a020-0582a4e67d3f")
+	)
+	(bus
+		(pts
+			(xy 99.06 118.11) (xy 99.06 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c65b0347-b46a-4df7-b667-a67f2f1bda3a")
+	)
+	(wire
+		(pts
+			(xy 90.17 69.85) (xy 104.14 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca35e212-f15e-4722-8074-9bf672963afe")
+	)
+	(wire
+		(pts
+			(xy 104.14 52.07) (xy 115.57 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4e44e40-fe28-451e-96b3-b9d39017b808")
+	)
+	(wire
+		(pts
+			(xy 106.68 54.61) (xy 115.57 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee5f6158-1a1e-4d0c-9dee-37fe3711c06c")
+	)
+	(bus
+		(pts
+			(xy 99.06 144.78) (xy 115.57 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f29ff451-02ac-4daf-bb6b-5979aa122181")
+	)
 	(sheet
 		(at 115.57 91.44)
 		(size 63.5 21.59)
@@ -225,6 +385,86 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "PCIe" bidirectional
+			(at 90.17 118.11 0)
+			(uuid "6b8805e4-4617-426d-b619-8ab837be306c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIe_3V3" bidirectional
+			(at 90.17 67.31 0)
+			(uuid "d1d581a3-383c-4dc8-ae51-cfe33795a5e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIe_3V3_AUX" bidirectional
+			(at 90.17 69.85 0)
+			(uuid "544dde2f-6d0c-4217-ba49-5bfb35f6cbf4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIe_12V" bidirectional
+			(at 90.17 72.39 0)
+			(uuid "6d498113-9ea1-4851-b2f9-9ed53382fb19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{PCIe_RST}" bidirectional
+			(at 90.17 96.52 0)
+			(uuid "daec111a-88e0-48fb-897f-f64f891e5a36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{WAKE}" bidirectional
+			(at 90.17 99.06 0)
+			(uuid "268c8971-c791-43e1-8843-07a95c5a6cbf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Host_JTAG" bidirectional
+			(at 90.17 104.14 0)
+			(uuid "30b623bb-0e0e-4aa4-a8cb-cd77aad66241")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Host_SMB" bidirectional
+			(at 90.17 101.6 0)
+			(uuid "1df9ba6b-a7cd-47e0-b866-725095ce61fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

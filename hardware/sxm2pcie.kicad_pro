@@ -388,7 +388,16 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "PCIE": [
+        "REFCLK+",
+        "REFCLK-",
+        "HRDT[0..15]+",
+        "HRDT[0..15]-",
+        "HTDR[0..15]+",
+        "HTDR[0..15]-"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -437,7 +446,7 @@
         "uuid": "7736022a-ad1f-429f-9204-0148684ab97d"
       }
     ],
-    "used_designators": "A1,J1-2",
+    "used_designators": "#PWR1-3,A1,J1-2",
     "variants": []
   },
   "sheets": [
