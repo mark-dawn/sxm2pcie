@@ -446,7 +446,7 @@
         "uuid": "7736022a-ad1f-429f-9204-0148684ab97d"
       }
     ],
-    "used_designators": "#PWR1-3,A1,J1-2",
+    "used_designators": "#PWR7-8",
     "variants": []
   },
   "sheets": [
@@ -461,6 +461,10 @@
     [
       "6fc8732f-eff6-4376-bf3b-b6c9e9b7de1a",
       "GPU"
+    ],
+    [
+      "f23898f5-8946-424d-94ea-9b76f3885d1b",
+      "GPU_NVLink"
     ],
     [
       "069ad1d7-f014-4a34-8d6c-ad66d3680c74",

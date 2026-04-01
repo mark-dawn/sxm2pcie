@@ -206,7 +206,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
-					(page "4")
+					(page "5")
 				)
 			)
 		)
@@ -252,14 +252,14 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
-					(page "6")
+					(page "7")
 				)
 			)
 		)
 	)
 	(sheet
 		(at 115.57 130.81)
-		(size 63.5 26.67)
+		(size 31.75 26.67)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -293,6 +293,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "PCIe" bidirectional
+			(at 115.57 144.78 180)
+			(uuid "85900401-c24a-4f11-95fc-7e541742cd22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -344,7 +354,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
-					(page "5")
+					(page "6")
 				)
 			)
 		)
@@ -471,6 +481,52 @@
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 147.32 130.81)
+		(size 31.75 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f23898f5-8946-424d-94ea-9b76f3885d1b")
+		(property "Sheetname" "GPU_NVLink"
+			(at 147.32 130.0984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "gpu_nvlink.kicad_sch"
+			(at 147.32 158.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
+					(page "4")
 				)
 			)
 		)
