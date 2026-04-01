@@ -288,14 +288,248 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "line_style": 1,
+        "name": "HighSpeed",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
       }
     ],
     "meta": {
       "version": 5
     },
     "net_colors": null,
-    "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_assignments": {
+      "/GPU/HRDT0+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT0-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT1+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT1-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT10+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT10-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT11+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT11-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT12+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT12-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT13+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT13-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT14+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT14-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT15+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT15-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT2+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT2-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT3+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT3-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT4+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT4-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT5+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT5-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT6+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT6-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT7+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT7-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT8+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT8-": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT9+": [
+        "HighSpeed"
+      ],
+      "/GPU/HRDT9-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR0+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR0-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR1+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR1-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR10+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR10-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR11+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR11-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR12+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR12-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR13+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR13-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR14+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR14-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR15+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR15-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR2+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR2-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR3+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR3-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR4+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR4-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR5+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR5-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR6+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR6-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR7+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR7-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR8+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR8-": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR9+": [
+        "HighSpeed"
+      ],
+      "/GPU/HTDR9-": [
+        "HighSpeed"
+      ],
+      "/GPU/REFCLK+": [
+        "HighSpeed"
+      ],
+      "/GPU/REFCLK-": [
+        "HighSpeed"
+      ],
+      "/GPU/{PCIE}": [
+        "HighSpeed"
+      ]
+    },
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "*+12V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*+3V3*"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -389,6 +623,13 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {
+      "JTAG": [
+        "TMS",
+        "TDO",
+        "TDI",
+        "TCLK",
+        "~{TRST}"
+      ],
       "PCIE": [
         "REFCLK+",
         "REFCLK-",
