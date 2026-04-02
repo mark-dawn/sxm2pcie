@@ -9,7 +9,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "A"
-			(at -9.144 53.34 0)
+			(at -11.43 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19,7 +19,7 @@
 			)
 		)
 		(property "Value" "SXM version 2"
-			(at 10.414 53.34 0)
+			(at 12.7 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -85,7 +85,7 @@
 		(symbol "SXM2_1_0"
 			(unit_name "Power/Sideband")
 			(pin unspecified line
-				(at 19.05 -3.81 180)
+				(at 16.51 -3.81 180)
 				(length 3.81)
 				(name "RSVSN"
 					(effects
@@ -103,7 +103,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 19.05 -6.35 180)
+				(at 16.51 -6.35 180)
 				(length 3.81)
 				(name "RSVSN"
 					(effects
@@ -121,7 +121,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -139,7 +139,7 @@
 				)
 			)
 			(pin input line
-				(at -19.05 7.62 0)
+				(at -16.51 7.62 0)
 				(length 3.81)
 				(name "PWR_EN"
 					(effects
@@ -157,7 +157,7 @@
 				)
 			)
 			(pin output inverted
-				(at -19.05 2.54 0)
+				(at -16.51 2.54 0)
 				(length 3.81)
 				(name "~{TMPOV}"
 					(effects
@@ -175,7 +175,7 @@
 				)
 			)
 			(pin input inverted
-				(at 19.05 12.7 180)
+				(at 16.51 12.7 180)
 				(length 3.81)
 				(name "~{JTAG_RST}"
 					(effects
@@ -193,7 +193,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -212,7 +212,7 @@
 				)
 			)
 			(pin power_in line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(name "12V"
 					(effects
@@ -230,7 +230,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -249,7 +249,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -268,7 +268,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -287,7 +287,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -306,7 +306,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -325,7 +325,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -344,7 +344,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -363,7 +363,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -382,7 +382,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -401,7 +401,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -420,7 +420,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -439,7 +439,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -458,7 +458,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -477,7 +477,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -496,7 +496,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -515,7 +515,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -534,7 +534,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -553,7 +553,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -572,7 +572,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -591,7 +591,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 19.05 -8.89 180)
+				(at 16.51 -8.89 180)
 				(length 3.81)
 				(name "RSVSN"
 					(effects
@@ -609,7 +609,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 19.05 -11.43 180)
+				(at 16.51 -11.43 180)
 				(length 3.81)
 				(name "RSVSN"
 					(effects
@@ -627,7 +627,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -646,7 +646,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -665,7 +665,7 @@
 				)
 			)
 			(pin input line
-				(at 19.05 10.16 180)
+				(at 16.51 10.16 180)
 				(length 3.81)
 				(name "JTAG_TMS"
 					(effects
@@ -683,7 +683,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -702,7 +702,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -721,7 +721,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -740,7 +740,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -759,7 +759,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -778,7 +778,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -797,7 +797,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -816,7 +816,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -835,7 +835,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -854,7 +854,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -873,7 +873,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -892,7 +892,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -911,7 +911,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -930,7 +930,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -949,7 +949,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -968,7 +968,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -987,7 +987,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1006,7 +1006,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1025,7 +1025,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1044,7 +1044,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1063,7 +1063,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -19.05 -3.81 0)
+				(at -16.51 -3.81 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -1081,7 +1081,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -19.05 -6.35 0)
+				(at -16.51 -6.35 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -1099,7 +1099,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1118,7 +1118,7 @@
 				)
 			)
 			(pin passive line
-				(at 19.05 20.32 180)
+				(at 16.51 20.32 180)
 				(length 3.81)
 				(name "I2C_A0"
 					(effects
@@ -1136,7 +1136,7 @@
 				)
 			)
 			(pin input line
-				(at 19.05 15.24 180)
+				(at 16.51 15.24 180)
 				(length 3.81)
 				(name "JTAG_SEL"
 					(effects
@@ -1154,7 +1154,7 @@
 				)
 			)
 			(pin input clock
-				(at 19.05 7.62 180)
+				(at 16.51 7.62 180)
 				(length 3.81)
 				(name "JTAG_TCL"
 					(effects
@@ -1172,7 +1172,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1191,7 +1191,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1210,7 +1210,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1229,7 +1229,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1248,7 +1248,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1267,7 +1267,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1286,7 +1286,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1305,7 +1305,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1324,7 +1324,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1343,7 +1343,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1362,7 +1362,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1381,7 +1381,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1400,7 +1400,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1419,7 +1419,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1438,7 +1438,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1457,7 +1457,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1476,7 +1476,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1495,7 +1495,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1514,7 +1514,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1533,7 +1533,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1552,7 +1552,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1571,7 +1571,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -19.05 -8.89 0)
+				(at -16.51 -8.89 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -1589,7 +1589,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -19.05 -11.43 0)
+				(at -16.51 -11.43 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -1607,7 +1607,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1626,7 +1626,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1645,7 +1645,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 5.08 180)
+				(at 16.51 5.08 180)
 				(length 3.81)
 				(name "JTAG_TDO"
 					(effects
@@ -1663,7 +1663,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1682,7 +1682,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1701,7 +1701,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1720,7 +1720,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1739,7 +1739,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1758,7 +1758,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1777,7 +1777,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1796,7 +1796,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1815,7 +1815,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1834,7 +1834,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1853,7 +1853,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1872,7 +1872,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1891,7 +1891,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1910,7 +1910,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1929,7 +1929,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1948,7 +1948,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1967,7 +1967,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -1986,7 +1986,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2005,7 +2005,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2024,7 +2024,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2043,7 +2043,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2062,7 +2062,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2081,7 +2081,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2100,7 +2100,7 @@
 				)
 			)
 			(pin input inverted
-				(at -19.05 10.16 0)
+				(at -16.51 10.16 0)
 				(length 3.81)
 				(name "~{BRAKE}"
 					(effects
@@ -2118,7 +2118,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2137,7 +2137,7 @@
 				)
 			)
 			(pin input line
-				(at 19.05 2.54 180)
+				(at 16.51 2.54 180)
 				(length 3.81)
 				(name "JTAG_TDI"
 					(effects
@@ -2155,7 +2155,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2174,7 +2174,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2193,7 +2193,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2212,7 +2212,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2231,7 +2231,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2250,7 +2250,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2269,7 +2269,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2288,7 +2288,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2307,7 +2307,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2326,7 +2326,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2345,7 +2345,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2364,7 +2364,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2383,7 +2383,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2402,7 +2402,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2421,7 +2421,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2440,7 +2440,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2459,7 +2459,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2478,7 +2478,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2497,7 +2497,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2516,7 +2516,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2535,7 +2535,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2554,7 +2554,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2573,7 +2573,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2592,7 +2592,7 @@
 				)
 			)
 			(pin input inverted
-				(at -19.05 15.24 0)
+				(at -16.51 12.7 0)
 				(length 3.81)
 				(name "~{RST}"
 					(effects
@@ -2610,7 +2610,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2629,7 +2629,7 @@
 				)
 			)
 			(pin power_in line
-				(at 8.89 38.1 270)
+				(at 2.54 35.56 270)
 				(length 3.81)
 				(name "5V"
 					(effects
@@ -2647,7 +2647,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2666,7 +2666,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2685,7 +2685,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2704,7 +2704,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2723,7 +2723,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2742,7 +2742,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2761,7 +2761,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2780,7 +2780,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2799,7 +2799,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2818,7 +2818,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2837,7 +2837,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2856,7 +2856,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2875,7 +2875,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2894,7 +2894,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2913,7 +2913,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2932,7 +2932,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2951,7 +2951,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2970,7 +2970,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -2989,7 +2989,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3008,7 +3008,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3027,7 +3027,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3046,7 +3046,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 19.05 -19.05 180)
+				(at 16.51 -19.05 180)
 				(length 3.81)
 				(name "RSVSN"
 					(effects
@@ -3064,7 +3064,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 19.05 -21.59 180)
+				(at 16.51 -21.59 180)
 				(length 3.81)
 				(name "RSVSN"
 					(effects
@@ -3082,7 +3082,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3101,7 +3101,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3120,7 +3120,7 @@
 				)
 			)
 			(pin passive line
-				(at 8.89 38.1 270)
+				(at 2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "5V"
@@ -3139,7 +3139,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3158,7 +3158,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3177,7 +3177,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3196,7 +3196,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3215,7 +3215,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3234,7 +3234,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3253,7 +3253,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3272,7 +3272,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3291,7 +3291,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3310,7 +3310,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3329,7 +3329,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3348,7 +3348,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3367,7 +3367,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3386,7 +3386,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3405,7 +3405,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3424,7 +3424,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3443,7 +3443,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3462,7 +3462,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3481,7 +3481,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3500,7 +3500,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3519,7 +3519,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 19.05 -13.97 180)
+				(at 16.51 -13.97 180)
 				(length 3.81)
 				(name "RSVSN"
 					(effects
@@ -3537,7 +3537,7 @@
 				)
 			)
 			(pin unspecified line
-				(at 19.05 -16.51 180)
+				(at 16.51 -16.51 180)
 				(length 3.81)
 				(name "RSVSN"
 					(effects
@@ -3555,7 +3555,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3574,7 +3574,7 @@
 				)
 			)
 			(pin passive line
-				(at 19.05 22.86 180)
+				(at 16.51 22.86 180)
 				(length 3.81)
 				(name "I2C_A1"
 					(effects
@@ -3592,7 +3592,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3611,7 +3611,7 @@
 				)
 			)
 			(pin passive line
-				(at 8.89 38.1 270)
+				(at 2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "5V"
@@ -3630,7 +3630,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3649,7 +3649,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3668,7 +3668,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3687,7 +3687,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3706,7 +3706,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3725,7 +3725,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3744,7 +3744,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3763,7 +3763,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3782,7 +3782,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3801,7 +3801,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3820,7 +3820,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3839,7 +3839,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3858,7 +3858,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3877,7 +3877,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3896,7 +3896,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3915,7 +3915,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3934,7 +3934,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3953,7 +3953,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -3972,7 +3972,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3991,7 +3991,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4010,7 +4010,7 @@
 				)
 			)
 			(pin passive line
-				(at -19.05 27.94 0)
+				(at -16.51 27.94 0)
 				(length 3.81)
 				(name "PRSNA"
 					(effects
@@ -4028,7 +4028,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4047,7 +4047,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -19.05 -13.97 0)
+				(at -16.51 -13.97 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -4065,7 +4065,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -19.05 -16.51 0)
+				(at -16.51 -16.51 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -4083,7 +4083,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4102,7 +4102,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4121,7 +4121,7 @@
 				)
 			)
 			(pin passive line
-				(at 8.89 38.1 270)
+				(at 2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "5V"
@@ -4140,7 +4140,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4159,7 +4159,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4178,7 +4178,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4197,7 +4197,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4216,7 +4216,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4235,7 +4235,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4254,7 +4254,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4273,7 +4273,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4292,7 +4292,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4311,7 +4311,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4330,7 +4330,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4349,7 +4349,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4368,7 +4368,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4387,7 +4387,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4406,7 +4406,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4425,7 +4425,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4444,7 +4444,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4463,7 +4463,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4482,7 +4482,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4501,7 +4501,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4520,7 +4520,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -19.05 -19.05 0)
+				(at -16.51 -19.05 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -4538,7 +4538,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -19.05 -21.59 0)
+				(at -16.51 -21.59 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -4556,7 +4556,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4575,7 +4575,7 @@
 				)
 			)
 			(pin output line
-				(at -19.05 5.08 0)
+				(at -16.51 5.08 0)
 				(length 3.81)
 				(name "PWR_OK"
 					(effects
@@ -4593,7 +4593,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4612,7 +4612,7 @@
 				)
 			)
 			(pin passive line
-				(at 8.89 38.1 270)
+				(at 2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "5V"
@@ -4631,7 +4631,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4650,7 +4650,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4669,7 +4669,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4688,7 +4688,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4707,7 +4707,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4726,7 +4726,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4745,7 +4745,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4764,7 +4764,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4783,7 +4783,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4802,7 +4802,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4821,7 +4821,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4840,7 +4840,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4859,7 +4859,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4878,7 +4878,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4897,7 +4897,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4916,7 +4916,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -38.1 90)
+				(at 0 -36.83 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4935,7 +4935,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4954,7 +4954,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -4973,7 +4973,7 @@
 				)
 			)
 			(pin passive line
-				(at -19.05 25.4 0)
+				(at -16.51 25.4 0)
 				(length 3.81)
 				(name "PRSNB"
 					(effects
@@ -4991,7 +4991,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 38.1 270)
+				(at -2.54 35.56 270)
 				(length 3.81)
 				(hide yes)
 				(name "12V"
@@ -5010,7 +5010,7 @@
 				)
 			)
 			(pin passive line
-				(at -19.05 20.32 0)
+				(at -16.51 19.05 0)
 				(length 3.81)
 				(name "PRSND"
 					(effects
@@ -5028,7 +5028,7 @@
 				)
 			)
 			(pin passive line
-				(at -19.05 22.86 0)
+				(at -16.51 21.59 0)
 				(length 3.81)
 				(name "PRSNC"
 					(effects
@@ -5046,7 +5046,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 19.05 27.94 180)
+				(at 16.51 27.94 180)
 				(length 3.81)
 				(name "I2C_DAT"
 					(effects
@@ -5064,7 +5064,7 @@
 				)
 			)
 			(pin input clock
-				(at 19.05 25.4 180)
+				(at 16.51 25.4 180)
 				(length 3.81)
 				(name "I2C_CLK"
 					(effects
@@ -5085,8 +5085,8 @@
 		(symbol "SXM2_1_1"
 			(unit_name "Power/Sideband")
 			(rectangle
-				(start -15.24 34.29)
-				(end 15.24 -34.29)
+				(start -12.7 31.75)
+				(end 12.7 -33.02)
 				(stroke
 					(width 0)
 					(type solid)
@@ -5096,7 +5096,7 @@
 				)
 			)
 			(text "SXM2\nPower / Sideband"
-				(at 0 -26.162 0)
+				(at 0 -25.4 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -5105,9 +5105,137 @@
 			)
 		)
 		(symbol "SXM2_2_0"
-			(unit_name "x16 PCIe Lanes (1-7) ")
+			(unit_name "x16 PCIe Lanes")
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin input inverted
-				(at -13.97 -21.59 0)
+				(at -15.24 -35.56 0)
+				(length 3.81)
+				(name "~{HSi12-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1A2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 6.35 0)
+				(length 3.81)
+				(name "HSi12+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1A3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1A4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input inverted
+				(at -15.24 -27.94 0)
+				(length 3.81)
+				(name "~{HSi9-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1A5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 13.97 0)
+				(length 3.81)
+				(name "HSi9+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1A6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1A7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input inverted
+				(at -15.24 -17.78 0)
 				(length 3.81)
 				(name "~{HSi5-}"
 					(effects
@@ -5125,7 +5253,7 @@
 				)
 			)
 			(pin input line
-				(at -13.97 -19.05 0)
+				(at -15.24 24.13 0)
 				(length 3.81)
 				(name "HSi5+"
 					(effects
@@ -5145,6 +5273,7 @@
 			(pin passive line
 				(at 0 -58.42 90)
 				(length 3.81)
+				(hide yes)
 				(name "GND"
 					(effects
 						(font
@@ -5161,7 +5290,7 @@
 				)
 			)
 			(pin input inverted
-				(at -13.97 12.7 0)
+				(at -15.24 -10.16 0)
 				(length 3.81)
 				(name "~{HSi2-}"
 					(effects
@@ -5179,7 +5308,7 @@
 				)
 			)
 			(pin input line
-				(at -13.97 15.24 0)
+				(at -15.24 31.75 0)
 				(length 3.81)
 				(name "HSi2+"
 					(effects
@@ -5234,6 +5363,135 @@
 					)
 				)
 			)
+			(pin input inverted
+				(at -15.24 -38.1 0)
+				(length 3.81)
+				(name "~{HSi13-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1B1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 3.81 0)
+				(length 3.81)
+				(name "HSi13+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1B2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1B3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input inverted
+				(at -15.24 -30.48 0)
+				(length 3.81)
+				(name "~{HSi10-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1B4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 11.43 0)
+				(length 3.81)
+				(name "HSi10+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1B5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1B6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1B7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin passive line
 				(at 0 -58.42 90)
 				(length 3.81)
@@ -5254,7 +5512,7 @@
 				)
 			)
 			(pin input inverted
-				(at -13.97 -10.16 0)
+				(at -15.24 -15.24 0)
 				(length 3.81)
 				(name "~{HSi4-}"
 					(effects
@@ -5272,7 +5530,7 @@
 				)
 			)
 			(pin input line
-				(at -13.97 -7.62 0)
+				(at -15.24 26.67 0)
 				(length 3.81)
 				(name "HSi4+"
 					(effects
@@ -5309,7 +5567,7 @@
 				)
 			)
 			(pin input inverted
-				(at -13.97 24.13 0)
+				(at -15.24 -7.62 0)
 				(length 3.81)
 				(name "~{HSi1-}"
 					(effects
@@ -5327,7 +5585,7 @@
 				)
 			)
 			(pin input line
-				(at -13.97 26.67 0)
+				(at -15.24 34.29 0)
 				(length 3.81)
 				(name "HSi1+"
 					(effects
@@ -5363,8 +5621,137 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1C1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin input inverted
-				(at -13.97 -33.02 0)
+				(at -15.24 -40.64 0)
+				(length 3.81)
+				(name "~{HSi14-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1C2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 1.27 0)
+				(length 3.81)
+				(name "HSi14+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1C3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1C4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input inverted
+				(at -15.24 -25.4 0)
+				(length 3.81)
+				(name "~{HSi8-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1C5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 16.51 0)
+				(length 3.81)
+				(name "HSi8+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1C6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1C7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input inverted
+				(at -15.24 -20.32 0)
 				(length 3.81)
 				(name "~{HSi6-}"
 					(effects
@@ -5382,7 +5769,7 @@
 				)
 			)
 			(pin input line
-				(at -13.97 -30.48 0)
+				(at -15.24 21.59 0)
 				(length 3.81)
 				(name "HSi6+"
 					(effects
@@ -5419,7 +5806,7 @@
 				)
 			)
 			(pin input inverted
-				(at -13.97 1.27 0)
+				(at -15.24 -12.7 0)
 				(length 3.81)
 				(name "~{HSi3-}"
 					(effects
@@ -5437,7 +5824,7 @@
 				)
 			)
 			(pin input line
-				(at -13.97 3.81 0)
+				(at -15.24 29.21 0)
 				(length 3.81)
 				(name "HSi3+"
 					(effects
@@ -5492,6 +5879,135 @@
 					)
 				)
 			)
+			(pin input inverted
+				(at -15.24 -43.18 0)
+				(length 3.81)
+				(name "~{HSi15-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1D1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 -1.27 0)
+				(length 3.81)
+				(name "HSi15+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1D2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1D3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input inverted
+				(at -15.24 -33.02 0)
+				(length 3.81)
+				(name "~{HSi11-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1D4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -15.24 8.89 0)
+				(length 3.81)
+				(name "HSi11+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1D5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1D6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1D7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin passive line
 				(at 0 -58.42 90)
 				(length 3.81)
@@ -5512,7 +6028,7 @@
 				)
 			)
 			(pin input inverted
-				(at -13.97 -44.45 0)
+				(at -15.24 -22.86 0)
 				(length 3.81)
 				(name "~{HSi7-}"
 					(effects
@@ -5530,7 +6046,7 @@
 				)
 			)
 			(pin input line
-				(at -13.97 -41.91 0)
+				(at -15.24 19.05 0)
 				(length 3.81)
 				(name "HSi7+"
 					(effects
@@ -5567,7 +6083,7 @@
 				)
 			)
 			(pin input inverted
-				(at -13.97 35.56 0)
+				(at -15.24 -5.08 0)
 				(length 3.81)
 				(name "~{HSi0-}"
 					(effects
@@ -5585,7 +6101,7 @@
 				)
 			)
 			(pin input line
-				(at -13.97 38.1 0)
+				(at -15.24 36.83 0)
 				(length 3.81)
 				(name "HSi0+"
 					(effects
@@ -5621,8 +6137,122 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1E1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1E2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1E3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1E4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1E5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1E6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin input inverted_clock
-				(at -13.97 46.99 0)
+				(at -15.24 40.64 0)
 				(length 3.81)
 				(name "~{HSCLK-}"
 					(effects
@@ -5772,8 +6402,122 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1F1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1F2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1F3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1F4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1F5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1F6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin input clock
-				(at -13.97 49.53 0)
+				(at -15.24 43.18 0)
 				(length 3.81)
 				(name "HSCLK+"
 					(effects
@@ -5923,6 +6667,135 @@
 					)
 				)
 			)
+			(pin output inverted
+				(at 15.24 -38.1 180)
+				(length 3.81)
+				(name "~{HSo13-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1G1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 3.81 180)
+				(length 3.81)
+				(name "HSo13+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1G2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1G3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at 15.24 -30.48 180)
+				(length 3.81)
+				(name "~{HSo10-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1G4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 11.43 180)
+				(length 3.81)
+				(name "HSo10+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1G5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1G6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1G7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin passive line
 				(at 0 -58.42 90)
 				(length 3.81)
@@ -5943,7 +6816,7 @@
 				)
 			)
 			(pin output inverted
-				(at -13.97 -5.08 0)
+				(at 15.24 -15.24 180)
 				(length 3.81)
 				(name "~{HSo4-}"
 					(effects
@@ -5961,7 +6834,7 @@
 				)
 			)
 			(pin output line
-				(at -13.97 -2.54 0)
+				(at 15.24 26.67 180)
 				(length 3.81)
 				(name "HSo4+"
 					(effects
@@ -5998,7 +6871,7 @@
 				)
 			)
 			(pin output inverted
-				(at -13.97 29.21 0)
+				(at 15.24 -7.62 180)
 				(length 3.81)
 				(name "~{HSo1-}"
 					(effects
@@ -6016,7 +6889,7 @@
 				)
 			)
 			(pin output line
-				(at -13.97 31.75 0)
+				(at 15.24 34.29 180)
 				(length 3.81)
 				(name "HSo1+"
 					(effects
@@ -6052,8 +6925,137 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1H1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin output inverted
-				(at -13.97 -16.51 0)
+				(at 15.24 -35.56 180)
+				(length 3.81)
+				(name "~{HSo12-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1H2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 6.35 180)
+				(length 3.81)
+				(name "HSo12+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1H3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1H4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at 15.24 -27.94 180)
+				(length 3.81)
+				(name "~{HSo9-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1H5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 13.97 180)
+				(length 3.81)
+				(name "HSo9+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1H6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1H7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at 15.24 -17.78 180)
 				(length 3.81)
 				(name "~{HSo5-}"
 					(effects
@@ -6071,7 +7073,7 @@
 				)
 			)
 			(pin output line
-				(at -13.97 -13.97 0)
+				(at 15.24 24.13 180)
 				(length 3.81)
 				(name "HSo5+"
 					(effects
@@ -6108,7 +7110,7 @@
 				)
 			)
 			(pin output inverted
-				(at -13.97 17.78 0)
+				(at 15.24 -10.16 180)
 				(length 3.81)
 				(name "~{HSo2-}"
 					(effects
@@ -6126,7 +7128,7 @@
 				)
 			)
 			(pin output line
-				(at -13.97 20.32 0)
+				(at 15.24 31.75 180)
 				(length 3.81)
 				(name "HSo2+"
 					(effects
@@ -6181,6 +7183,116 @@
 					)
 				)
 			)
+			(pin output inverted
+				(at 15.24 -40.64 180)
+				(length 3.81)
+				(name "~{HSo14-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1J1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 1.27 180)
+				(length 3.81)
+				(name "HSo14+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1J2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1J3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at 15.24 -33.02 180)
+				(length 3.81)
+				(name "~{HSo11-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1J4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 8.89 180)
+				(length 3.81)
+				(name "HSo11+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1J5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1J6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin passive line
 				(at 0 -58.42 90)
 				(length 3.81)
@@ -6201,7 +7313,7 @@
 				)
 			)
 			(pin output inverted
-				(at -13.97 -27.94 0)
+				(at 15.24 -20.32 180)
 				(length 3.81)
 				(name "~{HSo6-}"
 					(effects
@@ -6219,7 +7331,7 @@
 				)
 			)
 			(pin output line
-				(at -13.97 -25.4 0)
+				(at 15.24 21.59 180)
 				(length 3.81)
 				(name "HSo6+"
 					(effects
@@ -6256,7 +7368,7 @@
 				)
 			)
 			(pin output inverted
-				(at -13.97 40.64 0)
+				(at 15.24 -5.08 180)
 				(length 3.81)
 				(name "~{HSo0-}"
 					(effects
@@ -6274,7 +7386,7 @@
 				)
 			)
 			(pin output line
-				(at -13.97 43.18 0)
+				(at 15.24 36.83 180)
 				(length 3.81)
 				(name "HSo0+"
 					(effects
@@ -6310,8 +7422,137 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1K1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin output inverted
-				(at -13.97 -39.37 0)
+				(at 15.24 -43.18 180)
+				(length 3.81)
+				(name "~{HSo15-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1K2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 -1.27 180)
+				(length 3.81)
+				(name "HSo15+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1K3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1K4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at 15.24 -25.4 180)
+				(length 3.81)
+				(name "~{HSo8-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1K5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 16.51 180)
+				(length 3.81)
+				(name "HSo8+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1K6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -58.42 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1K7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at 15.24 -22.86 180)
 				(length 3.81)
 				(name "~{HSo7-}"
 					(effects
@@ -6329,7 +7570,7 @@
 				)
 			)
 			(pin output line
-				(at -13.97 -36.83 0)
+				(at 15.24 19.05 180)
 				(length 3.81)
 				(name "HSo7+"
 					(effects
@@ -6366,7 +7607,7 @@
 				)
 			)
 			(pin output inverted
-				(at -13.97 6.35 0)
+				(at 15.24 -12.7 180)
 				(length 3.81)
 				(name "~{HSo3-}"
 					(effects
@@ -6384,7 +7625,7 @@
 				)
 			)
 			(pin output line
-				(at -13.97 8.89 0)
+				(at 15.24 29.21 180)
 				(length 3.81)
 				(name "HSo3+"
 					(effects
@@ -6441,10 +7682,10 @@
 			)
 		)
 		(symbol "SXM2_2_1"
-			(unit_name "x16 PCIe Lanes (1-7) ")
+			(unit_name "x16 PCIe Lanes")
 			(rectangle
-				(start -10.16 52.07)
-				(end 10.16 -54.61)
+				(start -11.43 46.99)
+				(end 11.43 -54.61)
 				(stroke
 					(width 0)
 					(type solid)
@@ -6453,7 +7694,7 @@
 					(type background)
 				)
 			)
-			(text "SXM2\nPCIe x16 / 1"
+			(text "SXM2\nPCIe x16"
 				(at 0 -47.498 0)
 				(effects
 					(font
@@ -6463,1274 +7704,9 @@
 			)
 		)
 		(symbol "SXM2_3_0"
-			(unit_name "x16 PCIe Lanes (8-15) ")
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1A1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input inverted
-				(at -13.97 -6.35 0)
-				(length 3.81)
-				(name "~{HSi12-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1A2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -13.97 -3.81 0)
-				(length 3.81)
-				(name "HSi12+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1A3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1A4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input inverted
-				(at -13.97 27.94 0)
-				(length 3.81)
-				(name "~{HSi9-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1A5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -13.97 30.48 0)
-				(length 3.81)
-				(name "HSi9+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1A6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1A7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input inverted
-				(at -13.97 -17.78 0)
-				(length 3.81)
-				(name "~{HSi13-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1B1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -13.97 -15.24 0)
-				(length 3.81)
-				(name "HSi13+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1B2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1B3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input inverted
-				(at -13.97 16.51 0)
-				(length 3.81)
-				(name "~{HSi10-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1B4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -13.97 19.05 0)
-				(length 3.81)
-				(name "HSi10+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1B5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1B6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1B7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1C1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input inverted
-				(at -13.97 -29.21 0)
-				(length 3.81)
-				(name "~{HSi14-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1C2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -13.97 -26.67 0)
-				(length 3.81)
-				(name "HSi14+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1C3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1C4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input inverted
-				(at -13.97 39.37 0)
-				(length 3.81)
-				(name "~{HSi8-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1C5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -13.97 41.91 0)
-				(length 3.81)
-				(name "HSi8+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1C6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1C7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input inverted
-				(at -13.97 -40.64 0)
-				(length 3.81)
-				(name "~{HSi15-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1D1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -13.97 -38.1 0)
-				(length 3.81)
-				(name "HSi15+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1D2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1D3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input inverted
-				(at -13.97 5.08 0)
-				(length 3.81)
-				(name "~{HSi11-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1D4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -13.97 7.62 0)
-				(length 3.81)
-				(name "HSi11+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1D5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1D6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1D7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1E1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1E2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1E3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1E4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1E5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1E6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1F1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1F2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1F3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1F4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1F5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1F6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at -13.97 -12.7 0)
-				(length 3.81)
-				(name "~{HSo13-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1G1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -13.97 -10.16 0)
-				(length 3.81)
-				(name "HSo13+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1G2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1G3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at -13.97 21.59 0)
-				(length 3.81)
-				(name "~{HSo10-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1G4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -13.97 24.13 0)
-				(length 3.81)
-				(name "HSo10+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1G5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1G6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1G7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1H1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at -13.97 -1.27 0)
-				(length 3.81)
-				(name "~{HSo12-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1H2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -13.97 1.27 0)
-				(length 3.81)
-				(name "HSo12+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1H3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1H4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at -13.97 33.02 0)
-				(length 3.81)
-				(name "~{HSo9-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1H5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -13.97 35.56 0)
-				(length 3.81)
-				(name "HSo9+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1H6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1H7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at -13.97 -24.13 0)
-				(length 3.81)
-				(name "~{HSo14-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1J1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -13.97 -21.59 0)
-				(length 3.81)
-				(name "HSo14+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1J2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1J3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at -13.97 10.16 0)
-				(length 3.81)
-				(name "~{HSo11-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1J4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -13.97 12.7 0)
-				(length 3.81)
-				(name "HSo11+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1J5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1J6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1K1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at -13.97 -35.56 0)
-				(length 3.81)
-				(name "~{HSo15-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1K2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -13.97 -33.02 0)
-				(length 3.81)
-				(name "HSo15+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1K3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1K4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at -13.97 44.45 0)
-				(length 3.81)
-				(name "~{HSo8-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1K5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -13.97 46.99 0)
-				(length 3.81)
-				(name "HSo8+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1K6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -54.61 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1K7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(symbol "SXM2_3_1"
-			(unit_name "x16 PCIe Lanes (8-15) ")
-			(rectangle
-				(start -10.16 50.8)
-				(end 10.16 -50.8)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(text "SXM2\nPCIe x16 / 2"
-				(at 0.508 -43.688 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(symbol "SXM2_4_0"
 			(unit_name "NVlink Channel 0")
 			(pin input inverted
-				(at 15.24 -45.72 180)
+				(at -15.24 -17.78 0)
 				(length 3.81)
 				(name "~{NV0i7-}"
 					(effects
@@ -7748,7 +7724,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -43.18 180)
+				(at -15.24 3.81 0)
 				(length 3.81)
 				(name "NV0i7+"
 					(effects
@@ -7766,7 +7742,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -7784,7 +7760,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 0 180)
+				(at -15.24 -7.62 0)
 				(length 3.81)
 				(name "~{NV0i3-}"
 					(effects
@@ -7802,7 +7778,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 2.54 180)
+				(at -15.24 13.97 0)
 				(length 3.81)
 				(name "NV0i3+"
 					(effects
@@ -7820,7 +7796,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -7839,7 +7815,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -7858,7 +7834,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -34.29 180)
+				(at -15.24 -15.24 0)
 				(length 3.81)
 				(name "~{NV0i6-}"
 					(effects
@@ -7876,7 +7852,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -31.75 180)
+				(at -15.24 6.35 0)
 				(length 3.81)
 				(name "NV0i6+"
 					(effects
@@ -7894,7 +7870,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -7913,7 +7889,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 34.29 180)
+				(at -15.24 0 0)
 				(length 3.81)
 				(name "~{NV0i0-}"
 					(effects
@@ -7931,7 +7907,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 36.83 180)
+				(at -15.24 21.59 0)
 				(length 3.81)
 				(name "NV0i0+"
 					(effects
@@ -7949,7 +7925,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -22.86 180)
+				(at -15.24 -12.7 0)
 				(length 3.81)
 				(name "~{NV0i5-}"
 					(effects
@@ -7967,7 +7943,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -20.32 180)
+				(at -15.24 8.89 0)
 				(length 3.81)
 				(name "NV0i5+"
 					(effects
@@ -7985,7 +7961,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8004,7 +7980,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 11.43 180)
+				(at -15.24 -5.08 0)
 				(length 3.81)
 				(name "~{NV0i2-}"
 					(effects
@@ -8022,7 +7998,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 13.97 180)
+				(at -15.24 16.51 0)
 				(length 3.81)
 				(name "NV0i2+"
 					(effects
@@ -8040,7 +8016,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8059,7 +8035,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8078,7 +8054,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -11.43 180)
+				(at -15.24 -10.16 0)
 				(length 3.81)
 				(name "~{NV0i4-}"
 					(effects
@@ -8096,7 +8072,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -8.89 180)
+				(at -15.24 11.43 0)
 				(length 3.81)
 				(name "NV0i4+"
 					(effects
@@ -8114,7 +8090,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8133,7 +8109,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 22.86 180)
+				(at -15.24 -2.54 0)
 				(length 3.81)
 				(name "~{NV0i1-}"
 					(effects
@@ -8151,7 +8127,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 25.4 180)
+				(at -15.24 19.05 0)
 				(length 3.81)
 				(name "NV0i1+"
 					(effects
@@ -8169,7 +8145,7 @@
 				)
 			)
 			(pin input inverted_clock
-				(at -15.24 39.37 0)
+				(at -15.24 25.4 0)
 				(length 3.81)
 				(name "~{NVCLK-}"
 					(effects
@@ -8187,7 +8163,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8206,7 +8182,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8225,7 +8201,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8244,7 +8220,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8263,7 +8239,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8282,7 +8258,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8301,7 +8277,7 @@
 				)
 			)
 			(pin input clock
-				(at -15.24 41.91 0)
+				(at -15.24 27.94 0)
 				(length 3.81)
 				(name "NVCLK+"
 					(effects
@@ -8319,7 +8295,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8338,7 +8314,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8357,7 +8333,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8376,7 +8352,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8395,7 +8371,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8414,7 +8390,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8433,7 +8409,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8452,7 +8428,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -40.64 180)
+				(at 15.24 -17.78 180)
 				(length 3.81)
 				(name "~{NV0o7-}"
 					(effects
@@ -8470,7 +8446,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -38.1 180)
+				(at 15.24 3.81 180)
 				(length 3.81)
 				(name "NV0o7+"
 					(effects
@@ -8488,7 +8464,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8507,7 +8483,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 39.37 180)
+				(at 15.24 0 180)
 				(length 3.81)
 				(name "~{NV0o0-}"
 					(effects
@@ -8525,7 +8501,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 41.91 180)
+				(at 15.24 21.59 180)
 				(length 3.81)
 				(name "NV0o0+"
 					(effects
@@ -8543,7 +8519,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -29.21 180)
+				(at 15.24 -15.24 180)
 				(length 3.81)
 				(name "~{NV0o6-}"
 					(effects
@@ -8561,7 +8537,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -26.67 180)
+				(at 15.24 6.35 180)
 				(length 3.81)
 				(name "NV0o6+"
 					(effects
@@ -8579,7 +8555,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8598,7 +8574,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 5.08 180)
+				(at 15.24 -7.62 180)
 				(length 3.81)
 				(name "~{NV0o3-}"
 					(effects
@@ -8616,7 +8592,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 7.62 180)
+				(at 15.24 13.97 180)
 				(length 3.81)
 				(name "NV0o3+"
 					(effects
@@ -8634,7 +8610,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8653,7 +8629,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8672,7 +8648,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -6.35 180)
+				(at 15.24 -10.16 180)
 				(length 3.81)
 				(name "~{NV0o4-}"
 					(effects
@@ -8690,7 +8666,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -3.81 180)
+				(at 15.24 11.43 180)
 				(length 3.81)
 				(name "NV0o4+"
 					(effects
@@ -8708,7 +8684,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8727,7 +8703,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 27.94 180)
+				(at 15.24 -2.54 180)
 				(length 3.81)
 				(name "~{NV0o1-}"
 					(effects
@@ -8745,7 +8721,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 30.48 180)
+				(at 15.24 19.05 180)
 				(length 3.81)
 				(name "NV0o1+"
 					(effects
@@ -8763,7 +8739,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -17.78 180)
+				(at 15.24 -12.7 180)
 				(length 3.81)
 				(name "~{NV0o5-}"
 					(effects
@@ -8781,7 +8757,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -15.24 180)
+				(at 15.24 8.89 180)
 				(length 3.81)
 				(name "NV0o5+"
 					(effects
@@ -8799,7 +8775,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8818,7 +8794,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 16.51 180)
+				(at 15.24 -5.08 180)
 				(length 3.81)
 				(name "~{NV0o2-}"
 					(effects
@@ -8836,7 +8812,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 19.05 180)
+				(at 15.24 16.51 180)
 				(length 3.81)
 				(name "NV0o2+"
 					(effects
@@ -8854,7 +8830,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -60.96 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8873,11 +8849,11 @@
 				)
 			)
 		)
-		(symbol "SXM2_4_1"
+		(symbol "SXM2_3_1"
 			(unit_name "NVlink Channel 0")
 			(rectangle
-				(start -11.43 45.72)
-				(end 11.43 -57.15)
+				(start -11.43 31.75)
+				(end 11.43 -29.21)
 				(stroke
 					(width 0)
 					(type solid)
@@ -8887,7 +8863,7 @@
 				)
 			)
 			(text "SXM2\nNVLink Ch0"
-				(at 0 -49.53 0)
+				(at 0 -21.59 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -8895,10 +8871,10 @@
 				)
 			)
 		)
-		(symbol "SXM2_5_0"
+		(symbol "SXM2_4_0"
 			(unit_name "NVlink Channel 1")
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -8916,7 +8892,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -40.64 180)
+				(at -15.24 -17.78 0)
 				(length 3.81)
 				(name "~{NV1i7-}"
 					(effects
@@ -8934,7 +8910,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -38.1 180)
+				(at -15.24 3.81 0)
 				(length 3.81)
 				(name "NV1i7+"
 					(effects
@@ -8952,7 +8928,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -8971,7 +8947,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 39.37 180)
+				(at -15.24 0 0)
 				(length 3.81)
 				(name "~{NV1i0-}"
 					(effects
@@ -8989,7 +8965,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 41.91 180)
+				(at -15.24 21.59 0)
 				(length 3.81)
 				(name "NV1i0+"
 					(effects
@@ -9007,7 +8983,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9026,7 +9002,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -29.21 180)
+				(at -15.24 -15.24 0)
 				(length 3.81)
 				(name "~{NV1i6-}"
 					(effects
@@ -9044,7 +9020,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -26.67 180)
+				(at -15.24 6.35 0)
 				(length 3.81)
 				(name "NV1i6+"
 					(effects
@@ -9062,7 +9038,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9081,7 +9057,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 5.08 180)
+				(at -15.24 -7.62 0)
 				(length 3.81)
 				(name "~{NV1i3-}"
 					(effects
@@ -9099,7 +9075,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 7.62 180)
+				(at -15.24 13.97 0)
 				(length 3.81)
 				(name "NV1i3+"
 					(effects
@@ -9117,7 +9093,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9136,7 +9112,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9155,7 +9131,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -6.35 180)
+				(at -15.24 -10.16 0)
 				(length 3.81)
 				(name "~{NV1i4-}"
 					(effects
@@ -9173,7 +9149,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -3.81 180)
+				(at -15.24 11.43 0)
 				(length 3.81)
 				(name "NV1i4+"
 					(effects
@@ -9191,7 +9167,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9210,7 +9186,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 27.94 180)
+				(at -15.24 -2.54 0)
 				(length 3.81)
 				(name "~{NV1i1-}"
 					(effects
@@ -9228,7 +9204,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 30.48 180)
+				(at -15.24 19.05 0)
 				(length 3.81)
 				(name "NV1i1+"
 					(effects
@@ -9246,7 +9222,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9265,7 +9241,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -17.78 180)
+				(at -15.24 -12.7 0)
 				(length 3.81)
 				(name "~{NV1i5-}"
 					(effects
@@ -9283,7 +9259,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -15.24 180)
+				(at -15.24 8.89 0)
 				(length 3.81)
 				(name "NV1i5+"
 					(effects
@@ -9301,7 +9277,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9320,7 +9296,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 16.51 180)
+				(at -15.24 -5.08 0)
 				(length 3.81)
 				(name "~{NV1i2-}"
 					(effects
@@ -9338,7 +9314,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 19.05 180)
+				(at -15.24 16.51 0)
 				(length 3.81)
 				(name "NV1i2+"
 					(effects
@@ -9356,7 +9332,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9375,7 +9351,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9394,7 +9370,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9413,7 +9389,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9432,7 +9408,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9451,7 +9427,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9470,7 +9446,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9489,7 +9465,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9508,7 +9484,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9527,7 +9503,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9546,7 +9522,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9565,7 +9541,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9584,7 +9560,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9603,7 +9579,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9622,7 +9598,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -35.56 180)
+				(at 15.24 -17.78 180)
 				(length 3.81)
 				(name "~{NV1o7-}"
 					(effects
@@ -9640,7 +9616,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -33.02 180)
+				(at 15.24 3.81 180)
 				(length 3.81)
 				(name "NV1o7+"
 					(effects
@@ -9658,7 +9634,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9677,7 +9653,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 10.16 180)
+				(at 15.24 -7.62 180)
 				(length 3.81)
 				(name "~{NV1o3-}"
 					(effects
@@ -9695,7 +9671,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 12.7 180)
+				(at 15.24 13.97 180)
 				(length 3.81)
 				(name "NV1o3+"
 					(effects
@@ -9713,7 +9689,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9732,7 +9708,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9751,7 +9727,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9770,7 +9746,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -24.13 180)
+				(at 15.24 -15.24 180)
 				(length 3.81)
 				(name "~{NV1o6-}"
 					(effects
@@ -9788,7 +9764,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -21.59 180)
+				(at 15.24 6.35 180)
 				(length 3.81)
 				(name "NV1o6+"
 					(effects
@@ -9806,7 +9782,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9825,7 +9801,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 44.45 180)
+				(at 15.24 0 180)
 				(length 3.81)
 				(name "~{NV1o0-}"
 					(effects
@@ -9843,7 +9819,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 46.99 180)
+				(at 15.24 21.59 180)
 				(length 3.81)
 				(name "NV1o0+"
 					(effects
@@ -9861,7 +9837,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9898,7 +9874,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -10.16 180)
+				(at 15.24 8.89 180)
 				(length 3.81)
 				(name "NV1o5+"
 					(effects
@@ -9916,7 +9892,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9935,7 +9911,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 21.59 180)
+				(at 15.24 -5.08 180)
 				(length 3.81)
 				(name "~{NV1o2-}"
 					(effects
@@ -9953,7 +9929,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 24.13 180)
+				(at 15.24 16.51 180)
 				(length 3.81)
 				(name "NV1o2+"
 					(effects
@@ -9971,7 +9947,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -9990,7 +9966,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10009,7 +9985,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10028,7 +10004,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -1.27 180)
+				(at 15.24 -10.16 180)
 				(length 3.81)
 				(name "~{NV1o4-}"
 					(effects
@@ -10046,7 +10022,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 1.27 180)
+				(at 15.24 11.43 180)
 				(length 3.81)
 				(name "NV1o4+"
 					(effects
@@ -10064,7 +10040,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10083,7 +10059,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 33.02 180)
+				(at 15.24 -2.54 180)
 				(length 3.81)
 				(name "~{NV1o1-}"
 					(effects
@@ -10101,7 +10077,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 35.56 180)
+				(at 15.24 19.05 180)
 				(length 3.81)
 				(name "NV1o1+"
 					(effects
@@ -10119,7 +10095,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10138,11 +10114,11 @@
 				)
 			)
 		)
-		(symbol "SXM2_5_1"
+		(symbol "SXM2_4_1"
 			(unit_name "NVlink Channel 1")
 			(rectangle
-				(start -11.43 50.8)
-				(end 11.43 -52.07)
+				(start -11.43 25.4)
+				(end 11.43 -29.21)
 				(stroke
 					(width 0)
 					(type solid)
@@ -10152,7 +10128,7 @@
 				)
 			)
 			(text "SXM2\nNVLink Ch1"
-				(at 0 -44.45 0)
+				(at 0 -21.59 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -10160,10 +10136,10 @@
 				)
 			)
 		)
-		(symbol "SXM2_6_0"
+		(symbol "SXM2_5_0"
 			(unit_name "NVlink Channel 2")
 			(pin input inverted
-				(at 15.24 -40.64 180)
+				(at -15.24 -17.78 0)
 				(length 3.81)
 				(name "~{NV2i7-}"
 					(effects
@@ -10181,7 +10157,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -38.1 180)
+				(at -15.24 3.81 0)
 				(length 3.81)
 				(name "NV2i7+"
 					(effects
@@ -10199,7 +10175,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10218,7 +10194,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 5.08 180)
+				(at -15.24 -7.62 0)
 				(length 3.81)
 				(name "~{NV2i3-}"
 					(effects
@@ -10236,7 +10212,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 7.62 180)
+				(at -15.24 13.97 0)
 				(length 3.81)
 				(name "NV2i3+"
 					(effects
@@ -10254,7 +10230,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -10272,7 +10248,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10291,7 +10267,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10310,7 +10286,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -29.21 180)
+				(at -15.24 -15.24 0)
 				(length 3.81)
 				(name "~{NV2i6-}"
 					(effects
@@ -10328,7 +10304,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -26.67 180)
+				(at -15.24 6.35 0)
 				(length 3.81)
 				(name "NV2i6+"
 					(effects
@@ -10346,7 +10322,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10365,7 +10341,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 39.37 180)
+				(at -15.24 0 0)
 				(length 3.81)
 				(name "~{NV2i0-}"
 					(effects
@@ -10383,7 +10359,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 41.91 180)
+				(at -15.24 21.59 0)
 				(length 3.81)
 				(name "NV2i0+"
 					(effects
@@ -10401,7 +10377,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10420,7 +10396,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -17.78 180)
+				(at -15.24 -12.7 0)
 				(length 3.81)
 				(name "~{NV2i5-}"
 					(effects
@@ -10438,7 +10414,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -15.24 180)
+				(at -15.24 8.89 0)
 				(length 3.81)
 				(name "NV2i5+"
 					(effects
@@ -10456,7 +10432,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10475,7 +10451,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 16.51 180)
+				(at -15.24 -5.08 0)
 				(length 3.81)
 				(name "~{NV2i2-}"
 					(effects
@@ -10493,7 +10469,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 19.05 180)
+				(at -15.24 16.51 0)
 				(length 3.81)
 				(name "NV2i2+"
 					(effects
@@ -10511,7 +10487,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10530,7 +10506,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10549,7 +10525,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -6.35 180)
+				(at -15.24 -10.16 0)
 				(length 3.81)
 				(name "~{NV2i4-}"
 					(effects
@@ -10567,7 +10543,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -3.81 180)
+				(at -15.24 11.43 0)
 				(length 3.81)
 				(name "NV2i4+"
 					(effects
@@ -10585,7 +10561,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10604,7 +10580,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 27.94 180)
+				(at -15.24 -2.54 0)
 				(length 3.81)
 				(name "~{NV2i1-}"
 					(effects
@@ -10622,7 +10598,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 30.48 180)
+				(at -15.24 19.05 0)
 				(length 3.81)
 				(name "NV2i1+"
 					(effects
@@ -10640,7 +10616,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10659,7 +10635,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10678,7 +10654,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10697,7 +10673,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10716,7 +10692,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10735,7 +10711,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10754,7 +10730,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10773,7 +10749,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10792,7 +10768,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10811,7 +10787,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10830,7 +10806,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10849,7 +10825,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10868,7 +10844,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10887,7 +10863,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10906,7 +10882,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10925,7 +10901,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10944,7 +10920,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -35.56 180)
+				(at 15.24 -17.78 180)
 				(length 3.81)
 				(name "~{NV2o7-}"
 					(effects
@@ -10962,7 +10938,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -33.02 180)
+				(at 15.24 3.81 180)
 				(length 3.81)
 				(name "NV2o7+"
 					(effects
@@ -10980,7 +10956,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -10999,7 +10975,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 44.45 180)
+				(at 15.24 0 180)
 				(length 3.81)
 				(name "~{NV2o0-}"
 					(effects
@@ -11017,7 +10993,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 46.99 180)
+				(at 15.24 21.59 180)
 				(length 3.81)
 				(name "NV2o0+"
 					(effects
@@ -11035,7 +11011,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11054,7 +11030,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -24.13 180)
+				(at 15.24 -15.24 180)
 				(length 3.81)
 				(name "~{NV2o6-}"
 					(effects
@@ -11072,7 +11048,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -21.59 180)
+				(at 15.24 6.35 180)
 				(length 3.81)
 				(name "NV2o6+"
 					(effects
@@ -11090,7 +11066,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11109,7 +11085,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 10.16 180)
+				(at 15.24 -7.62 180)
 				(length 3.81)
 				(name "~{NV2o3-}"
 					(effects
@@ -11127,7 +11103,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 12.7 180)
+				(at 15.24 13.97 180)
 				(length 3.81)
 				(name "NV2o3+"
 					(effects
@@ -11145,7 +11121,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11164,7 +11140,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11183,7 +11159,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11202,7 +11178,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -1.27 180)
+				(at 15.24 -10.16 180)
 				(length 3.81)
 				(name "~{NV2o4-}"
 					(effects
@@ -11220,7 +11196,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 1.27 180)
+				(at 15.24 11.43 180)
 				(length 3.81)
 				(name "NV2o4+"
 					(effects
@@ -11238,7 +11214,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11257,7 +11233,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 33.02 180)
+				(at 15.24 -2.54 180)
 				(length 3.81)
 				(name "~{NV2o1-}"
 					(effects
@@ -11275,7 +11251,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 35.56 180)
+				(at 15.24 19.05 180)
 				(length 3.81)
 				(name "NV2o1+"
 					(effects
@@ -11293,7 +11269,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11330,7 +11306,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -10.16 180)
+				(at 15.24 8.89 180)
 				(length 3.81)
 				(name "NV2o5+"
 					(effects
@@ -11348,7 +11324,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11367,7 +11343,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 21.59 180)
+				(at 15.24 -5.08 180)
 				(length 3.81)
 				(name "~{NV2o2-}"
 					(effects
@@ -11385,7 +11361,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 24.13 180)
+				(at 15.24 16.51 180)
 				(length 3.81)
 				(name "NV2o2+"
 					(effects
@@ -11403,7 +11379,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11422,7 +11398,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11441,11 +11417,11 @@
 				)
 			)
 		)
-		(symbol "SXM2_6_1"
+		(symbol "SXM2_5_1"
 			(unit_name "NVlink Channel 2")
 			(rectangle
-				(start -11.43 50.8)
-				(end 11.43 -52.07)
+				(start -11.43 25.4)
+				(end 11.43 -29.21)
 				(stroke
 					(width 0)
 					(type solid)
@@ -11455,7 +11431,7 @@
 				)
 			)
 			(text "SXM2\nNVLink Ch2"
-				(at 0 -44.45 0)
+				(at 0 -21.59 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -11463,10 +11439,10 @@
 				)
 			)
 		)
-		(symbol "SXM2_7_0"
+		(symbol "SXM2_6_0"
 			(unit_name "NVlink Channel 3")
 			(pin input inverted
-				(at 15.24 -40.64 180)
+				(at -15.24 -17.78 0)
 				(length 3.81)
 				(name "~{NV3i7-}"
 					(effects
@@ -11484,7 +11460,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -38.1 180)
+				(at -15.24 3.81 0)
 				(length 3.81)
 				(name "NV3i7+"
 					(effects
@@ -11502,7 +11478,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -11520,7 +11496,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 5.08 180)
+				(at -15.24 -7.62 0)
 				(length 3.81)
 				(name "~{NV3i3-}"
 					(effects
@@ -11538,7 +11514,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 7.62 180)
+				(at -15.24 13.97 0)
 				(length 3.81)
 				(name "NV3i3+"
 					(effects
@@ -11556,7 +11532,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11575,7 +11551,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11594,7 +11570,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -29.21 180)
+				(at -15.24 -15.24 0)
 				(length 3.81)
 				(name "~{NV3i6-}"
 					(effects
@@ -11612,7 +11588,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -26.67 180)
+				(at -15.24 6.35 0)
 				(length 3.81)
 				(name "NV3i6+"
 					(effects
@@ -11630,7 +11606,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11649,7 +11625,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 39.37 180)
+				(at -15.24 0 0)
 				(length 3.81)
 				(name "~{NV3i0-}"
 					(effects
@@ -11667,7 +11643,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 41.91 180)
+				(at -15.24 21.59 0)
 				(length 3.81)
 				(name "NV3i0+"
 					(effects
@@ -11685,7 +11661,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -17.78 180)
+				(at -15.24 -12.7 0)
 				(length 3.81)
 				(name "~{NV3i5-}"
 					(effects
@@ -11703,7 +11679,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -15.24 180)
+				(at -15.24 8.89 0)
 				(length 3.81)
 				(name "NV3i5+"
 					(effects
@@ -11721,7 +11697,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11740,7 +11716,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 16.51 180)
+				(at -15.24 -5.08 0)
 				(length 3.81)
 				(name "~{NV3i2-}"
 					(effects
@@ -11758,7 +11734,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 19.05 180)
+				(at -15.24 16.51 0)
 				(length 3.81)
 				(name "NV3i2+"
 					(effects
@@ -11776,7 +11752,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11795,7 +11771,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11814,7 +11790,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -6.35 180)
+				(at -15.24 -10.16 0)
 				(length 3.81)
 				(name "~{NV3i4-}"
 					(effects
@@ -11832,7 +11808,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -3.81 180)
+				(at -15.24 11.43 0)
 				(length 3.81)
 				(name "NV3i4+"
 					(effects
@@ -11850,7 +11826,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11869,7 +11845,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 27.94 180)
+				(at -15.24 -2.54 0)
 				(length 3.81)
 				(name "~{NV3i1-}"
 					(effects
@@ -11887,7 +11863,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 30.48 180)
+				(at -15.24 19.05 0)
 				(length 3.81)
 				(name "NV3i1+"
 					(effects
@@ -11905,7 +11881,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11924,7 +11900,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11943,7 +11919,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11962,7 +11938,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -11981,7 +11957,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12000,7 +11976,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12019,7 +11995,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12038,7 +12014,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12057,7 +12033,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12076,7 +12052,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12095,7 +12071,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12114,7 +12090,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12133,7 +12109,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12152,7 +12128,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -35.56 180)
+				(at 13.97 -17.78 180)
 				(length 3.81)
 				(name "~{NV3o7-}"
 					(effects
@@ -12170,7 +12146,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -33.02 180)
+				(at 15.24 3.81 180)
 				(length 3.81)
 				(name "NV3o7+"
 					(effects
@@ -12188,7 +12164,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12207,7 +12183,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 44.45 180)
+				(at 13.97 0 180)
 				(length 3.81)
 				(name "~{NV3o0-}"
 					(effects
@@ -12225,7 +12201,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 46.99 180)
+				(at 15.24 21.59 180)
 				(length 3.81)
 				(name "NV3o0+"
 					(effects
@@ -12243,7 +12219,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -24.13 180)
+				(at 13.97 -15.24 180)
 				(length 3.81)
 				(name "~{NV3o6-}"
 					(effects
@@ -12261,7 +12237,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -21.59 180)
+				(at 15.24 6.35 180)
 				(length 3.81)
 				(name "NV3o6+"
 					(effects
@@ -12279,7 +12255,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12298,7 +12274,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 10.16 180)
+				(at 13.97 -7.62 180)
 				(length 3.81)
 				(name "~{NV3o3-}"
 					(effects
@@ -12316,7 +12292,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 12.7 180)
+				(at 15.24 13.97 180)
 				(length 3.81)
 				(name "NV3o3+"
 					(effects
@@ -12334,7 +12310,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12353,7 +12329,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12372,7 +12348,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -1.27 180)
+				(at 13.97 -10.16 180)
 				(length 3.81)
 				(name "~{NV3o4-}"
 					(effects
@@ -12390,7 +12366,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 1.27 180)
+				(at 15.24 11.43 180)
 				(length 3.81)
 				(name "NV3o4+"
 					(effects
@@ -12408,7 +12384,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12427,7 +12403,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 33.02 180)
+				(at 13.97 -2.54 180)
 				(length 3.81)
 				(name "~{NV3o1-}"
 					(effects
@@ -12445,7 +12421,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 35.56 180)
+				(at 15.24 19.05 180)
 				(length 3.81)
 				(name "NV3o1+"
 					(effects
@@ -12463,7 +12439,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -12.7 180)
+				(at 13.97 -12.7 180)
 				(length 3.81)
 				(name "~{NV3o5-}"
 					(effects
@@ -12481,7 +12457,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -10.16 180)
+				(at 15.24 8.89 180)
 				(length 3.81)
 				(name "NV3o5+"
 					(effects
@@ -12499,7 +12475,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12518,7 +12494,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 21.59 180)
+				(at 13.97 -5.08 180)
 				(length 3.81)
 				(name "~{NV3o2-}"
 					(effects
@@ -12536,7 +12512,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 24.13 180)
+				(at 15.24 16.51 180)
 				(length 3.81)
 				(name "NV3o2+"
 					(effects
@@ -12554,7 +12530,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12573,11 +12549,11 @@
 				)
 			)
 		)
-		(symbol "SXM2_7_1"
+		(symbol "SXM2_6_1"
 			(unit_name "NVlink Channel 3")
 			(rectangle
-				(start -11.43 50.8)
-				(end 11.43 -52.07)
+				(start -11.43 25.4)
+				(end 11.43 -29.21)
 				(stroke
 					(width 0)
 					(type solid)
@@ -12587,7 +12563,7 @@
 				)
 			)
 			(text "SXM2\nNVLink Ch3"
-				(at 0 -44.45 0)
+				(at 0 -21.59 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -12595,10 +12571,10 @@
 				)
 			)
 		)
-		(symbol "SXM2_8_0"
+		(symbol "SXM2_7_0"
 			(unit_name "NVlink Channel 4")
 			(pin input inverted
-				(at 15.24 -40.64 180)
+				(at -15.24 -17.78 0)
 				(length 3.81)
 				(name "~{NV4i7-}"
 					(effects
@@ -12616,7 +12592,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -38.1 180)
+				(at -15.24 3.81 0)
 				(length 3.81)
 				(name "NV4i7+"
 					(effects
@@ -12634,7 +12610,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -12652,7 +12628,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 5.08 180)
+				(at -15.24 -7.62 0)
 				(length 3.81)
 				(name "~{NV4i3-}"
 					(effects
@@ -12670,7 +12646,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 7.62 180)
+				(at -15.24 13.97 0)
 				(length 3.81)
 				(name "NV4i3+"
 					(effects
@@ -12688,7 +12664,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12707,7 +12683,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12726,7 +12702,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12745,7 +12721,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -29.21 180)
+				(at -15.24 -15.24 0)
 				(length 3.81)
 				(name "~{NV4i6-}"
 					(effects
@@ -12763,7 +12739,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -26.67 180)
+				(at -15.24 6.35 0)
 				(length 3.81)
 				(name "NV4i6+"
 					(effects
@@ -12781,7 +12757,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12800,7 +12776,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 39.37 180)
+				(at -15.24 0 0)
 				(length 3.81)
 				(name "~{NV4i0-}"
 					(effects
@@ -12818,7 +12794,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 41.91 180)
+				(at -15.24 21.59 0)
 				(length 3.81)
 				(name "NV4i0+"
 					(effects
@@ -12836,7 +12812,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12855,7 +12831,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -17.78 180)
+				(at -15.24 -12.7 0)
 				(length 3.81)
 				(name "~{NV4i5-}"
 					(effects
@@ -12873,7 +12849,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -15.24 180)
+				(at -15.24 8.89 0)
 				(length 3.81)
 				(name "NV4i5+"
 					(effects
@@ -12891,7 +12867,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12910,7 +12886,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 16.51 180)
+				(at -15.24 -5.08 0)
 				(length 3.81)
 				(name "~{NV4i2-}"
 					(effects
@@ -12928,7 +12904,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 19.05 180)
+				(at -15.24 16.51 0)
 				(length 3.81)
 				(name "NV4i2+"
 					(effects
@@ -12946,7 +12922,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12965,7 +12941,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -12984,7 +12960,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13003,7 +12979,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -6.35 180)
+				(at -15.24 -10.16 0)
 				(length 3.81)
 				(name "~{NV4i4-}"
 					(effects
@@ -13021,7 +12997,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -3.81 180)
+				(at -15.24 11.43 0)
 				(length 3.81)
 				(name "NV4i4+"
 					(effects
@@ -13039,7 +13015,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13058,7 +13034,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 27.94 180)
+				(at -15.24 -2.54 0)
 				(length 3.81)
 				(name "~{NV4i1-}"
 					(effects
@@ -13076,7 +13052,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 30.48 180)
+				(at -15.24 19.05 0)
 				(length 3.81)
 				(name "NV4i1+"
 					(effects
@@ -13094,7 +13070,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13113,7 +13089,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13132,7 +13108,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13151,7 +13127,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13170,7 +13146,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13189,7 +13165,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13208,7 +13184,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13227,7 +13203,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13246,7 +13222,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13265,7 +13241,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13284,7 +13260,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13303,7 +13279,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13322,7 +13298,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13341,7 +13317,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13360,7 +13336,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13379,7 +13355,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13398,7 +13374,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -35.56 180)
+				(at 15.24 -17.78 180)
 				(length 3.81)
 				(name "~{NV4o7-}"
 					(effects
@@ -13416,7 +13392,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -33.02 180)
+				(at 15.24 3.81 180)
 				(length 3.81)
 				(name "NV4o7+"
 					(effects
@@ -13434,7 +13410,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13453,7 +13429,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 44.45 180)
+				(at 15.24 0 180)
 				(length 3.81)
 				(name "~{NV4o0-}"
 					(effects
@@ -13471,7 +13447,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 46.99 180)
+				(at 15.24 21.59 180)
 				(length 3.81)
 				(name "NV4o0+"
 					(effects
@@ -13489,7 +13465,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13508,7 +13484,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -24.13 180)
+				(at 15.24 -15.24 180)
 				(length 3.81)
 				(name "~{NV4o6-}"
 					(effects
@@ -13526,7 +13502,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -21.59 180)
+				(at 15.24 6.35 180)
 				(length 3.81)
 				(name "NV4o6+"
 					(effects
@@ -13544,7 +13520,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13563,7 +13539,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 10.16 180)
+				(at 15.24 -7.62 180)
 				(length 3.81)
 				(name "~{NV4o3-}"
 					(effects
@@ -13581,7 +13557,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 12.7 180)
+				(at 15.24 13.97 180)
 				(length 3.81)
 				(name "NV4o3+"
 					(effects
@@ -13599,7 +13575,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13618,7 +13594,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13637,7 +13613,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13656,7 +13632,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -1.27 180)
+				(at 15.24 -10.16 180)
 				(length 3.81)
 				(name "~{NV4o4-}"
 					(effects
@@ -13674,7 +13650,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 1.27 180)
+				(at 15.24 11.43 180)
 				(length 3.81)
 				(name "NV4o4+"
 					(effects
@@ -13692,7 +13668,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13711,7 +13687,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 33.02 180)
+				(at 15.24 -2.54 180)
 				(length 3.81)
 				(name "~{NV4o1-}"
 					(effects
@@ -13729,7 +13705,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 35.56 180)
+				(at 15.24 19.05 180)
 				(length 3.81)
 				(name "NV4o1+"
 					(effects
@@ -13747,7 +13723,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13784,7 +13760,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -10.16 180)
+				(at 15.24 8.89 180)
 				(length 3.81)
 				(name "NV4o5+"
 					(effects
@@ -13802,7 +13778,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13821,7 +13797,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 21.59 180)
+				(at 15.24 -5.08 180)
 				(length 3.81)
 				(name "~{NV4o2-}"
 					(effects
@@ -13839,7 +13815,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 24.13 180)
+				(at 15.24 16.51 180)
 				(length 3.81)
 				(name "NV4o2+"
 					(effects
@@ -13857,7 +13833,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13876,7 +13852,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13895,11 +13871,11 @@
 				)
 			)
 		)
-		(symbol "SXM2_8_1"
+		(symbol "SXM2_7_1"
 			(unit_name "NVlink Channel 4")
 			(rectangle
-				(start -11.43 50.8)
-				(end 11.43 -52.07)
+				(start -11.43 25.4)
+				(end 11.43 -29.21)
 				(stroke
 					(width 0)
 					(type solid)
@@ -13909,7 +13885,7 @@
 				)
 			)
 			(text "SXM2\nNVLink Ch4"
-				(at 0 -44.45 0)
+				(at 0 -21.59 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -13917,10 +13893,10 @@
 				)
 			)
 		)
-		(symbol "SXM2_9_0"
+		(symbol "SXM2_8_0"
 			(unit_name "NVlink Channel 5")
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -13938,7 +13914,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -40.64 180)
+				(at -15.24 -17.78 0)
 				(length 3.81)
 				(name "~{NV5i7-}"
 					(effects
@@ -13956,7 +13932,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -38.1 180)
+				(at -15.24 3.81 0)
 				(length 3.81)
 				(name "NV5i7+"
 					(effects
@@ -13974,7 +13950,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -13993,7 +13969,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 39.37 180)
+				(at -15.24 0 0)
 				(length 3.81)
 				(name "~{NV5i0-}"
 					(effects
@@ -14011,7 +13987,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 41.91 180)
+				(at -15.24 21.59 0)
 				(length 3.81)
 				(name "NV5i0+"
 					(effects
@@ -14029,7 +14005,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14048,7 +14024,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -29.21 180)
+				(at -15.24 -15.24 0)
 				(length 3.81)
 				(name "~{NV5i6-}"
 					(effects
@@ -14066,7 +14042,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -26.67 180)
+				(at -15.24 6.35 0)
 				(length 3.81)
 				(name "NV5i6+"
 					(effects
@@ -14084,7 +14060,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14103,7 +14079,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 5.08 180)
+				(at -15.24 -7.62 0)
 				(length 3.81)
 				(name "~{NV5i3-}"
 					(effects
@@ -14121,7 +14097,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 7.62 180)
+				(at -15.24 13.97 0)
 				(length 3.81)
 				(name "NV5i3+"
 					(effects
@@ -14139,7 +14115,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14158,7 +14134,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14177,7 +14153,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14196,7 +14172,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -6.35 180)
+				(at -15.24 -10.16 0)
 				(length 3.81)
 				(name "~{NV5i4-}"
 					(effects
@@ -14214,7 +14190,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -3.81 180)
+				(at -15.24 11.43 0)
 				(length 3.81)
 				(name "NV5i4+"
 					(effects
@@ -14232,7 +14208,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14251,7 +14227,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 27.94 180)
+				(at -15.24 -2.54 0)
 				(length 3.81)
 				(name "~{NV5i1-}"
 					(effects
@@ -14269,7 +14245,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 30.48 180)
+				(at -15.24 19.05 0)
 				(length 3.81)
 				(name "NV5i1+"
 					(effects
@@ -14287,7 +14263,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14306,7 +14282,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -17.78 180)
+				(at -15.24 -12.7 0)
 				(length 3.81)
 				(name "~{NV5i5-}"
 					(effects
@@ -14324,7 +14300,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -15.24 180)
+				(at -15.24 8.89 0)
 				(length 3.81)
 				(name "NV5i5+"
 					(effects
@@ -14342,7 +14318,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14361,7 +14337,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 16.51 180)
+				(at -15.24 -5.08 0)
 				(length 3.81)
 				(name "~{NV5i2-}"
 					(effects
@@ -14379,7 +14355,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 19.05 180)
+				(at -15.24 16.51 0)
 				(length 3.81)
 				(name "NV5i2+"
 					(effects
@@ -14397,7 +14373,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14416,7 +14392,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14435,7 +14411,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14454,7 +14430,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14473,7 +14449,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14492,7 +14468,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14511,7 +14487,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14530,7 +14506,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14549,7 +14525,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14568,7 +14544,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14587,7 +14563,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14606,7 +14582,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14625,7 +14601,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14644,7 +14620,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14663,7 +14639,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -35.56 180)
+				(at 15.24 -17.78 180)
 				(length 3.81)
 				(name "~{NV5o7-}"
 					(effects
@@ -14681,7 +14657,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -33.02 180)
+				(at 15.24 3.81 180)
 				(length 3.81)
 				(name "NV5o7+"
 					(effects
@@ -14699,7 +14675,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14718,7 +14694,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 10.16 180)
+				(at 15.24 -7.62 180)
 				(length 3.81)
 				(name "~{NV5o3-}"
 					(effects
@@ -14736,7 +14712,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 12.7 180)
+				(at 15.24 13.97 180)
 				(length 3.81)
 				(name "NV5o3+"
 					(effects
@@ -14754,7 +14730,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14773,7 +14749,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14792,7 +14768,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14811,7 +14787,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -24.13 180)
+				(at 15.24 -15.24 180)
 				(length 3.81)
 				(name "~{NV5o6-}"
 					(effects
@@ -14829,7 +14805,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -21.59 180)
+				(at 15.24 6.35 180)
 				(length 3.81)
 				(name "NV5o6+"
 					(effects
@@ -14847,7 +14823,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14866,7 +14842,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 44.45 180)
+				(at 15.24 0 180)
 				(length 3.81)
 				(name "~{NV5o0-}"
 					(effects
@@ -14884,7 +14860,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 46.99 180)
+				(at 15.24 21.59 180)
 				(length 3.81)
 				(name "NV5o0+"
 					(effects
@@ -14902,7 +14878,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14939,7 +14915,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -10.16 180)
+				(at 15.24 8.89 180)
 				(length 3.81)
 				(name "NV5o5+"
 					(effects
@@ -14957,7 +14933,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -14976,7 +14952,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 21.59 180)
+				(at 15.24 -5.08 180)
 				(length 3.81)
 				(name "~{NV5o2-}"
 					(effects
@@ -14994,7 +14970,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 24.13 180)
+				(at 15.24 16.51 180)
 				(length 3.81)
 				(name "NV5o2+"
 					(effects
@@ -15012,7 +14988,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -15031,7 +15007,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -15050,7 +15026,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -15069,7 +15045,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -1.27 180)
+				(at 15.24 -10.16 180)
 				(length 3.81)
 				(name "~{NV5o4-}"
 					(effects
@@ -15087,7 +15063,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 1.27 180)
+				(at 15.24 11.43 180)
 				(length 3.81)
 				(name "NV5o4+"
 					(effects
@@ -15105,7 +15081,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -15124,7 +15100,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 33.02 180)
+				(at 15.24 -2.54 180)
 				(length 3.81)
 				(name "~{NV5o1-}"
 					(effects
@@ -15142,7 +15118,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 35.56 180)
+				(at 15.24 19.05 180)
 				(length 3.81)
 				(name "NV5o1+"
 					(effects
@@ -15160,7 +15136,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -55.88 90)
+				(at 0 -33.02 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -15179,11 +15155,11 @@
 				)
 			)
 		)
-		(symbol "SXM2_9_1"
+		(symbol "SXM2_8_1"
 			(unit_name "NVlink Channel 5")
 			(rectangle
-				(start -11.43 50.8)
-				(end 11.43 -52.07)
+				(start -11.43 25.4)
+				(end 11.43 -29.21)
 				(stroke
 					(width 0)
 					(type solid)
@@ -15193,7 +15169,7 @@
 				)
 			)
 			(text "SXM2\nNVLink Ch5"
-				(at 0 -44.45 0)
+				(at 0 -21.59 0)
 				(effects
 					(font
 						(size 1.27 1.27)

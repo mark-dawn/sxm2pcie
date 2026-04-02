@@ -538,6 +538,48 @@
       "/GPU/HTDR9-": [
         "HighSpeed"
       ],
+      "/GPU/NVL0.NVCLK+": [
+        "HighSpeed"
+      ],
+      "/GPU/NVL0.NVCLK-": [
+        "HighSpeed"
+      ],
+      "/GPU/NVL0.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU/NVL0{NVL NVCLK+ NVCLK-}": [
+        "HighSpeed"
+      ],
+      "/GPU/NVL1.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU/NVL1{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU/NVL2.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU/NVL2{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU/NVL3.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU/NVL3{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU/NVL4.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU/NVL4{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU/NVL5.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU/NVL5{NVL}": [
+        "HighSpeed"
+      ],
       "/GPU/REFCLK+": [
         "HighSpeed"
       ],
@@ -781,12 +823,24 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -866,10 +920,6 @@
     [
       "87d341c3-e79a-42e7-a71d-26b480335a95",
       "GPU"
-    ],
-    [
-      "1f3934e3-bc33-4ef9-b3c8-45a39e8bb190",
-      "GPU NVLink"
     ],
     [
       "2df06a5b-89aa-49f3-ac3a-fdd54a69e9b5",

@@ -16,7 +16,7 @@
 		)
 		(uuid "4c0ff3c0-7b9d-40b0-b92a-1b5e08344c7a")
 	)
-	(hierarchical_label "NVL0{NVL}"
+	(hierarchical_label "NVL0{NVL NVCLK+ NVCLK-}"
 		(shape bidirectional)
 		(at 62.23 140.97 180)
 		(effects
