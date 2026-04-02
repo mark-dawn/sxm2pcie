@@ -9,7 +9,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at -14.478 17.78 0)
+			(at -12.192 18.288 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19,7 +19,7 @@
 			)
 		)
 		(property "Value" "Card_PCIe_x1"
-			(at 12.7 17.78 0)
+			(at 12.7 18.288 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51,7 +51,7 @@
 			)
 		)
 		(property "Description" "PCIe x1 Card device"
-			(at -0.508 6.604 0)
+			(at -0.508 5.334 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -96,7 +96,7 @@
 		(symbol "Card_PCIe_x1_1_0"
 			(unit_name "Power/Sideband")
 			(pin passive inverted
-				(at -19.05 -2.54 0)
+				(at -16.51 -5.08 0)
 				(length 3.81)
 				(name "~{PRSNT1}"
 					(effects
@@ -114,7 +114,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(name "+12V"
 					(effects
@@ -132,7 +132,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -169,7 +169,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 2.54 180)
+				(at 16.51 2.54 180)
 				(length 3.81)
 				(name "TCK"
 					(effects
@@ -187,7 +187,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 0 180)
+				(at 16.51 0 180)
 				(length 3.81)
 				(name "TDI"
 					(effects
@@ -205,7 +205,7 @@
 				)
 			)
 			(pin input line
-				(at 19.05 -2.54 180)
+				(at 16.51 -2.54 180)
 				(length 3.81)
 				(name "TDO"
 					(effects
@@ -223,7 +223,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 -5.08 180)
+				(at 16.51 -5.08 180)
 				(length 3.81)
 				(name "TMS"
 					(effects
@@ -241,7 +241,7 @@
 				)
 			)
 			(pin power_out line
-				(at -2.54 20.32 270)
+				(at 3.81 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+3.3V"
@@ -260,7 +260,7 @@
 				)
 			)
 			(pin power_out line
-				(at -2.54 20.32 270)
+				(at 3.81 20.32 270)
 				(length 3.81)
 				(name "+3.3V"
 					(effects
@@ -277,8 +277,8 @@
 					)
 				)
 			)
-			(pin input inverted
-				(at -19.05 2.54 0)
+			(pin open_collector inverted
+				(at -16.51 5.08 0)
 				(length 3.81)
 				(name "~{PERST}"
 					(effects
@@ -296,7 +296,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -315,7 +315,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -334,7 +334,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -371,8 +371,8 @@
 					)
 				)
 			)
-			(pin output clock
-				(at 19.05 12.7 180)
+			(pin open_collector clock
+				(at 16.51 11.43 180)
 				(length 3.81)
 				(name "SMCLK"
 					(effects
@@ -389,8 +389,8 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at 19.05 10.16 180)
+			(pin open_collector line
+				(at 16.51 8.89 180)
 				(length 3.81)
 				(name "SMDAT"
 					(effects
@@ -427,7 +427,7 @@
 				)
 			)
 			(pin power_out line
-				(at -2.54 20.32 270)
+				(at 3.81 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+3.3V"
@@ -446,7 +446,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 5.08 180)
+				(at 16.51 5.08 180)
 				(length 3.81)
 				(name "~{TRST}"
 					(effects
@@ -464,7 +464,7 @@
 				)
 			)
 			(pin power_out line
-				(at -10.16 20.32 270)
+				(at -3.81 20.32 270)
 				(length 3.81)
 				(name "3.3Vaux"
 					(effects
@@ -482,7 +482,7 @@
 				)
 			)
 			(pin open_collector inverted
-				(at -19.05 5.08 0)
+				(at -16.51 7.62 0)
 				(length 3.81)
 				(name "~{WAKE}"
 					(effects
@@ -499,12 +499,31 @@
 					)
 				)
 			)
+			(pin input line
+				(at -16.51 0 0)
+				(length 3.81)
+				(name "~{CLKREQ}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "RSVD" unspecified line)
+			)
 		)
 		(symbol "Card_PCIe_x1_1_1"
 			(unit_name "Power/Sideband")
 			(rectangle
-				(start -15.24 16.51)
-				(end 15.24 -17.78)
+				(start -12.7 16.51)
+				(end 12.7 -17.78)
 				(stroke
 					(width 0)
 					(type solid)
@@ -513,7 +532,7 @@
 					(type background)
 				)
 			)
-			(text "PCIe Device\nPower/optbus"
+			(text "PCIe Device\nPower/Sideband"
 				(at 0.254 -9.906 0)
 				(effects
 					(font
@@ -525,7 +544,7 @@
 		(symbol "Card_PCIe_x1_2_0"
 			(unit_name "x1 Lanes")
 			(pin passive line
-				(at 0 -19.05 90)
+				(at 0 -16.51 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -543,7 +562,7 @@
 				)
 			)
 			(pin output clock
-				(at 15.24 10.16 180)
+				(at 15.24 8.89 180)
 				(length 3.81)
 				(name "REFCLK+"
 					(effects
@@ -561,7 +580,7 @@
 				)
 			)
 			(pin output inverted_clock
-				(at 15.24 7.62 180)
+				(at 15.24 6.35 180)
 				(length 3.81)
 				(name "~{REFCLK-}"
 					(effects
@@ -579,7 +598,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -19.05 90)
+				(at 0 -16.51 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -598,7 +617,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 3.81 180)
+				(at 15.24 2.54 180)
 				(length 3.81)
 				(name "HR0+"
 					(effects
@@ -616,7 +635,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 1.27 180)
+				(at 15.24 -1.27 180)
 				(length 3.81)
 				(name "~{HR0-}"
 					(effects
@@ -634,7 +653,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -19.05 90)
+				(at 0 -16.51 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -652,26 +671,8 @@
 					)
 				)
 			)
-			(pin no_connect line
-				(at -15.24 -3.81 0)
-				(length 3.81)
-				(name "RSVD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin passive line
-				(at 0 -19.05 90)
+				(at 0 -16.51 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -690,7 +691,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -1.27 180)
+				(at -15.24 2.54 0)
 				(length 3.81)
 				(name "HT0+"
 					(effects
@@ -708,7 +709,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -3.81 180)
+				(at -15.24 -1.27 0)
 				(length 3.81)
 				(name "~{HT0-}"
 					(effects
@@ -726,7 +727,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -19.05 90)
+				(at 0 -16.51 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -745,7 +746,7 @@
 				)
 			)
 			(pin passive inverted
-				(at -15.24 10.16 0)
+				(at -15.24 8.89 0)
 				(length 3.81)
 				(name "~{PRSNT2}"
 					(effects
@@ -763,7 +764,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -19.05 90)
+				(at 0 -16.51 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -785,8 +786,8 @@
 		(symbol "Card_PCIe_x1_2_1"
 			(unit_name "x1 Lanes")
 			(rectangle
-				(start -11.43 13.97)
-				(end 11.43 -15.24)
+				(start -11.43 12.7)
+				(end 11.43 -12.7)
 				(stroke
 					(width 0.254)
 					(type solid)
@@ -796,7 +797,7 @@
 				)
 			)
 			(text "PCIe Device\nx1"
-				(at 0 -7.112 0)
+				(at 0 -5.334 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -813,7 +814,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at -11.43 54.864 0)
+			(at -11.43 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -823,7 +824,7 @@
 			)
 		)
 		(property "Value" "Card_PCIe_x16"
-			(at 14.478 54.864 0)
+			(at 13.97 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -900,7 +901,7 @@
 		(symbol "Card_PCIe_x16_1_0"
 			(unit_name "Power/Sideband")
 			(pin passive inverted
-				(at -19.05 -2.54 0)
+				(at -16.51 -5.08 0)
 				(length 3.81)
 				(name "~{PRSNT1}"
 					(effects
@@ -918,7 +919,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(name "+12V"
 					(effects
@@ -936,7 +937,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -973,7 +974,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 2.54 180)
+				(at 16.51 2.54 180)
 				(length 3.81)
 				(name "TCK"
 					(effects
@@ -991,7 +992,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 0 180)
+				(at 16.51 0 180)
 				(length 3.81)
 				(name "TDI"
 					(effects
@@ -1009,7 +1010,7 @@
 				)
 			)
 			(pin input line
-				(at 19.05 -2.54 180)
+				(at 16.51 -2.54 180)
 				(length 3.81)
 				(name "TDO"
 					(effects
@@ -1027,7 +1028,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 -5.08 180)
+				(at 16.51 -5.08 180)
 				(length 3.81)
 				(name "TMS"
 					(effects
@@ -1045,7 +1046,7 @@
 				)
 			)
 			(pin power_out line
-				(at -2.54 20.32 270)
+				(at 3.81 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+3.3V"
@@ -1064,7 +1065,7 @@
 				)
 			)
 			(pin power_out line
-				(at -2.54 20.32 270)
+				(at 3.81 20.32 270)
 				(length 3.81)
 				(name "+3.3V"
 					(effects
@@ -1081,8 +1082,8 @@
 					)
 				)
 			)
-			(pin input inverted
-				(at -19.05 2.54 0)
+			(pin open_collector inverted
+				(at -16.51 5.08 0)
 				(length 3.81)
 				(name "~{PERST}"
 					(effects
@@ -1100,7 +1101,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -1119,7 +1120,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -1138,7 +1139,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -1175,8 +1176,8 @@
 					)
 				)
 			)
-			(pin output clock
-				(at 19.05 12.7 180)
+			(pin open_collector clock
+				(at 16.51 11.43 180)
 				(length 3.81)
 				(name "SMCLK"
 					(effects
@@ -1193,8 +1194,8 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at 19.05 10.16 180)
+			(pin open_collector line
+				(at 16.51 8.89 180)
 				(length 3.81)
 				(name "SMDAT"
 					(effects
@@ -1231,7 +1232,7 @@
 				)
 			)
 			(pin power_out line
-				(at -2.54 20.32 270)
+				(at 3.81 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+3.3V"
@@ -1250,7 +1251,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 5.08 180)
+				(at 16.51 5.08 180)
 				(length 3.81)
 				(name "~{TRST}"
 					(effects
@@ -1268,7 +1269,7 @@
 				)
 			)
 			(pin power_out line
-				(at -10.16 20.32 270)
+				(at -3.81 20.32 270)
 				(length 3.81)
 				(name "3.3Vaux"
 					(effects
@@ -1286,7 +1287,7 @@
 				)
 			)
 			(pin open_collector inverted
-				(at -19.05 5.08 0)
+				(at -16.51 7.62 0)
 				(length 3.81)
 				(name "~{WAKE}"
 					(effects
@@ -1303,12 +1304,50 @@
 					)
 				)
 			)
+			(pin input line
+				(at -16.51 0 0)
+				(length 3.81)
+				(name "~{CLKREQ}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "RSVD" unspecified line)
+			)
+			(pin open_collector inverted
+				(at -16.51 2.54 0)
+				(length 3.81)
+				(name "~{PWRBRK}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "RSVD" unspecified line)
+			)
 		)
 		(symbol "Card_PCIe_x16_1_1"
 			(unit_name "Power/Sideband")
 			(rectangle
-				(start -15.24 16.51)
-				(end 15.24 -17.78)
+				(start -12.7 16.51)
+				(end 12.7 -17.78)
 				(stroke
 					(width 0)
 					(type solid)
@@ -1317,7 +1356,7 @@
 					(type background)
 				)
 			)
-			(text "PCIe Device\nPower/optbus"
+			(text "PCIe Device\nPower/Sideband"
 				(at 0.254 -9.906 0)
 				(effects
 					(font
@@ -1327,9 +1366,9 @@
 			)
 		)
 		(symbol "Card_PCIe_x16_2_0"
-			(unit_name "x16 Lanes (0-7)")
+			(unit_name "x16 Lanes")
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -1347,7 +1386,7 @@
 				)
 			)
 			(pin output clock
-				(at 15.24 49.53 180)
+				(at 15.24 52.07 180)
 				(length 3.81)
 				(name "REFCLK+"
 					(effects
@@ -1365,7 +1404,7 @@
 				)
 			)
 			(pin output inverted_clock
-				(at 15.24 46.99 180)
+				(at 15.24 49.53 180)
 				(length 3.81)
 				(name "~{REFCLK-}"
 					(effects
@@ -1383,7 +1422,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1402,7 +1441,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 43.18 180)
+				(at 15.24 34.29 180)
 				(length 3.81)
 				(name "HR0+"
 					(effects
@@ -1420,7 +1459,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 40.64 180)
+				(at 15.24 -7.62 180)
 				(length 3.81)
 				(name "~{HR0-}"
 					(effects
@@ -1438,7 +1477,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1457,7 +1496,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -15.24 -36.83 0)
+				(at -15.24 38.1 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -1475,7 +1514,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1512,7 +1551,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 29.21 180)
+				(at 15.24 -10.16 180)
 				(length 3.81)
 				(name "~{HR1-}"
 					(effects
@@ -1530,7 +1569,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1549,7 +1588,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1568,7 +1607,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 20.32 180)
+				(at 15.24 29.21 180)
 				(length 3.81)
 				(name "HR2+"
 					(effects
@@ -1586,7 +1625,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 17.78 180)
+				(at 15.24 -12.7 180)
 				(length 3.81)
 				(name "~{HR2-}"
 					(effects
@@ -1604,7 +1643,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1623,7 +1662,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1642,7 +1681,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 8.89 180)
+				(at 15.24 26.67 180)
 				(length 3.81)
 				(name "HR3+"
 					(effects
@@ -1660,7 +1699,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 6.35 180)
+				(at 15.24 -15.24 180)
 				(length 3.81)
 				(name "~{HR3-}"
 					(effects
@@ -1678,7 +1717,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1697,7 +1736,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -15.24 -34.29 0)
+				(at -15.24 40.64 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -1715,7 +1754,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -15.24 -39.37 0)
+				(at 15.24 38.1 180)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -1733,7 +1772,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1752,7 +1791,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -2.54 180)
+				(at 15.24 24.13 180)
 				(length 3.81)
 				(name "HR4+"
 					(effects
@@ -1770,7 +1809,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -5.08 180)
+				(at 15.24 -17.78 180)
 				(length 3.81)
 				(name "~{HR4-}"
 					(effects
@@ -1788,7 +1827,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1807,7 +1846,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1826,7 +1865,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -13.97 180)
+				(at 15.24 21.59 180)
 				(length 3.81)
 				(name "HR5+"
 					(effects
@@ -1844,7 +1883,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -16.51 180)
+				(at 15.24 -20.32 180)
 				(length 3.81)
 				(name "~{HR5-}"
 					(effects
@@ -1862,7 +1901,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1881,7 +1920,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1900,7 +1939,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -25.4 180)
+				(at 15.24 19.05 180)
 				(length 3.81)
 				(name "HR6+"
 					(effects
@@ -1918,7 +1957,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -27.94 180)
+				(at 15.24 -22.86 180)
 				(length 3.81)
 				(name "~{HR6-}"
 					(effects
@@ -1936,7 +1975,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1955,7 +1994,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -1974,7 +2013,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -36.83 180)
+				(at 15.24 16.51 180)
 				(length 3.81)
 				(name "HR7+"
 					(effects
@@ -1992,7 +2031,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -39.37 180)
+				(at 15.24 -25.4 180)
 				(length 3.81)
 				(name "~{HR7-}"
 					(effects
@@ -2010,7 +2049,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2028,696 +2067,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -15.24 -29.21 0)
-				(length 3.81)
-				(name "RSVD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 15.24 38.1 180)
-				(length 3.81)
-				(name "HT0+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B14"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at 15.24 35.56 180)
-				(length 3.81)
-				(name "~{HT0-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B15"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B16"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive non_logic
-				(at -15.24 49.53 0)
-				(length 3.81)
-				(name "~{PRSNT2}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B17"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B18"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 15.24 26.67 180)
-				(length 3.81)
-				(name "HT1+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B19"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at 15.24 24.13 180)
-				(length 3.81)
-				(name "~{HT1-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B20"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B21"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B22"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 15.24 15.24 180)
-				(length 3.81)
-				(name "HT2+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B23"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at 15.24 12.7 180)
-				(length 3.81)
-				(name "~{HT2-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B24"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B25"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B26"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 15.24 3.81 180)
-				(length 3.81)
-				(name "HT3+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B27"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at 15.24 1.27 180)
-				(length 3.81)
-				(name "~{HT3-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B28"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B29"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin unspecified line
-				(at -15.24 -31.75 0)
-				(length 3.81)
-				(name "RSVD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B30"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive non_logic
-				(at -15.24 46.99 0)
-				(length 3.81)
-				(name "~{PRSNT2}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B31"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B32"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 15.24 -7.62 180)
-				(length 3.81)
-				(name "HT4+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B33"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at 15.24 -10.16 180)
-				(length 3.81)
-				(name "~{HT4-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B34"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B35"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B36"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 15.24 -19.05 180)
-				(length 3.81)
-				(name "HT5+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B37"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at 15.24 -21.59 180)
-				(length 3.81)
-				(name "~{HT5-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B38"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B39"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B40"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 15.24 -30.48 180)
-				(length 3.81)
-				(name "HT6+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B41"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at 15.24 -33.02 180)
-				(length 3.81)
-				(name "~{HT6-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B42"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B43"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B44"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 15.24 -41.91 180)
-				(length 3.81)
-				(name "HT7+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B45"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output inverted
-				(at 15.24 -44.45 180)
-				(length 3.81)
-				(name "~{HT7-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B46"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -59.69 90)
-				(length 3.81)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B47"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive non_logic
-				(at -15.24 44.45 0)
-				(length 3.81)
-				(name "~{PRSNT2}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B48"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(symbol "Card_PCIe_x16_2_1"
-			(unit_name "x16 Lanes (0-7)")
-			(rectangle
-				(start -11.43 53.34)
-				(end 11.43 -55.88)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(text "PCIe Device\nx16 / 1"
-				(at 0.254 -48.514 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(symbol "Card_PCIe_x16_3_0"
-			(unit_name "x16 Lanes (8-15)")
 			(pin no_connect non_logic
-				(at -15.24 -43.18 0)
+				(at 15.24 40.64 180)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -2735,8 +2086,9 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
+				(hide yes)
 				(name "GND"
 					(effects
 						(font
@@ -2753,7 +2105,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 44.45 180)
+				(at 15.24 13.97 180)
 				(length 3.81)
 				(name "HR8+"
 					(effects
@@ -2771,7 +2123,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 41.91 180)
+				(at 15.24 -27.94 180)
 				(length 3.81)
 				(name "~{HR8-}"
 					(effects
@@ -2789,7 +2141,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2808,7 +2160,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2827,7 +2179,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 33.02 180)
+				(at 15.24 11.43 180)
 				(length 3.81)
 				(name "HR9+"
 					(effects
@@ -2845,7 +2197,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 30.48 180)
+				(at 15.24 -30.48 180)
 				(length 3.81)
 				(name "~{HR9-}"
 					(effects
@@ -2863,7 +2215,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2882,7 +2234,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2901,7 +2253,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 21.59 180)
+				(at 15.24 8.89 180)
 				(length 3.81)
 				(name "HR10+"
 					(effects
@@ -2919,7 +2271,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 19.05 180)
+				(at 15.24 -33.02 180)
 				(length 3.81)
 				(name "~{HR10-}"
 					(effects
@@ -2937,7 +2289,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2956,7 +2308,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -2975,7 +2327,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 10.16 180)
+				(at 15.24 6.35 180)
 				(length 3.81)
 				(name "HR11+"
 					(effects
@@ -2993,7 +2345,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 7.62 180)
+				(at 15.24 -35.56 180)
 				(length 3.81)
 				(name "~{HR11-}"
 					(effects
@@ -3011,7 +2363,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3030,7 +2382,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3049,7 +2401,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -1.27 180)
+				(at 15.24 3.81 180)
 				(length 3.81)
 				(name "HR12+"
 					(effects
@@ -3067,7 +2419,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -3.81 180)
+				(at 15.24 -38.1 180)
 				(length 3.81)
 				(name "~{HR12-}"
 					(effects
@@ -3085,7 +2437,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3104,7 +2456,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3123,7 +2475,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -12.7 180)
+				(at 15.24 1.27 180)
 				(length 3.81)
 				(name "HR13+"
 					(effects
@@ -3141,7 +2493,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -15.24 180)
+				(at 15.24 -40.64 180)
 				(length 3.81)
 				(name "~{HR13-}"
 					(effects
@@ -3159,7 +2511,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3178,7 +2530,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3197,7 +2549,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -24.13 180)
+				(at 15.24 -1.27 180)
 				(length 3.81)
 				(name "HR14+"
 					(effects
@@ -3215,7 +2567,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -26.67 180)
+				(at 15.24 -43.18 180)
 				(length 3.81)
 				(name "~{HR14-}"
 					(effects
@@ -3233,7 +2585,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3252,7 +2604,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3271,7 +2623,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -35.56 180)
+				(at 15.24 -3.81 180)
 				(length 3.81)
 				(name "HR15+"
 					(effects
@@ -3289,7 +2641,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -38.1 180)
+				(at 15.24 -45.72 180)
 				(length 3.81)
 				(name "~{HR15-}"
 					(effects
@@ -3307,7 +2659,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3326,7 +2678,653 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -15.24 34.29 0)
+				(length 3.81)
+				(name "HT0+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at -15.24 -7.62 0)
+				(length 3.81)
+				(name "~{HT0-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive non_logic
+				(at -15.24 52.07 0)
+				(length 3.81)
+				(name "~{PRSNT2}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -15.24 31.75 0)
+				(length 3.81)
+				(name "HT1+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at -15.24 -10.16 0)
+				(length 3.81)
+				(name "~{HT1-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -15.24 29.21 0)
+				(length 3.81)
+				(name "HT2+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at -15.24 -12.7 0)
+				(length 3.81)
+				(name "~{HT2-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -15.24 26.67 0)
+				(length 3.81)
+				(name "HT3+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at -15.24 -15.24 0)
+				(length 3.81)
+				(name "~{HT3-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive non_logic
+				(at -15.24 49.53 0)
+				(length 3.81)
+				(name "~{PRSNT2}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -15.24 24.13 0)
+				(length 3.81)
+				(name "HT4+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at -15.24 -17.78 0)
+				(length 3.81)
+				(name "~{HT4-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -15.24 21.59 0)
+				(length 3.81)
+				(name "HT5+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at -15.24 -20.32 0)
+				(length 3.81)
+				(name "~{HT5-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -15.24 19.05 0)
+				(length 3.81)
+				(name "HT6+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B41"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at -15.24 -22.86 0)
+				(length 3.81)
+				(name "~{HT6-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B42"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B43"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B44"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -15.24 16.51 0)
+				(length 3.81)
+				(name "HT7+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B45"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output inverted
+				(at -15.24 -25.4 0)
+				(length 3.81)
+				(name "~{HT7-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B46"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
+				(length 3.81)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B47"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive non_logic
+				(at -15.24 46.99 0)
+				(length 3.81)
+				(name "~{PRSNT2}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B48"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3345,7 +3343,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 39.37 180)
+				(at -15.24 13.97 0)
 				(length 3.81)
 				(name "HT8+"
 					(effects
@@ -3363,7 +3361,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 36.83 180)
+				(at -15.24 -27.94 0)
 				(length 3.81)
 				(name "~{HT8-}"
 					(effects
@@ -3381,7 +3379,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3400,7 +3398,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3419,7 +3417,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 27.94 180)
+				(at -15.24 11.43 0)
 				(length 3.81)
 				(name "HT9+"
 					(effects
@@ -3437,7 +3435,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 25.4 180)
+				(at -15.24 -30.48 0)
 				(length 3.81)
 				(name "~{HT9-}"
 					(effects
@@ -3455,7 +3453,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3474,7 +3472,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3493,7 +3491,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 16.51 180)
+				(at -15.24 8.89 0)
 				(length 3.81)
 				(name "HT10+"
 					(effects
@@ -3511,7 +3509,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 13.97 180)
+				(at -15.24 -33.02 0)
 				(length 3.81)
 				(name "~{HT10-}"
 					(effects
@@ -3529,7 +3527,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3548,7 +3546,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3567,7 +3565,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 5.08 180)
+				(at -15.24 6.35 0)
 				(length 3.81)
 				(name "HT11+"
 					(effects
@@ -3585,7 +3583,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 2.54 180)
+				(at -15.24 -35.56 0)
 				(length 3.81)
 				(name "~{HT11-}"
 					(effects
@@ -3603,7 +3601,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3622,7 +3620,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3641,7 +3639,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -6.35 180)
+				(at -15.24 3.81 0)
 				(length 3.81)
 				(name "HT12+"
 					(effects
@@ -3659,7 +3657,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -8.89 180)
+				(at -15.24 -38.1 0)
 				(length 3.81)
 				(name "~{HT12-}"
 					(effects
@@ -3677,7 +3675,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3696,7 +3694,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3715,7 +3713,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -17.78 180)
+				(at -15.24 1.27 0)
 				(length 3.81)
 				(name "HT13+"
 					(effects
@@ -3733,7 +3731,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -20.32 180)
+				(at -15.24 -40.64 0)
 				(length 3.81)
 				(name "~{HT13-}"
 					(effects
@@ -3751,7 +3749,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3770,7 +3768,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3789,7 +3787,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -29.21 180)
+				(at -15.24 -1.27 0)
 				(length 3.81)
 				(name "HT14+"
 					(effects
@@ -3807,7 +3805,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -31.75 180)
+				(at -15.24 -43.18 0)
 				(length 3.81)
 				(name "~{HT14-}"
 					(effects
@@ -3825,7 +3823,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3844,7 +3842,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3863,7 +3861,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -40.64 180)
+				(at -15.24 -3.81 0)
 				(length 3.81)
 				(name "HT15+"
 					(effects
@@ -3881,7 +3879,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -43.18 180)
+				(at -15.24 -45.72 0)
 				(length 3.81)
 				(name "~{HT15-}"
 					(effects
@@ -3899,7 +3897,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -60.96 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -3918,7 +3916,7 @@
 				)
 			)
 			(pin passive inverted
-				(at -15.24 43.18 0)
+				(at -15.24 44.45 0)
 				(length 3.81)
 				(name "~{PRSNT2}"
 					(effects
@@ -3936,7 +3934,7 @@
 				)
 			)
 			(pin no_connect non_logic
-				(at -15.24 -40.64 0)
+				(at 15.24 43.18 180)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -3954,21 +3952,21 @@
 				)
 			)
 		)
-		(symbol "Card_PCIe_x16_3_1"
-			(unit_name "x16 Lanes (8-15)")
+		(symbol "Card_PCIe_x16_2_1"
+			(unit_name "x16 Lanes")
 			(rectangle
-				(start -11.43 48.26)
-				(end 11.43 -55.88)
+				(start -11.43 55.88)
+				(end 11.43 -57.15)
 				(stroke
-					(width 0)
+					(width 0.2032)
 					(type solid)
 				)
 				(fill
 					(type background)
 				)
 			)
-			(text "PCIe Device\nx16 / 2"
-				(at 0.254 -47.244 0)
+			(text "PCIe Device\nx16"
+				(at 0 -49.53 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -3985,7 +3983,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at -10.668 32.004 0)
+			(at -10.668 24.384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3995,7 +3993,7 @@
 			)
 		)
 		(property "Value" "Card_PCIe_x4"
-			(at 13.462 32.512 0)
+			(at 13.462 24.892 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4005,7 +4003,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PCBEdge:BUS_PCIexpress_x4"
-			(at -1.016 54.356 0)
+			(at -0.254 29.718 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4027,7 +4025,7 @@
 			)
 		)
 		(property "Description" "PCIe x4 Card device"
-			(at -0.508 23.114 0)
+			(at -0.508 15.494 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -4072,7 +4070,7 @@
 		(symbol "Card_PCIe_x4_1_0"
 			(unit_name "Power/Sideband")
 			(pin passive inverted
-				(at -19.05 -2.54 0)
+				(at -16.51 -5.08 0)
 				(length 3.81)
 				(name "~{PRSNT1}"
 					(effects
@@ -4090,7 +4088,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(name "+12V"
 					(effects
@@ -4108,7 +4106,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -4145,7 +4143,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 2.54 180)
+				(at 16.51 2.54 180)
 				(length 3.81)
 				(name "TCK"
 					(effects
@@ -4163,7 +4161,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 0 180)
+				(at 16.51 0 180)
 				(length 3.81)
 				(name "TDI"
 					(effects
@@ -4181,7 +4179,7 @@
 				)
 			)
 			(pin input line
-				(at 19.05 -2.54 180)
+				(at 16.51 -2.54 180)
 				(length 3.81)
 				(name "TDO"
 					(effects
@@ -4199,7 +4197,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 -5.08 180)
+				(at 16.51 -5.08 180)
 				(length 3.81)
 				(name "TMS"
 					(effects
@@ -4217,7 +4215,7 @@
 				)
 			)
 			(pin power_out line
-				(at -2.54 20.32 270)
+				(at 3.81 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+3.3V"
@@ -4236,7 +4234,7 @@
 				)
 			)
 			(pin power_out line
-				(at -2.54 20.32 270)
+				(at 3.81 20.32 270)
 				(length 3.81)
 				(name "+3.3V"
 					(effects
@@ -4253,8 +4251,8 @@
 					)
 				)
 			)
-			(pin input inverted
-				(at -19.05 2.54 0)
+			(pin open_collector inverted
+				(at -16.51 5.08 0)
 				(length 3.81)
 				(name "~{PERST}"
 					(effects
@@ -4272,7 +4270,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -4291,7 +4289,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -4310,7 +4308,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -4347,8 +4345,8 @@
 					)
 				)
 			)
-			(pin output clock
-				(at 19.05 12.7 180)
+			(pin open_collector clock
+				(at 16.51 11.43 180)
 				(length 3.81)
 				(name "SMCLK"
 					(effects
@@ -4365,8 +4363,8 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at 19.05 10.16 180)
+			(pin open_collector line
+				(at 16.51 8.89 180)
 				(length 3.81)
 				(name "SMDAT"
 					(effects
@@ -4403,7 +4401,7 @@
 				)
 			)
 			(pin power_out line
-				(at -2.54 20.32 270)
+				(at 3.81 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+3.3V"
@@ -4422,7 +4420,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 5.08 180)
+				(at 16.51 5.08 180)
 				(length 3.81)
 				(name "~{TRST}"
 					(effects
@@ -4440,7 +4438,7 @@
 				)
 			)
 			(pin power_out line
-				(at -10.16 20.32 270)
+				(at -3.81 20.32 270)
 				(length 3.81)
 				(name "3.3Vaux"
 					(effects
@@ -4458,7 +4456,7 @@
 				)
 			)
 			(pin open_collector inverted
-				(at -19.05 5.08 0)
+				(at -16.51 7.62 0)
 				(length 3.81)
 				(name "~{WAKE}"
 					(effects
@@ -4475,12 +4473,50 @@
 					)
 				)
 			)
+			(pin input line
+				(at -16.51 0 0)
+				(length 3.81)
+				(name "~{CLKREQ}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "RSVD" unspecified line)
+			)
+			(pin open_collector inverted
+				(at -16.51 2.54 0)
+				(length 3.81)
+				(name "~{PWRBRK}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "RSVD" unspecified line)
+			)
 		)
 		(symbol "Card_PCIe_x4_1_1"
 			(unit_name "Power/Sideband")
 			(rectangle
-				(start -15.24 16.51)
-				(end 15.24 -17.78)
+				(start -12.7 16.51)
+				(end 12.7 -17.78)
 				(stroke
 					(width 0)
 					(type solid)
@@ -4489,7 +4525,7 @@
 					(type background)
 				)
 			)
-			(text "PCIe Device\nPower/optbus"
+			(text "PCIe Device\nPower/Sideband"
 				(at 0.254 -9.906 0)
 				(effects
 					(font
@@ -4501,7 +4537,7 @@
 		(symbol "Card_PCIe_x4_2_0"
 			(unit_name "x4 Lanes")
 			(pin output clock
-				(at 15.24 26.67 180)
+				(at 15.24 19.05 180)
 				(length 3.81)
 				(name "REFCLK+"
 					(effects
@@ -4519,7 +4555,7 @@
 				)
 			)
 			(pin output inverted_clock
-				(at 15.24 24.13 180)
+				(at 15.24 16.51 180)
 				(length 3.81)
 				(name "~{REFCLK-}"
 					(effects
@@ -4537,7 +4573,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -4555,7 +4591,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 20.32 180)
+				(at 15.24 7.62 180)
 				(length 3.81)
 				(name "HR0+"
 					(effects
@@ -4573,7 +4609,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 17.78 180)
+				(at 15.24 -3.81 180)
 				(length 3.81)
 				(name "~{HR0-}"
 					(effects
@@ -4591,7 +4627,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4610,7 +4646,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -15.24 -21.59 0)
+				(at -15.24 11.43 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -4628,7 +4664,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4647,7 +4683,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 8.89 180)
+				(at 15.24 5.08 180)
 				(length 3.81)
 				(name "HR1+"
 					(effects
@@ -4665,7 +4701,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 6.35 180)
+				(at 15.24 -6.35 180)
 				(length 3.81)
 				(name "~{HR1-}"
 					(effects
@@ -4683,7 +4719,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4702,7 +4738,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4721,7 +4757,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -2.54 180)
+				(at 15.24 2.54 180)
 				(length 3.81)
 				(name "HR2+"
 					(effects
@@ -4739,7 +4775,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -5.08 180)
+				(at 15.24 -8.89 180)
 				(length 3.81)
 				(name "~{HR2-}"
 					(effects
@@ -4757,7 +4793,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4776,7 +4812,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4795,7 +4831,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -13.97 180)
+				(at 15.24 0 180)
 				(length 3.81)
 				(name "HR3+"
 					(effects
@@ -4813,7 +4849,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -16.51 180)
+				(at 15.24 -11.43 180)
 				(length 3.81)
 				(name "~{HR3-}"
 					(effects
@@ -4831,7 +4867,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4850,7 +4886,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -15.24 -19.05 0)
+				(at -15.24 13.97 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -4867,26 +4903,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -15.24 -13.97 0)
-				(length 3.81)
-				(name "RSVD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin output line
-				(at 15.24 15.24 180)
+				(at -15.24 7.62 0)
 				(length 3.81)
 				(name "HT0+"
 					(effects
@@ -4904,7 +4922,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 12.7 180)
+				(at -15.24 -3.81 0)
 				(length 3.81)
 				(name "~{HT0-}"
 					(effects
@@ -4922,7 +4940,7 @@
 				)
 			)
 			(pin passive non_logic
-				(at -15.24 26.67 0)
+				(at -15.24 19.05 0)
 				(length 3.81)
 				(name "~{PRSNT2}"
 					(effects
@@ -4940,7 +4958,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -4959,7 +4977,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 3.81 180)
+				(at -15.24 5.08 0)
 				(length 3.81)
 				(name "HT1+"
 					(effects
@@ -4977,7 +4995,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 1.27 180)
+				(at -15.24 -6.35 0)
 				(length 3.81)
 				(name "~{HT1-}"
 					(effects
@@ -4995,7 +5013,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -5014,7 +5032,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -5033,7 +5051,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -7.62 180)
+				(at -15.24 2.54 0)
 				(length 3.81)
 				(name "HT2+"
 					(effects
@@ -5051,7 +5069,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -10.16 180)
+				(at -15.24 -8.89 0)
 				(length 3.81)
 				(name "~{HT2-}"
 					(effects
@@ -5069,7 +5087,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -5088,7 +5106,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -5107,7 +5125,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -19.05 180)
+				(at -15.24 0 0)
 				(length 3.81)
 				(name "HT3+"
 					(effects
@@ -5125,7 +5143,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -21.59 180)
+				(at -15.24 -11.43 0)
 				(length 3.81)
 				(name "~{HT3-}"
 					(effects
@@ -5143,7 +5161,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -5161,26 +5179,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -15.24 -16.51 0)
-				(length 3.81)
-				(name "RSVD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B30"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin passive inverted
-				(at -15.24 24.13 0)
+				(at -15.24 16.51 0)
 				(length 3.81)
 				(name "~{PRSNT2}"
 					(effects
@@ -5198,7 +5198,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -35.56 90)
+				(at 0 -26.67 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -5220,8 +5220,8 @@
 		(symbol "Card_PCIe_x4_2_1"
 			(unit_name "x4 Lanes")
 			(rectangle
-				(start -11.43 30.48)
-				(end 11.43 -31.75)
+				(start -11.43 22.86)
+				(end 11.43 -22.86)
 				(stroke
 					(width 0.2032)
 					(type solid)
@@ -5231,7 +5231,7 @@
 				)
 			)
 			(text "PCIe Device\nx4"
-				(at 0.254 -24.638 0)
+				(at 0 -15.494 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -5248,7 +5248,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J"
-			(at -13.716 54.61 0)
+			(at -13.716 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5258,7 +5258,7 @@
 			)
 		)
 		(property "Value" "Card_PCIe_x8"
-			(at 13.462 54.61 0)
+			(at 13.462 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5290,7 +5290,7 @@
 			)
 		)
 		(property "Description" "PCIe x8 Card device"
-			(at -0.508 45.974 0)
+			(at -0.508 28.194 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -5335,7 +5335,7 @@
 		(symbol "Card_PCIe_x8_1_0"
 			(unit_name "Power/Sideband")
 			(pin passive inverted
-				(at -19.05 -2.54 0)
+				(at -16.51 -5.08 0)
 				(length 3.81)
 				(name "~{PRSNT1}"
 					(effects
@@ -5353,7 +5353,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(name "+12V"
 					(effects
@@ -5371,7 +5371,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -5408,7 +5408,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 2.54 180)
+				(at 16.51 2.54 180)
 				(length 3.81)
 				(name "TCK"
 					(effects
@@ -5426,7 +5426,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 0 180)
+				(at 16.51 0 180)
 				(length 3.81)
 				(name "TDI"
 					(effects
@@ -5444,7 +5444,7 @@
 				)
 			)
 			(pin input line
-				(at 19.05 -2.54 180)
+				(at 16.51 -2.54 180)
 				(length 3.81)
 				(name "TDO"
 					(effects
@@ -5462,7 +5462,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 -5.08 180)
+				(at 16.51 -5.08 180)
 				(length 3.81)
 				(name "TMS"
 					(effects
@@ -5480,7 +5480,7 @@
 				)
 			)
 			(pin power_out line
-				(at -2.54 20.32 270)
+				(at 3.81 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+3.3V"
@@ -5499,7 +5499,7 @@
 				)
 			)
 			(pin power_out line
-				(at -2.54 20.32 270)
+				(at 3.81 20.32 270)
 				(length 3.81)
 				(name "+3.3V"
 					(effects
@@ -5516,8 +5516,8 @@
 					)
 				)
 			)
-			(pin input inverted
-				(at -19.05 2.54 0)
+			(pin open_collector inverted
+				(at -16.51 5.08 0)
 				(length 3.81)
 				(name "~{PERST}"
 					(effects
@@ -5535,7 +5535,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -5554,7 +5554,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -5573,7 +5573,7 @@
 				)
 			)
 			(pin power_out line
-				(at 3.81 20.32 270)
+				(at 0 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+12V"
@@ -5610,8 +5610,8 @@
 					)
 				)
 			)
-			(pin output clock
-				(at 19.05 12.7 180)
+			(pin open_collector clock
+				(at 16.51 11.43 180)
 				(length 3.81)
 				(name "SMCLK"
 					(effects
@@ -5628,8 +5628,8 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at 19.05 10.16 180)
+			(pin open_collector line
+				(at 16.51 8.89 180)
 				(length 3.81)
 				(name "SMDAT"
 					(effects
@@ -5666,7 +5666,7 @@
 				)
 			)
 			(pin power_out line
-				(at -2.54 20.32 270)
+				(at 3.81 20.32 270)
 				(length 3.81)
 				(hide yes)
 				(name "+3.3V"
@@ -5685,7 +5685,7 @@
 				)
 			)
 			(pin output line
-				(at 19.05 5.08 180)
+				(at 16.51 5.08 180)
 				(length 3.81)
 				(name "~{TRST}"
 					(effects
@@ -5703,7 +5703,7 @@
 				)
 			)
 			(pin power_out line
-				(at -10.16 20.32 270)
+				(at -3.81 20.32 270)
 				(length 3.81)
 				(name "3.3Vaux"
 					(effects
@@ -5721,7 +5721,7 @@
 				)
 			)
 			(pin open_collector inverted
-				(at -19.05 5.08 0)
+				(at -16.51 7.62 0)
 				(length 3.81)
 				(name "~{WAKE}"
 					(effects
@@ -5738,12 +5738,50 @@
 					)
 				)
 			)
+			(pin input line
+				(at -16.51 0 0)
+				(length 3.81)
+				(name "~{CLKREQ}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "RSVD" unspecified line)
+			)
+			(pin open_collector inverted
+				(at -16.51 2.54 0)
+				(length 3.81)
+				(name "~{PWRBRK}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "RSVD" unspecified line)
+			)
 		)
 		(symbol "Card_PCIe_x8_1_1"
 			(unit_name "Power/Sideband")
 			(rectangle
-				(start -15.24 16.51)
-				(end 15.24 -17.78)
+				(start -12.7 16.51)
+				(end 12.7 -17.78)
 				(stroke
 					(width 0)
 					(type solid)
@@ -5752,7 +5790,7 @@
 					(type background)
 				)
 			)
-			(text "PCIe Device\nPower/optbus"
+			(text "PCIe Device\nPower/Sideband"
 				(at 0.254 -9.906 0)
 				(effects
 					(font
@@ -5764,7 +5802,7 @@
 		(symbol "Card_PCIe_x8_2_0"
 			(unit_name "x8 Lanes")
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -5782,7 +5820,7 @@
 				)
 			)
 			(pin output clock
-				(at 15.24 49.53 180)
+				(at 15.24 31.75 180)
 				(length 3.81)
 				(name "REFCLK+"
 					(effects
@@ -5800,7 +5838,7 @@
 				)
 			)
 			(pin output inverted_clock
-				(at 15.24 46.99 180)
+				(at 15.24 29.21 180)
 				(length 3.81)
 				(name "~{REFCLK-}"
 					(effects
@@ -5818,7 +5856,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -5837,7 +5875,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 43.18 180)
+				(at 15.24 17.78 180)
 				(length 3.81)
 				(name "HR0+"
 					(effects
@@ -5855,7 +5893,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 40.64 180)
+				(at 15.24 -3.81 180)
 				(length 3.81)
 				(name "~{HR0-}"
 					(effects
@@ -5873,7 +5911,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -5892,7 +5930,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -15.24 -41.91 0)
+				(at -15.24 21.59 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -5910,7 +5948,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -5929,7 +5967,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 31.75 180)
+				(at 15.24 15.24 180)
 				(length 3.81)
 				(name "HR1+"
 					(effects
@@ -5947,7 +5985,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 29.21 180)
+				(at 15.24 -6.35 180)
 				(length 3.81)
 				(name "~{HR1-}"
 					(effects
@@ -5965,7 +6003,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -5984,7 +6022,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6003,7 +6041,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 20.32 180)
+				(at 15.24 12.7 180)
 				(length 3.81)
 				(name "HR2+"
 					(effects
@@ -6021,7 +6059,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 17.78 180)
+				(at 15.24 -8.89 180)
 				(length 3.81)
 				(name "~{HR2-}"
 					(effects
@@ -6039,7 +6077,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6058,7 +6096,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6077,7 +6115,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 8.89 180)
+				(at 15.24 10.16 180)
 				(length 3.81)
 				(name "HR3+"
 					(effects
@@ -6095,7 +6133,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 6.35 180)
+				(at 15.24 -11.43 180)
 				(length 3.81)
 				(name "~{HR3-}"
 					(effects
@@ -6113,7 +6151,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6132,7 +6170,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -15.24 -39.37 0)
+				(at -15.24 24.13 0)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -6150,7 +6188,7 @@
 				)
 			)
 			(pin unspecified line
-				(at -15.24 -44.45 0)
+				(at 15.24 24.13 180)
 				(length 3.81)
 				(name "RSVD"
 					(effects
@@ -6168,7 +6206,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6187,7 +6225,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -2.54 180)
+				(at 15.24 7.62 180)
 				(length 3.81)
 				(name "HR4+"
 					(effects
@@ -6205,7 +6243,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -5.08 180)
+				(at 15.24 -13.97 180)
 				(length 3.81)
 				(name "~{HR4-}"
 					(effects
@@ -6223,7 +6261,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6242,7 +6280,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6261,7 +6299,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -13.97 180)
+				(at 15.24 5.08 180)
 				(length 3.81)
 				(name "HR5+"
 					(effects
@@ -6297,7 +6335,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6316,7 +6354,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6335,7 +6373,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -25.4 180)
+				(at 15.24 2.54 180)
 				(length 3.81)
 				(name "HR6+"
 					(effects
@@ -6353,7 +6391,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -27.94 180)
+				(at 15.24 -19.05 180)
 				(length 3.81)
 				(name "~{HR6-}"
 					(effects
@@ -6371,7 +6409,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6390,7 +6428,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6409,7 +6447,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -36.83 180)
+				(at 15.24 0 180)
 				(length 3.81)
 				(name "HR7+"
 					(effects
@@ -6427,7 +6465,7 @@
 				)
 			)
 			(pin input inverted
-				(at 15.24 -39.37 180)
+				(at 15.24 -21.59 180)
 				(length 3.81)
 				(name "~{HR7-}"
 					(effects
@@ -6445,7 +6483,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6463,26 +6501,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -15.24 -34.29 0)
-				(length 3.81)
-				(name "RSVD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6501,7 +6521,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 38.1 180)
+				(at -15.24 17.78 0)
 				(length 3.81)
 				(name "HT0+"
 					(effects
@@ -6519,7 +6539,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 35.56 180)
+				(at -15.24 -3.81 0)
 				(length 3.81)
 				(name "~{HT0-}"
 					(effects
@@ -6537,7 +6557,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6556,7 +6576,7 @@
 				)
 			)
 			(pin passive non_logic
-				(at -15.24 49.53 0)
+				(at -15.24 31.75 0)
 				(length 3.81)
 				(name "~{PRSNT2}"
 					(effects
@@ -6574,7 +6594,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6593,7 +6613,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 26.67 180)
+				(at -15.24 15.24 0)
 				(length 3.81)
 				(name "HT1+"
 					(effects
@@ -6611,7 +6631,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 24.13 180)
+				(at -15.24 -6.35 0)
 				(length 3.81)
 				(name "~{HT1-}"
 					(effects
@@ -6629,7 +6649,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6648,7 +6668,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6667,7 +6687,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 15.24 180)
+				(at -15.24 12.7 0)
 				(length 3.81)
 				(name "HT2+"
 					(effects
@@ -6685,7 +6705,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 12.7 180)
+				(at -15.24 -8.89 0)
 				(length 3.81)
 				(name "~{HT2-}"
 					(effects
@@ -6703,7 +6723,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6722,7 +6742,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6741,7 +6761,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 3.81 180)
+				(at -15.24 10.16 0)
 				(length 3.81)
 				(name "HT3+"
 					(effects
@@ -6759,7 +6779,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 1.27 180)
+				(at -15.24 -11.43 0)
 				(length 3.81)
 				(name "~{HT3-}"
 					(effects
@@ -6777,7 +6797,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6795,26 +6815,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -15.24 -36.83 0)
-				(length 3.81)
-				(name "RSVD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B30"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin passive non_logic
-				(at -15.24 46.99 0)
+				(at -15.24 29.21 0)
 				(length 3.81)
 				(name "~{PRSNT2}"
 					(effects
@@ -6832,7 +6834,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6851,7 +6853,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -7.62 180)
+				(at -15.24 7.62 0)
 				(length 3.81)
 				(name "HT4+"
 					(effects
@@ -6869,7 +6871,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -10.16 180)
+				(at -15.24 -13.97 0)
 				(length 3.81)
 				(name "~{HT4-}"
 					(effects
@@ -6887,7 +6889,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6906,7 +6908,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6925,7 +6927,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -19.05 180)
+				(at -15.24 5.08 0)
 				(length 3.81)
 				(name "HT5+"
 					(effects
@@ -6943,7 +6945,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -21.59 180)
+				(at -15.24 -16.51 0)
 				(length 3.81)
 				(name "~{HT5-}"
 					(effects
@@ -6961,7 +6963,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6980,7 +6982,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -6999,7 +7001,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -30.48 180)
+				(at -15.24 2.54 0)
 				(length 3.81)
 				(name "HT6+"
 					(effects
@@ -7017,7 +7019,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -33.02 180)
+				(at -15.24 -19.05 0)
 				(length 3.81)
 				(name "~{HT6-}"
 					(effects
@@ -7035,7 +7037,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -7054,7 +7056,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -7073,7 +7075,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -41.91 180)
+				(at -15.24 0 0)
 				(length 3.81)
 				(name "HT7+"
 					(effects
@@ -7091,7 +7093,7 @@
 				)
 			)
 			(pin output inverted
-				(at 15.24 -44.45 180)
+				(at -15.24 -21.59 0)
 				(length 3.81)
 				(name "~{HT7-}"
 					(effects
@@ -7109,7 +7111,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -7128,7 +7130,7 @@
 				)
 			)
 			(pin passive inverted
-				(at -15.24 44.45 0)
+				(at -15.24 26.67 0)
 				(length 3.81)
 				(name "~{PRSNT2}"
 					(effects
@@ -7146,7 +7148,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -59.69 90)
+				(at 0 -38.1 90)
 				(length 3.81)
 				(hide yes)
 				(name "GND"
@@ -7168,8 +7170,8 @@
 		(symbol "Card_PCIe_x8_2_1"
 			(unit_name "x8 Lanes")
 			(rectangle
-				(start -11.43 53.34)
-				(end 11.43 -55.88)
+				(start -11.43 35.56)
+				(end 11.43 -34.29)
 				(stroke
 					(width 0.2032)
 					(type solid)
@@ -7179,7 +7181,7 @@
 				)
 			)
 			(text "PCIe Device\nx8"
-				(at 0.254 -47.498 0)
+				(at -0.254 -26.162 0)
 				(effects
 					(font
 						(size 1.27 1.27)

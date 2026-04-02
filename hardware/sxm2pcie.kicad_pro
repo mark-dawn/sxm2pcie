@@ -310,6 +310,42 @@
     },
     "net_colors": null,
     "netclass_assignments": {
+      "/GPU NVLink/NVL0.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU NVLink/NVL0{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU NVLink/NVL1.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU NVLink/NVL1{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU NVLink/NVL2.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU NVLink/NVL2{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU NVLink/NVL3.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU NVLink/NVL3{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU NVLink/NVL4.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU NVLink/NVL4{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU NVLink/NVL5.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU NVLink/NVL5{NVL}": [
+        "HighSpeed"
+      ],
       "/GPU/HRDT0+": [
         "HighSpeed"
       ],
@@ -510,6 +546,138 @@
       ],
       "/GPU/{PCIE}": [
         "HighSpeed"
+      ],
+      "/GPU_NVLink/NVL0.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU_NVLink/NVL0{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU_NVLink/NVL1.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU_NVLink/NVL1{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU_NVLink/NVL2.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU_NVLink/NVL2{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU_NVLink/NVL3.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU_NVLink/NVL3{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU_NVLink/NVL4.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU_NVLink/NVL4{NVL}": [
+        "HighSpeed"
+      ],
+      "/GPU_NVLink/NVL5.NVL": [
+        "HighSpeed"
+      ],
+      "/GPU_NVLink/NVL5{NVL}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR0+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR1+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR10+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR11+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR12+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR13+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR14+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR15+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR2+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR3+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR4+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR5+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR6+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR7+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR8+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR9+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR0-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR1-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR10-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR11-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR12-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR13-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR14-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR15-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR2-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR3-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR4-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR5-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR6-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR7-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR8-}": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/~{HR9-}": [
+        "HighSpeed"
       ]
     },
     "netclass_patterns": [
@@ -687,7 +855,7 @@
         "uuid": "7736022a-ad1f-429f-9204-0148684ab97d"
       }
     ],
-    "used_designators": "#PWR7-8",
+    "used_designators": "A1,C1-32,J1",
     "variants": []
   },
   "sheets": [
@@ -696,28 +864,28 @@
       "sxm2pcie"
     ],
     [
-      "869b4a2b-3e9c-4f82-abdb-7ff593c2725e",
-      "PCIe card"
-    ],
-    [
-      "6fc8732f-eff6-4376-bf3b-b6c9e9b7de1a",
+      "87d341c3-e79a-42e7-a71d-26b480335a95",
       "GPU"
     ],
     [
-      "f23898f5-8946-424d-94ea-9b76f3885d1b",
-      "GPU_NVLink"
+      "1f3934e3-bc33-4ef9-b3c8-45a39e8bb190",
+      "GPU NVLink"
     ],
     [
-      "069ad1d7-f014-4a34-8d6c-ad66d3680c74",
+      "2df06a5b-89aa-49f3-ac3a-fdd54a69e9b5",
       "Orchestration"
     ],
     [
-      "82740c02-dad8-4c10-8f1d-390264d5a93e",
-      "Front bracket"
+      "d55b387d-fff6-465a-9f25-d0831717cee2",
+      "IO"
     ],
     [
-      "51688d4f-5194-43e1-8e14-dcbb236351a6",
-      "power"
+      "448e0e9a-be6a-4d80-a7b7-194ea4e4e555",
+      "PCIe connection"
+    ],
+    [
+      "48b3b814-7d4a-41af-9350-c3d2f6b6fb9d",
+      "Power regulation"
     ]
   ],
   "text_variables": {},

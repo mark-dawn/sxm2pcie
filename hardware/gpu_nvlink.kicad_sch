@@ -15207,6 +15207,72 @@
 			(embedded_fonts no)
 		)
 	)
+	(hierarchical_label "NVL4{NVL}"
+		(shape bidirectional)
+		(at 92.71 146.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "53e1a279-28d3-46a3-9f6c-c9835c268e15")
+	)
+	(hierarchical_label "NVL3{NVL}"
+		(shape bidirectional)
+		(at 92.71 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "609f3eeb-a2de-43f8-bda2-8fea22598700")
+	)
+	(hierarchical_label "NVL2{NVL}"
+		(shape bidirectional)
+		(at 92.71 151.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7b0a002c-7204-40c2-96b0-80a844069bdd")
+	)
+	(hierarchical_label "NVL5{NVL}"
+		(shape bidirectional)
+		(at 92.71 143.51 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7e4f6d6a-144f-4957-9517-2db26f96a810")
+	)
+	(hierarchical_label "NVL0{NVL}"
+		(shape bidirectional)
+		(at 92.71 156.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "99f3a217-3e41-4add-b9d2-96a28eac4f91")
+	)
+	(hierarchical_label "NVL1{NVL}"
+		(shape bidirectional)
+		(at 92.71 153.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fd0ab3b8-e5dd-4235-8d54-5a0c8cba019b")
+	)
 	(symbol
 		(lib_id "Nvidia_SXM:SXM2")
 		(at 214.63 116.84 270)
@@ -17674,7 +17740,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/f23898f5-8946-424d-94ea-9b76f3885d1b"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/1f3934e3-bc33-4ef9-b3c8-45a39e8bb190"
 					(reference "A1")
 					(unit 8)
 				)
@@ -20148,7 +20214,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/f23898f5-8946-424d-94ea-9b76f3885d1b"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/1f3934e3-bc33-4ef9-b3c8-45a39e8bb190"
 					(reference "A1")
 					(unit 7)
 				)
@@ -22624,7 +22690,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/f23898f5-8946-424d-94ea-9b76f3885d1b"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/1f3934e3-bc33-4ef9-b3c8-45a39e8bb190"
 					(reference "A1")
 					(unit 4)
 				)
@@ -25100,7 +25166,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/f23898f5-8946-424d-94ea-9b76f3885d1b"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/1f3934e3-bc33-4ef9-b3c8-45a39e8bb190"
 					(reference "A1")
 					(unit 5)
 				)
@@ -27574,7 +27640,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/f23898f5-8946-424d-94ea-9b76f3885d1b"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/1f3934e3-bc33-4ef9-b3c8-45a39e8bb190"
 					(reference "A1")
 					(unit 9)
 				)
@@ -30048,7 +30114,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/f23898f5-8946-424d-94ea-9b76f3885d1b"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/1f3934e3-bc33-4ef9-b3c8-45a39e8bb190"
 					(reference "A1")
 					(unit 6)
 				)

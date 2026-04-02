@@ -15722,67 +15722,67 @@
 		(uuid "96bbb029-55bd-4f27-a86c-88912e8be7d2")
 	)
 	(no_connect
-		(at 186.69 101.6)
+		(at 209.55 90.17)
 		(uuid "176d7c6a-27fc-4517-9e00-d40e22ca037a")
 	)
 	(no_connect
-		(at 224.79 111.76)
+		(at 247.65 100.33)
 		(uuid "2196a2c6-031f-4428-ace5-d2555f7f7cba")
 	)
 	(no_connect
-		(at 186.69 119.38)
+		(at 209.55 107.95)
 		(uuid "288c1d2d-a9ff-4fcd-8c3a-517f633874af")
 	)
 	(no_connect
-		(at 224.79 109.22)
+		(at 247.65 97.79)
 		(uuid "31d7db8d-913b-48c7-abbd-88d1c35b9395")
 	)
 	(no_connect
-		(at 186.69 109.22)
+		(at 209.55 97.79)
 		(uuid "41fc4226-a5ea-4a53-9195-632c47836870")
 	)
 	(no_connect
-		(at 186.69 104.14)
+		(at 209.55 92.71)
 		(uuid "4a76ce9e-5c4e-454f-9f18-0f502c50dc7f")
 	)
 	(no_connect
-		(at 224.79 119.38)
+		(at 247.65 107.95)
 		(uuid "57397d30-ba47-4c1c-acf7-e2f6fb0f7000")
 	)
 	(no_connect
-		(at 186.69 116.84)
+		(at 209.55 105.41)
 		(uuid "681922b2-b8f0-4dd2-b9ff-a29382e5d538")
 	)
 	(no_connect
-		(at 224.79 106.68)
+		(at 247.65 95.25)
 		(uuid "76762965-8579-4b16-bbba-6cccc2f7ec23")
 	)
 	(no_connect
-		(at 224.79 114.3)
+		(at 247.65 102.87)
 		(uuid "78c83b47-3e82-4369-be15-541350f6e749")
 	)
 	(no_connect
-		(at 186.69 111.76)
+		(at 209.55 100.33)
 		(uuid "7d73a49c-cefc-488e-b873-8e2089a21a6a")
 	)
 	(no_connect
-		(at 224.79 116.84)
+		(at 247.65 105.41)
 		(uuid "c3272971-b480-4346-9f53-7c228ecd4190")
 	)
 	(no_connect
-		(at 186.69 114.3)
+		(at 209.55 102.87)
 		(uuid "ce636517-2bf3-4a6d-8eb1-663bca5b0db7")
 	)
 	(no_connect
-		(at 224.79 104.14)
+		(at 247.65 92.71)
 		(uuid "d5c776ee-f604-4256-aa2b-caab73ad9d29")
 	)
 	(no_connect
-		(at 186.69 106.68)
+		(at 209.55 95.25)
 		(uuid "db943d74-b937-4ba5-afe8-3ec40d1cf43b")
 	)
 	(no_connect
-		(at 224.79 101.6)
+		(at 247.65 90.17)
 		(uuid "dd7f1cca-cdfd-4894-9fe9-caf3c3431c8f")
 	)
 	(bus_entry
@@ -15822,15 +15822,6 @@
 		(uuid "07f480b5-d695-46d4-ab7d-05378a8d0b84")
 	)
 	(bus_entry
-		(at 240.03 90.17)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09179c4f-ce3b-40ce-9d89-799f32f8a175")
-	)
-	(bus_entry
 		(at 121.92 71.12)
 		(size 2.54 -2.54)
 		(stroke
@@ -15838,6 +15829,15 @@
 			(type default)
 		)
 		(uuid "0e39e689-e36a-4581-bfe7-59d1d2572f14")
+	)
+	(bus_entry
+		(at 260.35 78.74)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "103e30c8-300e-436a-8759-14e041986d57")
 	)
 	(bus_entry
 		(at 64.77 82.55)
@@ -15939,15 +15939,6 @@
 		(uuid "27a57a05-2650-4a0f-93f0-62eb86c1ddda")
 	)
 	(bus_entry
-		(at 240.03 87.63)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2877fb2f-fc91-481e-ae89-566eead88ebc")
-	)
-	(bus_entry
 		(at 121.92 82.55)
 		(size 2.54 -2.54)
 		(stroke
@@ -16011,6 +16002,15 @@
 		(uuid "49a4d9bf-741b-4d2a-9f74-de59299d84fa")
 	)
 	(bus_entry
+		(at 260.35 73.66)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cf1dd99-d96c-4990-8b02-5f58e7477781")
+	)
+	(bus_entry
 		(at 64.77 41.91)
 		(size 2.54 -2.54)
 		(stroke
@@ -16029,15 +16029,6 @@
 		(uuid "53b7fe7d-8c48-4340-963a-3f1b00f68478")
 	)
 	(bus_entry
-		(at 240.03 92.71)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d47461a-aecb-4c51-bca4-40785c994121")
-	)
-	(bus_entry
 		(at 121.92 93.98)
 		(size 2.54 -2.54)
 		(stroke
@@ -16045,6 +16036,15 @@
 			(type default)
 		)
 		(uuid "5fc6c5ec-cbbb-4df3-958a-f2543e010fca")
+	)
+	(bus_entry
+		(at 260.35 76.2)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63beab44-329f-4ba3-848c-8b0b9c5b7c8e")
 	)
 	(bus_entry
 		(at 121.92 39.37)
@@ -16146,6 +16146,15 @@
 		(uuid "7ceee368-5df4-471e-8d9e-413b43f0018a")
 	)
 	(bus_entry
+		(at 262.89 55.88)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "801030a8-d04a-4441-9ba1-7471d4e53d91")
+	)
+	(bus_entry
 		(at 64.77 59.69)
 		(size 2.54 -2.54)
 		(stroke
@@ -16236,6 +16245,24 @@
 		(uuid "904e2e86-054f-4cac-b43a-1a7276058756")
 	)
 	(bus_entry
+		(at 260.35 81.28)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94605c9d-3e67-479a-8347-71312793fa77")
+	)
+	(bus_entry
+		(at 260.35 83.82)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9582fdb1-8ed1-4c7b-9095-cb03286251a5")
+	)
+	(bus_entry
 		(at 121.92 87.63)
 		(size 2.54 -2.54)
 		(stroke
@@ -16270,15 +16297,6 @@
 			(type default)
 		)
 		(uuid "bc13f0a3-2770-4ab1-b5db-b07672fb05a7")
-	)
-	(bus_entry
-		(at 240.03 82.55)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be134df6-5ff0-4315-9f7f-d36efccc0c45")
 	)
 	(bus_entry
 		(at 121.92 124.46)
@@ -16407,13 +16425,13 @@
 		(uuid "e8e0b535-9349-40b3-9f70-81dafa593837")
 	)
 	(bus_entry
-		(at 240.03 85.09)
+		(at 262.89 58.42)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f08af93a-b9f0-443f-975c-ecdfe669999c")
+		(uuid "edf6ca7e-e82d-4bb0-ba57-8c2a81999054")
 	)
 	(bus_entry
 		(at 64.77 96.52)
@@ -16504,9 +16522,19 @@
 		)
 		(uuid "0e3280a1-52c6-46ed-91a7-142fa8819598")
 	)
+	(wire
+		(pts
+			(xy 247.65 58.42) (xy 260.35 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0eb8b9f8-5fd9-41de-9992-971f6d95d78d")
+	)
 	(bus
 		(pts
-			(xy 240.03 80.01) (xy 240.03 92.71)
+			(xy 262.89 76.2) (xy 262.89 86.36)
 		)
 		(stroke
 			(width 0)
@@ -16536,7 +16564,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 95.25) (xy 237.49 95.25)
+			(xy 247.65 83.82) (xy 260.35 83.82)
 		)
 		(stroke
 			(width 0)
@@ -16586,7 +16614,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 90.17) (xy 237.49 90.17)
+			(xy 247.65 78.74) (xy 260.35 78.74)
 		)
 		(stroke
 			(width 0)
@@ -16596,7 +16624,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 87.63) (xy 237.49 87.63)
+			(xy 247.65 76.2) (xy 260.35 76.2)
 		)
 		(stroke
 			(width 0)
@@ -16656,7 +16684,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 92.71) (xy 237.49 92.71)
+			(xy 247.65 81.28) (xy 260.35 81.28)
 		)
 		(stroke
 			(width 0)
@@ -16703,6 +16731,16 @@
 			(type default)
 		)
 		(uuid "5f7302df-1579-4768-ad05-28a6cc65c6b7")
+	)
+	(bus
+		(pts
+			(xy 262.89 55.88) (xy 262.89 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "607a0843-5952-4177-9a59-14df39013443")
 	)
 	(wire
 		(pts
@@ -16856,7 +16894,17 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 85.09) (xy 237.49 85.09)
+			(xy 247.65 60.96) (xy 260.35 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f9cf6ab-fcf0-4777-9999-21293fc9b5f0")
+	)
+	(wire
+		(pts
+			(xy 247.65 73.66) (xy 260.35 73.66)
 		)
 		(stroke
 			(width 0)
@@ -16976,7 +17024,7 @@
 	)
 	(bus
 		(pts
-			(xy 240.03 80.01) (xy 271.78 80.01)
+			(xy 262.89 86.36) (xy 267.97 86.36)
 		)
 		(stroke
 			(width 0)
@@ -17083,6 +17131,16 @@
 			(type default)
 		)
 		(uuid "cd359f0f-7337-4910-a27f-fdb001c47a79")
+	)
+	(bus
+		(pts
+			(xy 267.97 55.88) (xy 262.89 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3579bdb-9068-4020-aed1-34009ca93028")
 	)
 	(wire
 		(pts
@@ -17255,7 +17313,7 @@
 		(uuid "193c3293-db6a-45be-b1ed-016a6a427419")
 	)
 	(label "JTAG.TCLK"
-		(at 227.33 90.17 0)
+		(at 250.19 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17325,7 +17383,7 @@
 		(uuid "30de22c2-375e-4622-be81-741b8b9114ae")
 	)
 	(label "JTAG.~{TRST}"
-		(at 227.33 85.09 0)
+		(at 250.19 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17405,7 +17463,7 @@
 		(uuid "5261b29d-a8e0-4a0d-aa4f-5ac7c83333d8")
 	)
 	(label "JTAG.TMS"
-		(at 227.33 87.63 0)
+		(at 250.19 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17515,7 +17573,7 @@
 		(uuid "702abfaf-3f05-46e2-bdb5-6e3c4277f7f0")
 	)
 	(label "JTAG.TDI"
-		(at 227.33 95.25 0)
+		(at 250.19 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17585,7 +17643,7 @@
 		(uuid "8ebab545-fbb0-43cc-9cad-9315125f4dbf")
 	)
 	(label "JTAG.TDO"
-		(at 227.33 92.71 0)
+		(at 250.19 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17754,6 +17812,16 @@
 		)
 		(uuid "bfafa182-b010-4e62-a794-9dce96ac84f6")
 	)
+	(label "I2C.CLK"
+		(at 252.73 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c07103d9-1301-4fb1-b32f-29e96fad1818")
+	)
 	(label "HRDT15+"
 		(at 124.46 114.3 0)
 		(effects
@@ -17813,6 +17881,16 @@
 			(justify left bottom)
 		)
 		(uuid "d53fcc1f-e9dd-41d4-bc61-750146bc1c1f")
+	)
+	(label "I2C.CLK"
+		(at 252.73 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e09fbfcf-a497-4a24-80af-383a0933cd43")
 	)
 	(label "HTDR12-"
 		(at 124.46 87.63 0)
@@ -17904,6 +17982,17 @@
 		)
 		(uuid "ffcbd646-20aa-4c6f-8ab3-ba43b3ebb01a")
 	)
+	(hierarchical_label "I2C{DATA CLK}"
+		(shape bidirectional)
+		(at 267.97 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "44caa557-d157-45dd-a4cf-4fdeda03c455")
+	)
 	(hierarchical_label "{PCIE}"
 		(shape bidirectional)
 		(at 35.56 149.86 180)
@@ -17917,7 +18006,7 @@
 	)
 	(hierarchical_label "JTAG{JTAG}"
 		(shape bidirectional)
-		(at 271.78 80.01 0)
+		(at 267.97 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17928,7 +18017,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 214.63 59.69 0)
+		(at 237.49 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17939,7 +18028,7 @@
 		(fields_autoplaced yes)
 		(uuid "09454930-063a-4cb4-a0c2-ed8995363651")
 		(property "Reference" "#PWR08"
-			(at 214.63 63.5 0)
+			(at 237.49 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17950,7 +18039,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 214.63 54.61 0)
+			(at 237.49 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17960,7 +18049,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 214.63 59.69 0)
+			(at 237.49 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17971,7 +18060,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 59.69 0)
+			(at 237.49 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17982,7 +18071,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 214.63 59.69 0)
+			(at 237.49 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17997,7 +18086,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/6fc8732f-eff6-4376-bf3b-b6c9e9b7de1a"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
 					(reference "#PWR08")
 					(unit 1)
 				)
@@ -20473,7 +20562,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/6fc8732f-eff6-4376-bf3b-b6c9e9b7de1a"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
 					(reference "A1")
 					(unit 2)
 				)
@@ -20482,7 +20571,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 198.12 59.69 0)
+		(at 220.98 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20493,7 +20582,7 @@
 		(fields_autoplaced yes)
 		(uuid "355a2124-f291-4cf4-b74a-1def346053b2")
 		(property "Reference" "#PWR07"
-			(at 198.12 63.5 0)
+			(at 220.98 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20504,7 +20593,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 198.12 54.61 0)
+			(at 220.98 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20514,7 +20603,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.12 59.69 0)
+			(at 220.98 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20525,7 +20614,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 59.69 0)
+			(at 220.98 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20536,7 +20625,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 198.12 59.69 0)
+			(at 220.98 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20551,7 +20640,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/6fc8732f-eff6-4376-bf3b-b6c9e9b7de1a"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
 					(reference "#PWR07")
 					(unit 1)
 				)
@@ -20560,7 +20649,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 205.74 135.89 0)
+		(at 228.6 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20571,7 +20660,7 @@
 		(fields_autoplaced yes)
 		(uuid "413baedb-cdb6-4b41-a906-b629b7ac9a1c")
 		(property "Reference" "#PWR04"
-			(at 205.74 142.24 0)
+			(at 228.6 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20582,7 +20671,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 205.74 140.97 0)
+			(at 228.6 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20592,7 +20681,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 135.89 0)
+			(at 228.6 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20603,7 +20692,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 135.89 0)
+			(at 228.6 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20614,7 +20703,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 205.74 135.89 0)
+			(at 228.6 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20629,7 +20718,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/6fc8732f-eff6-4376-bf3b-b6c9e9b7de1a"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
 					(reference "#PWR04")
 					(unit 1)
 				)
@@ -20707,7 +20796,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/6fc8732f-eff6-4376-bf3b-b6c9e9b7de1a"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
 					(reference "#PWR05")
 					(unit 1)
 				)
@@ -20785,7 +20874,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/6fc8732f-eff6-4376-bf3b-b6c9e9b7de1a"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
 					(reference "#PWR06")
 					(unit 1)
 				)
@@ -20794,7 +20883,7 @@
 	)
 	(symbol
 		(lib_id "Nvidia_SXM:SXM2")
-		(at 205.74 97.79 0)
+		(at 228.6 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20805,7 +20894,7 @@
 		(fields_autoplaced yes)
 		(uuid "a2c317bb-43d2-45ff-b987-8a2035ba733d")
 		(property "Reference" "A1"
-			(at 207.8833 134.62 0)
+			(at 230.7433 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20816,7 +20905,7 @@
 			)
 		)
 		(property "Value" "SXM version 2"
-			(at 207.8833 137.16 0)
+			(at 230.7433 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20827,7 +20916,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 229.87 6.35 0)
+			(at 252.73 -5.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20838,7 +20927,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.87 6.35 0)
+			(at 252.73 -5.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20849,7 +20938,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 229.87 6.35 0)
+			(at 252.73 -5.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23261,7 +23350,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/6fc8732f-eff6-4376-bf3b-b6c9e9b7de1a"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
 					(reference "A1")
 					(unit 1)
 				)
@@ -25737,7 +25826,7 @@
 		)
 		(instances
 			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/6fc8732f-eff6-4376-bf3b-b6c9e9b7de1a"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
 					(reference "A1")
 					(unit 3)
 				)

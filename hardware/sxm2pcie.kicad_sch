@@ -7,188 +7,106 @@
 	(lib_symbols)
 	(bus
 		(pts
-			(xy 99.06 118.11) (xy 99.06 144.78)
+			(xy 177.8 133.35) (xy 203.2 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "061d4de4-62be-4fbc-8aa7-e56ec12bf36f")
-	)
-	(wire
-		(pts
-			(xy 90.17 99.06) (xy 115.57 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08ee3f7f-0ee5-487f-8c6b-be50c1004c93")
+		(uuid "08c8ab04-f463-404e-8a56-fa8779dbd375")
 	)
 	(bus
 		(pts
-			(xy 142.24 113.03) (xy 142.24 130.81)
+			(xy 177.8 120.65) (xy 203.2 120.65)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "09e53819-27b0-4a2c-af0e-3fbe166b6db8")
-	)
-	(wire
-		(pts
-			(xy 90.17 72.39) (xy 106.68 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16930536-3735-4a84-a389-99a6a2c60b70")
-	)
-	(wire
-		(pts
-			(xy 90.17 67.31) (xy 101.6 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "28f25f1d-3631-4f1b-a456-dbeb85fa2a83")
-	)
-	(wire
-		(pts
-			(xy 90.17 96.52) (xy 115.57 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38e46cf2-7df1-474f-8463-e4777f4c71fe")
+		(uuid "0e9e0b13-6425-46e2-8bca-3548d521bbdb")
 	)
 	(bus
 		(pts
-			(xy 90.17 104.14) (xy 115.57 104.14)
+			(xy 177.8 128.27) (xy 203.2 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "72d0ba9c-50e9-402b-bead-4e6c08d2bd15")
-	)
-	(wire
-		(pts
-			(xy 101.6 67.31) (xy 101.6 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79d4fab0-d4f7-407a-bdca-c8d4537a0b1e")
-	)
-	(wire
-		(pts
-			(xy 104.14 69.85) (xy 104.14 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6e83c85-1e07-447c-ba4f-aab06c27b422")
-	)
-	(wire
-		(pts
-			(xy 101.6 49.53) (xy 115.57 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf940728-6bb2-428d-af52-e8d8abb498e2")
-	)
-	(wire
-		(pts
-			(xy 106.68 54.61) (xy 106.68 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c547eea0-c657-462a-a020-0582a4e67d3f")
+		(uuid "312672aa-4d52-487a-8961-8af867df9585")
 	)
 	(bus
 		(pts
-			(xy 90.17 118.11) (xy 99.06 118.11)
+			(xy 177.8 130.81) (xy 203.2 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c9a76db8-5e1c-4a14-99e4-10ade6ddda35")
-	)
-	(wire
-		(pts
-			(xy 90.17 69.85) (xy 104.14 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca35e212-f15e-4722-8074-9bf672963afe")
-	)
-	(wire
-		(pts
-			(xy 104.14 52.07) (xy 115.57 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4e44e40-fe28-451e-96b3-b9d39017b808")
+		(uuid "c0a23523-0def-44b7-8cf5-558f602ea3fa")
 	)
 	(bus
 		(pts
-			(xy 90.17 101.6) (xy 115.57 101.6)
+			(xy 177.8 123.19) (xy 203.2 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e4e86974-cd5c-42f2-abfa-91cd7fbbbccf")
-	)
-	(wire
-		(pts
-			(xy 106.68 54.61) (xy 115.57 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee5f6158-1a1e-4d0c-9dee-37fe3711c06c")
+		(uuid "c0aaa529-b7d7-4629-b992-9bd6f46c156a")
 	)
 	(bus
 		(pts
-			(xy 99.06 144.78) (xy 115.57 144.78)
+			(xy 76.2 127) (xy 101.6 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f1edcbf3-4513-4842-a977-02ab5310e625")
+		(uuid "cf35be04-61a9-49e3-a146-b8d9c65987c2")
+	)
+	(bus
+		(pts
+			(xy 177.8 125.73) (xy 203.2 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0e1555f-592c-4703-b5fc-463a6bcf7349")
+	)
+	(rule_area
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(polyline
+			(pts
+				(xy 182.88 118.11) (xy 182.88 135.89) (xy 198.12 135.89) (xy 198.12 118.11)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid "32852f7e-34d5-47cb-8244-836c2d2cc6c3")
+		)
 	)
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 99.06 138.43 90)
-		(fields_autoplaced yes)
+		(at 190.5 135.89 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "26863d92-bc75-4208-97c4-12bca1c962a5")
+		(uuid "1854635a-6e59-40c0-821e-2c4676b259f3")
 		(property "Net Class" "HighSpeed"
-			(at 96.52 137.7315 90)
+			(at 191.1985 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -199,7 +117,42 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -163.83 55.88 0)
+			(at -43.18 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 88.9 127 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9a09fcc3-5387-4873-83e2-10b0edefb887")
+		(property "Net Class" "HighSpeed"
+			(at 89.5985 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -144.78 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -211,12 +164,13 @@
 		)
 	)
 	(sheet
-		(at 115.57 91.44)
-		(size 63.5 21.59)
+		(at 139.7 114.3)
+		(size 38.1 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -224,9 +178,115 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "069ad1d7-f014-4a34-8d6c-ad66d3680c74")
+		(uuid "1f3934e3-bc33-4ef9-b3c8-45a39e8bb190")
+		(property "Sheetname" "GPU NVLink"
+			(at 139.7 113.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "gpu_nvlink.kicad_sch"
+			(at 139.7 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "NVL0{NVL}" bidirectional
+			(at 177.8 120.65 0)
+			(uuid "87623359-f1f0-45e0-86bc-ad77eb9e4bb8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NVL1{NVL}" bidirectional
+			(at 177.8 123.19 0)
+			(uuid "baeedda9-d49b-49be-8ec4-f02d4be2cd27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NVL2{NVL}" bidirectional
+			(at 177.8 125.73 0)
+			(uuid "7e67e91e-a186-407a-b933-78d99aef4d75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NVL3{NVL}" bidirectional
+			(at 177.8 128.27 0)
+			(uuid "8f002d41-85c8-4c82-b7b2-448ac604a324")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NVL4{NVL}" bidirectional
+			(at 177.8 130.81 0)
+			(uuid "69614b42-7ebf-4a84-ba32-3df67fb18c25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NVL5{NVL}" bidirectional
+			(at 177.8 133.35 0)
+			(uuid "38bac67b-8d5f-4b29-9897-38e7547e88be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 76.2)
+		(size 76.2 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2df06a5b-89aa-49f3-ac3a-fdd54a69e9b5")
 		(property "Sheetname" "Orchestration"
-			(at 115.57 90.7284 0)
+			(at 101.6 75.4884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -237,7 +297,7 @@
 			)
 		)
 		(property "Sheetfile" "uC.kicad_sch"
-			(at 161.544 113.792 0)
+			(at 101.6 102.1846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -250,14 +310,14 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
-					(page "5")
+					(page "4")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 115.57 35.56)
-		(size 64.77 38.1)
+		(at 50.8 50.8)
+		(size 25.4 88.9)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -270,9 +330,145 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "51688d4f-5194-43e1-8e14-dcbb236351a6")
-		(property "Sheetname" "power"
-			(at 115.57 34.8484 0)
+		(uuid "448e0e9a-be6a-4d80-a7b7-194ea4e4e555")
+		(property "Sheetname" "PCIe connection"
+			(at 50.8 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pcie.kicad_sch"
+			(at 50.8 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "JTAG{JTAG}" bidirectional
+			(at 76.2 81.28 0)
+			(uuid "16505970-bc20-4567-812a-7fd902504ee9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SMB{DATA CLK}" bidirectional
+			(at 76.2 83.82 0)
+			(uuid "3bc48087-ee0f-4081-aa72-f7fd51636b47")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{PCIE}" bidirectional
+			(at 76.2 127 0)
+			(uuid "c6ee9397-ec22-4830-bade-6795d2921d86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{CLKREQ}" input
+			(at 76.2 92.71 0)
+			(uuid "7525c9aa-0878-4414-8386-57a2f6c4e668")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{RST_{PCIe}}" output
+			(at 76.2 95.25 0)
+			(uuid "5b41c399-876b-4649-a78f-0a9e8f9feb68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{PWRBRK}" bidirectional
+			(at 76.2 97.79 0)
+			(uuid "7cf1749f-25e9-48f9-bbfe-23fb7ee4b499")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3V3_{PCIe}" output
+			(at 76.2 54.61 0)
+			(uuid "109c5870-e900-4147-b77c-bccf631c5891")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+12V_{PCIe}" output
+			(at 76.2 57.15 0)
+			(uuid "32cfc2d9-efab-4b7a-8e76-bf41f66ed723")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AUX+3V3_{PCIe}" output
+			(at 76.2 59.69 0)
+			(uuid "d7635edd-d60d-4fae-8bd5-451ccc0c797b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 50.8)
+		(size 76.2 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "48b3b814-7d4a-41af-9350-c3d2f6b6fb9d")
+		(property "Sheetname" "Power regulation"
+			(at 101.6 50.0884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -283,7 +479,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 115.57 74.2446 0)
+			(at 101.6 64.0846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -302,8 +498,8 @@
 		)
 	)
 	(sheet
-		(at 115.57 130.81)
-		(size 31.75 26.67)
+		(at 101.6 114.3)
+		(size 38.1 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -316,9 +512,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "6fc8732f-eff6-4376-bf3b-b6c9e9b7de1a")
+		(uuid "87d341c3-e79a-42e7-a71d-26b480335a95")
 		(property "Sheetname" "GPU"
-			(at 115.57 130.0984 0)
+			(at 101.6 113.5884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -329,7 +525,7 @@
 			)
 		)
 		(property "Sheetfile" "gpu.kicad_sch"
-			(at 115.57 158.0646 0)
+			(at 101.6 140.2846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -339,9 +535,19 @@
 				(justify left top)
 			)
 		)
+		(pin "JTAG{JTAG}" bidirectional
+			(at 128.27 114.3 90)
+			(uuid "0092b2dc-633b-452e-8345-63b9d47c2cfe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(pin "{PCIE}" bidirectional
-			(at 115.57 144.78 180)
-			(uuid "85900401-c24a-4f11-95fc-7e541742cd22")
+			(at 101.6 127 180)
+			(uuid "55855217-8c55-48b5-86c6-7b58a3a6fafb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -349,181 +555,9 @@
 				(justify left)
 			)
 		)
-		(pin "JTAG{JTAG}" bidirectional
-			(at 142.24 130.81 90)
-			(uuid "516e6b1e-1f8f-454d-9b0e-dde0dd2a496d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
-					(page "3")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 200.66 63.5)
-		(size 31.75 58.42)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "82740c02-dad8-4c10-8f1d-390264d5a93e")
-		(property "Sheetname" "Front bracket"
-			(at 200.66 62.7884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "front_io.kicad_sch"
-			(at 200.66 122.5046 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
-					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 54.61 63.5)
-		(size 35.56 58.42)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "869b4a2b-3e9c-4f82-abdb-7ff593c2725e")
-		(property "Sheetname" "PCIe card"
-			(at 54.61 62.7884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "pcie.kicad_sch"
-			(at 54.61 122.5046 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "{PCIE}" bidirectional
-			(at 90.17 118.11 0)
-			(uuid "6b8805e4-4617-426d-b619-8ab837be306c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PCIe_+3V3" output
-			(at 90.17 67.31 0)
-			(uuid "d1d581a3-383c-4dc8-ae51-cfe33795a5e7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PCIe_+3V3_AUX" output
-			(at 90.17 69.85 0)
-			(uuid "544dde2f-6d0c-4217-ba49-5bfb35f6cbf4")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PCIe_+12V" output
-			(at 90.17 72.39 0)
-			(uuid "6d498113-9ea1-4851-b2f9-9ed53382fb19")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "~{PCIe_RST}" input
-			(at 90.17 96.52 0)
-			(uuid "daec111a-88e0-48fb-897f-f64f891e5a36")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "~{WAKE}" output
-			(at 90.17 99.06 0)
-			(uuid "268c8971-c791-43e1-8843-07a95c5a6cbf")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "JTAG{JTAG}" bidirectional
-			(at 90.17 104.14 0)
-			(uuid "30b623bb-0e0e-4aa4-a8cb-cd77aad66241")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SMB{DATA CLK}" bidirectional
-			(at 90.17 101.6 0)
-			(uuid "1df9ba6b-a7cd-47e0-b866-725095ce61fb")
+		(pin "I2C{DATA CLK}" bidirectional
+			(at 130.81 114.3 90)
+			(uuid "8a32008c-5b99-4fde-91aa-4cec6ce7efbe")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -540,8 +574,8 @@
 		)
 	)
 	(sheet
-		(at 147.32 130.81)
-		(size 31.75 26.67)
+		(at 203.2 76.2)
+		(size 25.4 63.5)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -554,9 +588,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "f23898f5-8946-424d-94ea-9b76f3885d1b")
-		(property "Sheetname" "GPU_NVLink"
-			(at 147.32 130.0984 0)
+		(uuid "d55b387d-fff6-465a-9f25-d0831717cee2")
+		(property "Sheetname" "IO"
+			(at 203.2 75.4884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -566,8 +600,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "gpu_nvlink.kicad_sch"
-			(at 147.32 158.0646 0)
+		(property "Sheetfile" "front_io.kicad_sch"
+			(at 203.2 140.2846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -577,10 +611,70 @@
 				(justify left top)
 			)
 		)
+		(pin "NVL0{NVL}" bidirectional
+			(at 203.2 120.65 180)
+			(uuid "ffee87d8-629b-4549-af35-c5e9e9ee0d6a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NVL1{NVL}" bidirectional
+			(at 203.2 123.19 180)
+			(uuid "b0d8a3a6-c233-4f57-81d6-9a8538fbd265")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NVL2{NVL}" bidirectional
+			(at 203.2 125.73 180)
+			(uuid "ffb3b85a-3a1c-4809-a79b-50100b26bd05")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NVL3{NVL}" bidirectional
+			(at 203.2 128.27 180)
+			(uuid "2330af56-00e4-40b0-906a-73b3b6c1a33e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NVL4{NVL}" bidirectional
+			(at 203.2 130.81 180)
+			(uuid "b8703b54-4390-4751-9590-69aef407da75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NVL5{NVL}" bidirectional
+			(at 203.2 133.35 180)
+			(uuid "db4d02c3-8264-44ca-a39c-d6ff3c1cb28f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
-					(page "4")
+					(page "5")
 				)
 			)
 		)
