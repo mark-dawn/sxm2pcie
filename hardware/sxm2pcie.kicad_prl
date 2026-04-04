@@ -56,8 +56,8 @@
   },
   "git": {
     "integration_disabled": false,
-    "repo_type": "",
-    "repo_username": "",
+    "repo_type": "https",
+    "repo_username": "mark-dawn",
     "ssh_key": ""
   },
   "meta": {

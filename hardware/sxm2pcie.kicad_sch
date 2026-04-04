@@ -346,6 +346,112 @@
 		)
 	)
 	(sheet
+		(at 139.7 114.3)
+		(size 38.1 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "46a878b1-f4d9-4ad1-b37e-fdd12718aa5c")
+		(property "Sheetname" "NVLink"
+			(at 139.7 113.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "NVLink.kicad_sch"
+			(at 139.7 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "NVL0{NVL CLK+ CLK-}" bidirectional
+			(at 177.8 120.65 0)
+			(uuid "81aeb218-ee1c-48b0-9b66-4958a1423b6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NVL1{NVL}" bidirectional
+			(at 177.8 123.19 0)
+			(uuid "bd1afb3f-6221-4955-ad2e-c28286820409")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NVL2{NVL}" bidirectional
+			(at 177.8 125.73 0)
+			(uuid "1838e69e-322b-4fae-b406-eeac0a821777")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NVL3{NVL}" bidirectional
+			(at 177.8 128.27 0)
+			(uuid "95ae7d4e-4ec5-47de-bdd2-224f05d1b1b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NVL4{NVL}" bidirectional
+			(at 177.8 130.81 0)
+			(uuid "064bf140-e9a3-4927-a275-22bc65017e18")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NVL5{NVL}" bidirectional
+			(at 177.8 133.35 0)
+			(uuid "1c50796a-57cc-4971-8623-aff5f26b94bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 101.6 50.8)
 		(size 76.2 12.7)
 		(exclude_from_sim no)
@@ -393,7 +499,7 @@
 	)
 	(sheet
 		(at 101.6 114.3)
-		(size 76.2 25.4)
+		(size 38.1 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -430,7 +536,7 @@
 			)
 		)
 		(pin "JTAG{JTAG}" bidirectional
-			(at 128.27 114.3 90)
+			(at 116.84 114.3 90)
 			(uuid "0092b2dc-633b-452e-8345-63b9d47c2cfe")
 			(effects
 				(font
@@ -450,7 +556,7 @@
 			)
 		)
 		(pin "I2C{DATA CLK}" bidirectional
-			(at 130.81 114.3 90)
+			(at 119.38 114.3 90)
 			(uuid "8a32008c-5b99-4fde-91aa-4cec6ce7efbe")
 			(effects
 				(font
@@ -459,9 +565,9 @@
 				(justify right)
 			)
 		)
-		(pin "NVL0{NVL CLK+ CLK-}" bidirectional
-			(at 177.8 120.65 0)
-			(uuid "22b2da3d-226c-4756-9111-066935d1fc9d")
+		(pin "PWR_ENABLED" input
+			(at 123.19 114.3 90)
+			(uuid "0cd27031-b4aa-4ba0-87b9-8ad1f270c644")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -469,9 +575,9 @@
 				(justify right)
 			)
 		)
-		(pin "NVL1{NVL}" bidirectional
-			(at 177.8 123.19 0)
-			(uuid "cdc1c4e8-023c-46b2-960f-bd84ee590508")
+		(pin "PWR_GOOD" output
+			(at 125.73 114.3 90)
+			(uuid "62361515-1c4e-4294-ae1b-0eccd4fca014")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -479,9 +585,9 @@
 				(justify right)
 			)
 		)
-		(pin "NVL2{NVL}" bidirectional
-			(at 177.8 125.73 0)
-			(uuid "0e18c3a2-c9a8-4eba-92b7-d764aa352110")
+		(pin "~{BRAKE}" input
+			(at 133.35 114.3 90)
+			(uuid "d34e6336-d884-4cc2-ac13-f5ee46bb8072")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -489,9 +595,9 @@
 				(justify right)
 			)
 		)
-		(pin "NVL3{NVL}" bidirectional
-			(at 177.8 128.27 0)
-			(uuid "063d9b8b-291e-459c-a880-e472757caa4e")
+		(pin "~{RESET}" input
+			(at 135.89 114.3 90)
+			(uuid "c66e6481-5d2c-4aa4-bfde-529b3980c121")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -499,19 +605,9 @@
 				(justify right)
 			)
 		)
-		(pin "NVL4{NVL}" bidirectional
-			(at 177.8 130.81 0)
-			(uuid "a46eae5d-49b6-4316-8ee3-002b19281e0d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "NVL5{NVL}" bidirectional
-			(at 177.8 133.35 0)
-			(uuid "b558126b-3f1c-4d59-b03f-0407a69123d3")
+		(pin "~{THERMAL_OVER}" output
+			(at 129.54 114.3 90)
+			(uuid "15e64c4d-c941-490c-9384-42c55c885267")
 			(effects
 				(font
 					(size 1.27 1.27)
