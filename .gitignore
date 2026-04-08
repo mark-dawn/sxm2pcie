@@ -6,3 +6,4 @@
 *.csv
 convert_pin.py
 *.FCBak
+*.3mf
