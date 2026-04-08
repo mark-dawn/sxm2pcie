@@ -5,3 +5,4 @@
 .zed
 *.csv
 convert_pin.py
+*.FCBak
