@@ -25,6 +25,26 @@
 		)
 		(uuid "0e9e0b13-6425-46e2-8bca-3548d521bbdb")
 	)
+	(wire
+		(pts
+			(xy 120.65 101.6) (xy 120.65 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20045386-b1c7-479d-a403-4e2c30ee0298")
+	)
+	(wire
+		(pts
+			(xy 139.7 101.6) (xy 139.7 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2764b238-30c2-4870-b2a9-37ed5739b9ad")
+	)
 	(bus
 		(pts
 			(xy 177.8 128.27) (xy 203.2 128.27)
@@ -34,6 +54,116 @@
 			(type default)
 		)
 		(uuid "312672aa-4d52-487a-8961-8af867df9585")
+	)
+	(bus
+		(pts
+			(xy 76.2 81.28) (xy 101.6 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4416a179-e7ce-45a6-8af0-9bdcff6ddeea")
+	)
+	(wire
+		(pts
+			(xy 135.89 101.6) (xy 135.89 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "470283a5-0906-4dd5-8b1d-324a9499405b")
+	)
+	(wire
+		(pts
+			(xy 76.2 54.61) (xy 101.6 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bb86032-77ec-4d8f-a0d9-b8cc1068ab52")
+	)
+	(wire
+		(pts
+			(xy 132.08 101.6) (xy 132.08 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cbbb621-22a7-4922-9eeb-277a6712e456")
+	)
+	(wire
+		(pts
+			(xy 76.2 57.15) (xy 101.6 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8efff33a-845e-4670-8e68-3e279a71d67a")
+	)
+	(wire
+		(pts
+			(xy 142.24 101.6) (xy 142.24 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1ce0998-6132-414e-bc5c-a0783a50ba15")
+	)
+	(wire
+		(pts
+			(xy 76.2 97.79) (xy 101.6 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a463ab34-6e91-4c03-9d21-c8f5e6bf7b84")
+	)
+	(bus
+		(pts
+			(xy 125.73 101.6) (xy 125.73 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad1223e5-aef6-48e8-bd0e-fcc27e1f616f")
+	)
+	(wire
+		(pts
+			(xy 129.54 101.6) (xy 129.54 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3495ceb-0df5-4a92-8453-dae61942359a")
+	)
+	(wire
+		(pts
+			(xy 76.2 95.25) (xy 101.6 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3af2ad8-5e09-45f7-ae9a-9aa340c4f9b4")
+	)
+	(bus
+		(pts
+			(xy 123.19 101.6) (xy 123.19 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b57d53ba-30f8-4e9a-99a4-0d73a486e358")
 	)
 	(bus
 		(pts
@@ -55,6 +185,16 @@
 		)
 		(uuid "c0aaa529-b7d7-4629-b992-9bd6f46c156a")
 	)
+	(wire
+		(pts
+			(xy 76.2 59.69) (xy 101.6 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1596ac8-7a77-43bd-a2ba-27a570c3355c")
+	)
 	(bus
 		(pts
 			(xy 76.2 127) (xy 101.6 127)
@@ -74,6 +214,26 @@
 			(type default)
 		)
 		(uuid "e0e1555f-592c-4703-b5fc-463a6bcf7349")
+	)
+	(wire
+		(pts
+			(xy 76.2 92.71) (xy 101.6 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8f437bb-a63a-4f83-b789-76fb930d8b26")
+	)
+	(bus
+		(pts
+			(xy 76.2 83.82) (xy 101.6 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9e1c88a-5afa-4513-8a65-097a05458e5d")
 	)
 	(rule_area
 		(exclude_from_sim no)
@@ -170,7 +330,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -191,7 +350,7 @@
 			)
 		)
 		(property "Sheetfile" "uC.kicad_sch"
-			(at 101.6 102.1846 0)
+			(at 158.496 102.362 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -199,6 +358,176 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "I2C_{GPU}{DATA CLK}" bidirectional
+			(at 125.73 101.6 270)
+			(uuid "7b758573-f15e-4c3c-bdac-760892af5691")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "JTAG_{GPU}{JTAG}" bidirectional
+			(at 123.19 101.6 270)
+			(uuid "a51b8fa0-ea66-4467-894d-74e560a0f11f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWR_ENABLED" output
+			(at 129.54 101.6 270)
+			(uuid "975b100f-c94e-4e7d-ab6d-d0affa4cb0eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWR_GOOD" input
+			(at 132.08 101.6 270)
+			(uuid "33cb3119-668d-442f-b1f5-89bfb8a98923")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{BRAKE_{GPU}}" output
+			(at 139.7 101.6 270)
+			(uuid "217f0a00-ad99-44a1-b52a-1fcd26a14df6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{RESET_{GPU}}" output
+			(at 142.24 101.6 270)
+			(uuid "556bfdb5-ef83-4e76-9478-f46bdecbd875")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{THERMAL_OVER}" input
+			(at 135.89 101.6 270)
+			(uuid "31e014bf-b9d4-4c5b-9291-f36402a57906")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_{PCIe}{DATA CLK}" bidirectional
+			(at 101.6 81.28 180)
+			(uuid "e8be60db-dda1-441f-9835-2011411fe026")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "JTAG_{PCIe}{JTAG}" bidirectional
+			(at 101.6 83.82 180)
+			(uuid "c6dc96b2-36a5-4f6a-92d4-a437138ad6bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{BRAKE_{PCIe}}" bidirectional
+			(at 101.6 97.79 180)
+			(uuid "197c2c6b-05f7-408d-9ceb-9f384b7563ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{CLKREQ}" output
+			(at 101.6 92.71 180)
+			(uuid "5bd146b8-df9d-45b4-8af4-ee13101714eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{RESET_{PCIe}}" input
+			(at 101.6 95.25 180)
+			(uuid "7aaed9fc-bcf8-4993-a2d3-5e02c56e9f48")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CURRENT_ALERT" output
+			(at 177.8 93.98 0)
+			(uuid "1f3d8db4-bd9f-4b9b-9376-be497cd54719")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EXTERNAL_POWER_GOOD" output
+			(at 177.8 83.82 0)
+			(uuid "15f456f0-5632-4f4e-8cf9-31bb515d6c8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPU_ONLINE" output
+			(at 177.8 86.36 0)
+			(uuid "550e580f-a233-4648-a27a-956f8bdb6fba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "JTAG_ON_{GPU}" output
+			(at 120.65 101.6 270)
+			(uuid "d741cd49-0df8-43cd-9aba-fe25a427faa8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "THERMAL_ALERT" output
+			(at 177.8 91.44 0)
+			(uuid "55c6acdc-5106-4fff-a74e-e48d5303f796")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -248,7 +577,7 @@
 			)
 		)
 		(pin "JTAG{JTAG}" bidirectional
-			(at 76.2 81.28 0)
+			(at 76.2 83.82 0)
 			(uuid "16505970-bc20-4567-812a-7fd902504ee9")
 			(effects
 				(font
@@ -258,7 +587,7 @@
 			)
 		)
 		(pin "SMB{DATA CLK}" bidirectional
-			(at 76.2 83.82 0)
+			(at 76.2 81.28 0)
 			(uuid "3bc48087-ee0f-4081-aa72-f7fd51636b47")
 			(effects
 				(font
@@ -287,7 +616,7 @@
 				(justify right)
 			)
 		)
-		(pin "~{RST_{PCIe}}" output
+		(pin "~{RESET}" output
 			(at 76.2 95.25 0)
 			(uuid "5b41c399-876b-4649-a78f-0a9e8f9feb68")
 			(effects
@@ -307,7 +636,7 @@
 				(justify right)
 			)
 		)
-		(pin "+3V3_{PCIe}" output
+		(pin "+3V3" output
 			(at 76.2 54.61 0)
 			(uuid "109c5870-e900-4147-b77c-bccf631c5891")
 			(effects
@@ -317,7 +646,7 @@
 				(justify right)
 			)
 		)
-		(pin "+12V_{PCIe}" output
+		(pin "+12V" output
 			(at 76.2 57.15 0)
 			(uuid "32cfc2d9-efab-4b7a-8e76-bf41f66ed723")
 			(effects
@@ -327,7 +656,7 @@
 				(justify right)
 			)
 		)
-		(pin "AUX+3V3_{PCIe}" output
+		(pin "AUX+3V3" output
 			(at 76.2 59.69 0)
 			(uuid "d7635edd-d60d-4fae-8bd5-451ccc0c797b")
 			(effects
@@ -346,8 +675,8 @@
 		)
 	)
 	(sheet
-		(at 139.7 114.3)
-		(size 38.1 25.4)
+		(at 146.05 114.3)
+		(size 31.75 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -362,7 +691,7 @@
 		)
 		(uuid "46a878b1-f4d9-4ad1-b37e-fdd12718aa5c")
 		(property "Sheetname" "NVLink"
-			(at 139.7 113.5884 0)
+			(at 146.05 113.5884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -373,7 +702,7 @@
 			)
 		)
 		(property "Sheetfile" "NVLink.kicad_sch"
-			(at 139.7 140.2846 0)
+			(at 146.05 140.2846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -489,6 +818,46 @@
 				(justify left top)
 			)
 		)
+		(pin "+3V3_{PCIe}" input
+			(at 101.6 54.61 180)
+			(uuid "9d9b632e-7c0b-45ba-a754-d6bfdd133876")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_{PCIe}" input
+			(at 101.6 57.15 180)
+			(uuid "fa49af51-b5e4-4d9b-8a7b-d1fdf2e29f0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AUX+3V3_{PCIe}" input
+			(at 101.6 59.69 180)
+			(uuid "3e86cf1f-0a1f-4d49-bd4f-69f762bda471")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_{ext}" input
+			(at 177.8 57.15 0)
+			(uuid "de4de6a2-85aa-42f9-9011-8a5dcb9e0772")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
@@ -499,7 +868,7 @@
 	)
 	(sheet
 		(at 101.6 114.3)
-		(size 38.1 25.4)
+		(size 44.45 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -536,7 +905,7 @@
 			)
 		)
 		(pin "JTAG{JTAG}" bidirectional
-			(at 116.84 114.3 90)
+			(at 123.19 114.3 90)
 			(uuid "0092b2dc-633b-452e-8345-63b9d47c2cfe")
 			(effects
 				(font
@@ -556,7 +925,7 @@
 			)
 		)
 		(pin "I2C{DATA CLK}" bidirectional
-			(at 119.38 114.3 90)
+			(at 125.73 114.3 90)
 			(uuid "8a32008c-5b99-4fde-91aa-4cec6ce7efbe")
 			(effects
 				(font
@@ -566,7 +935,7 @@
 			)
 		)
 		(pin "PWR_ENABLED" input
-			(at 123.19 114.3 90)
+			(at 129.54 114.3 90)
 			(uuid "0cd27031-b4aa-4ba0-87b9-8ad1f270c644")
 			(effects
 				(font
@@ -576,7 +945,7 @@
 			)
 		)
 		(pin "PWR_GOOD" output
-			(at 125.73 114.3 90)
+			(at 132.08 114.3 90)
 			(uuid "62361515-1c4e-4294-ae1b-0eccd4fca014")
 			(effects
 				(font
@@ -586,7 +955,7 @@
 			)
 		)
 		(pin "~{BRAKE}" input
-			(at 133.35 114.3 90)
+			(at 139.7 114.3 90)
 			(uuid "d34e6336-d884-4cc2-ac13-f5ee46bb8072")
 			(effects
 				(font
@@ -596,7 +965,7 @@
 			)
 		)
 		(pin "~{RESET}" input
-			(at 135.89 114.3 90)
+			(at 142.24 114.3 90)
 			(uuid "c66e6481-5d2c-4aa4-bfde-529b3980c121")
 			(effects
 				(font
@@ -606,8 +975,18 @@
 			)
 		)
 		(pin "~{THERMAL_OVER}" output
-			(at 129.54 114.3 90)
+			(at 135.89 114.3 90)
 			(uuid "15e64c4d-c941-490c-9384-42c55c885267")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SEL_{JTAG}" input
+			(at 120.65 114.3 90)
+			(uuid "165c51c2-5b0f-45ec-8c2d-ce91d3a5e35e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -624,8 +1003,8 @@
 		)
 	)
 	(sheet
-		(at 203.2 76.2)
-		(size 38.1 63.5)
+		(at 203.2 50.8)
+		(size 38.1 88.9)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -640,7 +1019,7 @@
 		)
 		(uuid "d55b387d-fff6-465a-9f25-d0831717cee2")
 		(property "Sheetname" "IO"
-			(at 203.2 75.4884 0)
+			(at 203.2 50.0884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

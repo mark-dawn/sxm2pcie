@@ -4,5 +4,2008 @@
 	(generator_version "10.0")
 	(uuid "0021c1a1-ba38-46bd-9335-ba3cae7a0163")
 	(paper "A4")
-	(lib_symbols)
+	(lib_symbols
+		(symbol "Connector_Generic:Conn_02x04_Odd_Even"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 1.27 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_02x04_Odd_Even"
+				(at 1.27 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, double row, 02x04, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_02x04_Odd_Even_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 3.81 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 2.667)
+					(end 2.54 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -4.953)
+					(end 2.54 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text_box "uC\nTODO: find a  good one"
+		(exclude_from_sim no)
+		(at 116.84 63.5 0)
+		(size 88.9 63.5)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type dash_dot)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0494f956-c610-4000-ad10-1b4bc4d4ce4b")
+	)
+	(junction
+		(at 91.44 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4404e92c-bc2c-44d3-a0d3-7c06ec35125f")
+	)
+	(junction
+		(at 109.22 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fbf8555-dc53-4bda-8046-f65956b42d59")
+	)
+	(junction
+		(at 53.34 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8732c36-7109-48f5-8dec-da1c9b1de4a2")
+	)
+	(bus_entry
+		(at 76.2 114.3)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05f3d668-679d-49f8-8631-08a81c9c4489")
+	)
+	(bus_entry
+		(at 82.55 114.3)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "073a8da7-c873-4595-b5f1-a7ca3a2d294c")
+	)
+	(bus_entry
+		(at 69.85 76.2)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36f63f49-1e19-4b26-be9a-addba2bfcc60")
+	)
+	(bus_entry
+		(at 12.7 99.06)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3be6cd57-4291-4562-af61-934ff11c5b99")
+	)
+	(bus_entry
+		(at 63.5 76.2)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b68cef3-f1fc-467a-8dd6-779f42e7f3a5")
+	)
+	(bus_entry
+		(at 53.34 99.06)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7670999b-e702-4fd0-848c-7ffedce6ca81")
+	)
+	(bus_entry
+		(at 76.2 76.2)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89d4b976-627d-4aa0-9464-f20e32a16896")
+	)
+	(bus_entry
+		(at 57.15 76.2)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9093c384-6084-4a96-8025-13e7788e15bd")
+	)
+	(bus_entry
+		(at 12.7 93.98)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7a92beb-c9d7-45aa-a312-5703222f16d9")
+	)
+	(bus_entry
+		(at 82.55 76.2)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad284a25-f839-4d5d-b52a-589d34e6d13d")
+	)
+	(bus_entry
+		(at 12.7 96.52)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0daff0c-dfd2-4fe9-85d6-066403cc8ec8")
+	)
+	(bus_entry
+		(at 63.5 114.3)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be24c08b-ee2d-4b2b-8e79-5c14c1a35d0f")
+	)
+	(bus_entry
+		(at 53.34 96.52)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf09a87e-067f-425c-b23d-40ddedd3395b")
+	)
+	(bus_entry
+		(at 57.15 114.3)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c207d3ec-00f4-45e3-9e1e-4318f45e2e7d")
+	)
+	(bus_entry
+		(at 69.85 114.3)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb680330-2c48-4293-bc3d-266b2e69cf9b")
+	)
+	(wire
+		(pts
+			(xy 109.22 118.11) (xy 116.84 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "053b0ea4-36d3-4767-9584-0d41c21e8e73")
+	)
+	(bus
+		(pts
+			(xy 12.7 114.3) (xy 53.34 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1041e4d7-be41-4f82-b1cf-6224bfb1d706")
+	)
+	(wire
+		(pts
+			(xy 39.37 93.98) (xy 50.8 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1906f193-2d9b-4b1b-8c18-061b1b4dd44b")
+	)
+	(bus
+		(pts
+			(xy 53.34 57.15) (xy 53.34 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a3f8347-972c-40e9-afd7-cbcc57c25ba1")
+	)
+	(wire
+		(pts
+			(xy 113.03 120.65) (xy 116.84 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f450d2e-55ba-4daa-b7a7-9bb91b0f3f0c")
+	)
+	(wire
+		(pts
+			(xy 15.24 91.44) (xy 26.67 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f951513-0786-4ba5-80e8-50cd2e0bc782")
+	)
+	(wire
+		(pts
+			(xy 72.39 100.33) (xy 72.39 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24ea0f97-34fa-48bb-a64d-408df2c8a307")
+	)
+	(wire
+		(pts
+			(xy 44.45 144.78) (xy 113.03 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ce2adaa-a3b4-465f-90fc-5b0791809731")
+	)
+	(bus
+		(pts
+			(xy 46.99 57.15) (xy 53.34 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b5d235a-06b9-4d9e-b497-55c1906f7e85")
+	)
+	(wire
+		(pts
+			(xy 44.45 128.27) (xy 50.8 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e5a8fd8-f368-4322-8369-b8eb3e66a160")
+	)
+	(wire
+		(pts
+			(xy 91.44 95.25) (xy 91.44 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "404ef787-f058-4013-9910-eb9e6aca842d")
+	)
+	(bus
+		(pts
+			(xy 53.34 130.81) (xy 53.34 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4436d944-7173-470d-9ebc-31270670df0e")
+	)
+	(wire
+		(pts
+			(xy 78.74 78.74) (xy 78.74 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "452f4c5a-5b19-49e6-95de-e949f467b192")
+	)
+	(wire
+		(pts
+			(xy 39.37 96.52) (xy 50.8 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "479730e9-410b-4733-b84b-da8c5421e9d8")
+	)
+	(bus
+		(pts
+			(xy 129.54 114.3) (xy 129.54 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d6e1465-74c6-4591-b49e-cbe97a397fca")
+	)
+	(bus
+		(pts
+			(xy 53.34 114.3) (xy 82.55 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e761d37-5fae-484a-9411-de91cfe19339")
+	)
+	(wire
+		(pts
+			(xy 72.39 78.74) (xy 72.39 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b98a3ca-cdfc-43c9-ae03-e8b83f888b53")
+	)
+	(wire
+		(pts
+			(xy 59.69 100.33) (xy 59.69 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d1558ac-1ac5-4359-850b-c4bfd7bf0bcc")
+	)
+	(bus
+		(pts
+			(xy 129.54 44.45) (xy 129.54 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d1c106c-d921-4078-b0ad-75082137f240")
+	)
+	(wire
+		(pts
+			(xy 109.22 142.24) (xy 250.19 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "764c1b9f-9a76-409e-bf8b-3d1621a14a0b")
+	)
+	(wire
+		(pts
+			(xy 66.04 78.74) (xy 66.04 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79151f98-5815-4926-b7bd-33b57efebc66")
+	)
+	(wire
+		(pts
+			(xy 250.19 142.24) (xy 250.19 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80bd4925-4bb4-4d9a-852d-06feff5b4de1")
+	)
+	(wire
+		(pts
+			(xy 46.99 53.34) (xy 91.44 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83648fae-6a0d-416a-8e1f-a032374797ce")
+	)
+	(wire
+		(pts
+			(xy 91.44 53.34) (xy 91.44 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4e439b-cc87-4b06-9680-7c87447c2af1")
+	)
+	(bus
+		(pts
+			(xy 12.7 93.98) (xy 12.7 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fd9defc-d9a8-41e8-96be-6f17f7e4fc00")
+	)
+	(wire
+		(pts
+			(xy 44.45 142.24) (xy 109.22 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0afe7f4-ef9a-48f7-bb64-c6fc529475c3")
+	)
+	(wire
+		(pts
+			(xy 15.24 93.98) (xy 26.67 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a698cd26-e14a-4c2d-87cc-e7e03fa8f79b")
+	)
+	(wire
+		(pts
+			(xy 85.09 78.74) (xy 85.09 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a71dedb5-b9b4-4440-be54-dcbcb70202cb")
+	)
+	(wire
+		(pts
+			(xy 109.22 142.24) (xy 109.22 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b224a8bf-fdca-46b3-b2ee-77d4f482b5b9")
+	)
+	(bus
+		(pts
+			(xy 53.34 96.52) (xy 53.34 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b643d1e7-8b5c-4917-9231-cb771477d280")
+	)
+	(wire
+		(pts
+			(xy 50.8 99.06) (xy 39.37 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bea5796e-d8d8-4b7e-aa5b-1a7c21ef3d68")
+	)
+	(wire
+		(pts
+			(xy 93.98 92.71) (xy 116.84 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bee359a8-3af8-4274-b92a-accd723f204b")
+	)
+	(wire
+		(pts
+			(xy 44.45 134.62) (xy 91.44 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c15216a8-44ad-4c3e-94e9-9eb1d6842fce")
+	)
+	(wire
+		(pts
+			(xy 15.24 96.52) (xy 26.67 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c22b5532-7894-4ae9-862e-412e9a2c41cf")
+	)
+	(wire
+		(pts
+			(xy 78.74 100.33) (xy 78.74 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c702e819-608d-4c88-a236-703d1e9d56da")
+	)
+	(wire
+		(pts
+			(xy 250.19 113.03) (xy 256.54 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c915e5f2-139c-494e-a958-f391e6e58195")
+	)
+	(wire
+		(pts
+			(xy 50.8 128.27) (xy 50.8 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca9e39d0-d7fc-4119-96d9-6a25cb4670d7")
+	)
+	(wire
+		(pts
+			(xy 93.98 50.8) (xy 93.98 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb596fca-9dbf-49f5-8a5e-66999144a52a")
+	)
+	(wire
+		(pts
+			(xy 91.44 95.25) (xy 116.84 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc9ae697-060f-4dad-add9-0d3fc69cd414")
+	)
+	(bus
+		(pts
+			(xy 46.99 44.45) (xy 129.54 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce5365e1-d1e6-4953-bf94-c1bff82002aa")
+	)
+	(bus
+		(pts
+			(xy 44.45 130.81) (xy 53.34 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d130b3e9-6fb9-4579-97e4-9349327c82c5")
+	)
+	(wire
+		(pts
+			(xy 59.69 78.74) (xy 59.69 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1559fff-4e96-4ce5-b6ed-e237e21037ce")
+	)
+	(wire
+		(pts
+			(xy 113.03 144.78) (xy 113.03 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df0796e5-db62-4ddf-9d5b-f488acdcf4a2")
+	)
+	(wire
+		(pts
+			(xy 46.99 50.8) (xy 93.98 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2dea562-a0ff-4f9a-b0ea-38adfac0ecf4")
+	)
+	(bus
+		(pts
+			(xy 44.45 148.59) (xy 129.54 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4581026-34b9-4683-b530-904e197a5e02")
+	)
+	(bus
+		(pts
+			(xy 53.34 76.2) (xy 82.55 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f571527b-7571-4e41-8515-cd9159d4ea89")
+	)
+	(wire
+		(pts
+			(xy 85.09 100.33) (xy 85.09 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5ed6231-0d3a-4b35-bf57-e4e01eeb45e1")
+	)
+	(wire
+		(pts
+			(xy 66.04 100.33) (xy 66.04 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff10e717-e562-4117-a740-034790f76639")
+	)
+	(label "JTAGPCIe.TCLK"
+		(at 59.69 78.74 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "03895af6-55e3-490f-8a44-93f9fbebfc51")
+	)
+	(label "JTAGPCIe.TDI"
+		(at 72.39 78.74 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0e91d3a6-437d-44d8-8cd6-4949761ee2fa")
+	)
+	(label "JTAGPCIe.TMS"
+		(at 78.74 78.74 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "255f4a3c-5dc7-4c8b-9154-5acabe66ab90")
+	)
+	(label "JTAGGPU.TDO"
+		(at 50.8 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3892b910-9774-4977-90b0-d5b69d4ffd50")
+	)
+	(label "JTAGGPU.TDO"
+		(at 66.04 111.76 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "50b6e20c-84a7-4ffc-9815-cc4a0d3da436")
+	)
+	(label "JTAGGPU.TCLK"
+		(at 15.24 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5255440c-0816-4fbb-90bc-a5fd75106bc4")
+	)
+	(label "JTAGGPU.TDI"
+		(at 50.8 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7c8e4b65-797a-4637-aa92-9b203c203581")
+	)
+	(label "JTAGGPU.TDI"
+		(at 72.39 111.76 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba546009-afdc-437d-b3d1-d066061d8c63")
+	)
+	(label "JTAGGPU.TCLK"
+		(at 59.69 111.76 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bb7cafbe-98bf-4de4-b020-750c8b8dc616")
+	)
+	(label "JTAGGPU.TRST"
+		(at 15.24 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d35d72ed-5262-4349-8e13-f03683c0a165")
+	)
+	(label "JTAGGPU.TRST"
+		(at 85.09 111.76 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d784cf45-42ba-47ac-903f-a64455d84ef9")
+	)
+	(label "JTAGPCIe.TRST"
+		(at 85.09 78.74 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d7dd65ad-1e82-4ef9-b4c4-224dad7343f2")
+	)
+	(label "JTAGGPU.TMS"
+		(at 78.74 111.76 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e24c066e-ff97-4cbf-9c4f-c63139e90f47")
+	)
+	(label "JTAGGPU.TMS"
+		(at 15.24 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e5dcd23e-b7c6-4871-b20b-34d998891be9")
+	)
+	(label "JTAGPCIe.TDO"
+		(at 66.04 78.74 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f7105aea-d584-4b61-8eff-4787668c2995")
+	)
+	(hierarchical_label "PWR_GOOD"
+		(shape input)
+		(at 44.45 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "33487a16-4d61-4c6e-9084-7d3c4d402455")
+	)
+	(hierarchical_label "~{RESET_{GPU}}"
+		(shape output)
+		(at 44.45 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "368d64e1-84d2-4d28-a93d-df328e5359c0")
+	)
+	(hierarchical_label "~{BRAKE_{PCIe}}"
+		(shape bidirectional)
+		(at 46.99 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "51c46ce2-07ff-49f1-af08-07fe0afe8b9f")
+	)
+	(hierarchical_label "I2C_{PCIe}{DATA CLK}"
+		(shape bidirectional)
+		(at 46.99 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5f04ed67-77de-426d-a9f8-4f89755af546")
+	)
+	(hierarchical_label "~{THERMAL_OVER}"
+		(shape input)
+		(at 44.45 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8af8e826-afe8-403a-9501-09c8782ab4fc")
+	)
+	(hierarchical_label "THERMAL_ALERT"
+		(shape output)
+		(at 256.54 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9b02ee90-76e3-4353-9ad3-0801fa60b717")
+	)
+	(hierarchical_label "JTAG_{PCIe}{JTAG}"
+		(shape bidirectional)
+		(at 46.99 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a97b8584-18ed-4bb3-b977-b511f38f3594")
+	)
+	(hierarchical_label "I2C_{GPU}{DATA CLK}"
+		(shape bidirectional)
+		(at 44.45 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ad611cb6-b257-47b2-ab22-d94859b3b448")
+	)
+	(hierarchical_label "PWR_ENABLED"
+		(shape output)
+		(at 44.45 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b7fa211e-2ad2-4cad-b163-9f3683b85652")
+	)
+	(hierarchical_label "EXTERNAL_POWER_GOOD"
+		(shape output)
+		(at 256.54 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b9cde7f4-f9d7-4e73-9739-e997d5a07749")
+	)
+	(hierarchical_label "~{BRAKE_{GPU}}"
+		(shape output)
+		(at 44.45 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bd0bf277-7561-4971-9b12-256f4ae08147")
+	)
+	(hierarchical_label "CURRENT_ALERT"
+		(shape output)
+		(at 256.54 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cca3a94f-72c8-4511-be1d-4fee6f0d5752")
+	)
+	(hierarchical_label "JTAG_ON_{GPU}"
+		(shape output)
+		(at 44.45 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cfe6fbd0-e49d-40b4-90ae-7b4d024aec67")
+	)
+	(hierarchical_label "JTAG_{GPU}{JTAG}"
+		(shape bidirectional)
+		(at 44.45 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d1e1e69f-1dee-4a59-b535-30a51dd34f0b")
+	)
+	(hierarchical_label "~{CLKREQ}"
+		(shape output)
+		(at 46.99 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e5d27a16-70ff-4a42-9f2a-6b432e832322")
+	)
+	(hierarchical_label "GPU_ONLINE"
+		(shape output)
+		(at 256.54 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e99da41c-fe6b-4de3-a89b-76841da2da73")
+	)
+	(hierarchical_label "~{RESET_{PCIe}}"
+		(shape input)
+		(at 46.99 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f34f95ea-3afb-4fee-bd37-13aa8f95297c")
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 59.69 95.25 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07700eb7-7f62-41eb-bcb9-706f8531e914")
+		(property "Reference" "JP1"
+			(at 60.96 97.282 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 56.642 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.69 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 54.61 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a0b46a0f-309a-46fc-bcdb-15eb3d5958ed")
+		)
+		(pin "1"
+			(uuid "d3b9e3b7-a084-466d-bfb7-9a6e146f2396")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/2df06a5b-89aa-49f3-ac3a-fdd54a69e9b5"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 72.39 95.25 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1cb704c1-c880-4443-b8c2-bcc8ab78055c")
+		(property "Reference" "JP3"
+			(at 73.66 97.282 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 69.342 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 67.31 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "12070871-9a66-482b-ac0f-29bbb35393e4")
+		)
+		(pin "1"
+			(uuid "fd9befbd-5fc6-4724-bd33-fd954a0ab17a")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/2df06a5b-89aa-49f3-ac3a-fdd54a69e9b5"
+					(reference "JP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 66.04 95.25 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ffa8185-9246-4ee2-9f04-82d26f7403b8")
+		(property "Reference" "JP2"
+			(at 67.31 97.282 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 62.992 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 60.96 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f099e248-10d8-4879-a5bf-05bf3628d53d")
+		)
+		(pin "1"
+			(uuid "efc3d530-d61d-45f0-9bbc-39c887e42444")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/2df06a5b-89aa-49f3-ac3a-fdd54a69e9b5"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 78.74 95.25 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "689d8990-f770-4b40-8e77-5a1303fc65a9")
+		(property "Reference" "JP4"
+			(at 80.01 97.282 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 75.692 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 73.66 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "14babe94-5937-4f51-adb0-254864a23391")
+		)
+		(pin "1"
+			(uuid "755105d0-858f-4ae2-9832-dfd79fbdfccc")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/2df06a5b-89aa-49f3-ac3a-fdd54a69e9b5"
+					(reference "JP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x04_Odd_Even")
+		(at 31.75 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "97c2f553-0d33-4393-836a-4cfa242bb7b4")
+		(property "Reference" "J2"
+			(at 33.02 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x04_Odd_Even"
+			(at 33.02 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wuerth:Wuerth_WR-PHD_61300825721_Standard_2x04_P2.54mm_Vertical"
+			(at 31.75 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x04, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 31.75 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "91b75835-a572-471a-9482-b60407d3cbab")
+		)
+		(pin "7"
+			(uuid "df13a5af-5576-4a09-a98b-17a5a40ecf99")
+		)
+		(pin "5"
+			(uuid "2b83a5c6-ec87-482d-94b9-5ae931661341")
+		)
+		(pin "1"
+			(uuid "1047e3bd-27e2-4002-8bc3-3025a35d1b65")
+		)
+		(pin "2"
+			(uuid "b2932666-9769-4849-a0f4-8d8d1de251f2")
+		)
+		(pin "4"
+			(uuid "486bd055-821f-4d2f-a05b-a57c915801e0")
+		)
+		(pin "6"
+			(uuid "2db0fa27-b2c3-48a5-bac1-e93591f2ba01")
+		)
+		(pin "8"
+			(uuid "1364c75a-99e4-4dbd-807c-24cc25d699b4")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/2df06a5b-89aa-49f3-ac3a-fdd54a69e9b5"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 85.09 95.25 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c45888b6-7cef-4b6c-83b5-314154a720f1")
+		(property "Reference" "JP5"
+			(at 86.36 97.282 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 82.042 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 80.01 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d7fb0e72-d040-4db6-9774-1558331a9a5b")
+		)
+		(pin "1"
+			(uuid "09a5d210-5064-4c1a-8546-c7f750c69d30")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/2df06a5b-89aa-49f3-ac3a-fdd54a69e9b5"
+					(reference "JP5")
+					(unit 1)
+				)
+			)
+		)
+	)
 )

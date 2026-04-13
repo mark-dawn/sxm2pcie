@@ -15691,8 +15691,28 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "TODO Decoupling"
+	(text "TODO: set i2C address"
 		(exclude_from_sim no)
+		(at 246.888 59.944 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0a91c9ab-05de-4bd0-a543-081652816504")
+	)
+	(text "TODO: prsnt signals"
+		(exclude_from_sim yes)
+		(at 187.96 56.388 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "484ceba1-ce24-44ab-bae7-f13571b570e2")
+	)
+	(text "TODO Decoupling"
+		(exclude_from_sim yes)
 		(at 191.008 37.846 0)
 		(effects
 			(font
@@ -16830,6 +16850,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 66.04) (xy 254 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6702848e-cca7-4011-a2b4-1afcce5ce532")
+	)
+	(wire
+		(pts
 			(xy 91.44 121.92) (xy 104.14 121.92)
 		)
 		(stroke
@@ -17120,7 +17150,7 @@
 	)
 	(bus
 		(pts
-			(xy 247.65 82.55) (xy 252.73 82.55)
+			(xy 247.65 82.55) (xy 254 82.55)
 		)
 		(stroke
 			(width 0)
@@ -17230,7 +17260,7 @@
 	)
 	(bus
 		(pts
-			(xy 252.73 49.53) (xy 247.65 49.53)
+			(xy 254 49.53) (xy 247.65 49.53)
 		)
 		(stroke
 			(width 0)
@@ -18093,7 +18123,7 @@
 	)
 	(hierarchical_label "I2C{DATA CLK}"
 		(shape bidirectional)
-		(at 252.73 49.53 0)
+		(at 254 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18124,6 +18154,17 @@
 		)
 		(uuid "58134dfd-3ac4-489c-8ee6-b5eeeeab3702")
 	)
+	(hierarchical_label "SEL_{JTAG}"
+		(shape input)
+		(at 254 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9c030119-b393-4d7c-a748-3922b21b4dcb")
+	)
 	(hierarchical_label "~{RESET}"
 		(shape input)
 		(at 196.85 68.58 180)
@@ -18137,7 +18178,7 @@
 	)
 	(hierarchical_label "JTAG{JTAG}"
 		(shape bidirectional)
-		(at 252.73 82.55 0)
+		(at 254 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)

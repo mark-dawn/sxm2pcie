@@ -15183,6 +15183,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "TODO: check if we need caps on NVLink"
+		(exclude_from_sim yes)
+		(at 197.612 122.682 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e799ab6c-5a7c-4ba1-855d-55d7efee44aa")
+	)
 	(junction
 		(at 114.3 101.6)
 		(diameter 0)
