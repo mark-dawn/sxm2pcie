@@ -97,6 +97,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 57.15) (xy 203.2 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "677e4c09-0bc3-45af-ab22-45d53d5d5496")
+	)
+	(wire
+		(pts
 			(xy 76.2 57.15) (xy 101.6 57.15)
 		)
 		(stroke
@@ -1093,6 +1103,46 @@
 		(pin "NVL5{NVL}" bidirectional
 			(at 203.2 133.35 180)
 			(uuid "db4d02c3-8264-44ca-a39c-d6ff3c1cb28f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SEN_0" output
+			(at 203.2 67.31 180)
+			(uuid "017950f6-1d7f-456f-a7fc-d9cf3783fd28")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SEN_1" output
+			(at 203.2 69.85 180)
+			(uuid "cb2546ea-341e-49bb-8093-362b05a5f3ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SEN_2" output
+			(at 203.2 72.39 180)
+			(uuid "f4762aee-ba4c-481b-9bcc-565e8f1c1524")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V" output
+			(at 203.2 57.15 180)
+			(uuid "a8cf4872-01c1-45cc-8955-f646906ecb11")
 			(effects
 				(font
 					(size 1.27 1.27)
