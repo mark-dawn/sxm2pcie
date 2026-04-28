@@ -16769,15 +16769,6 @@
 		(uuid "df39f95d-9e51-41c3-a1f8-d4337ce501f0")
 	)
 	(bus_entry
-		(at 210.82 85.09)
-		(size 2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0f88a58-9274-4850-8238-cfc366774702")
-	)
-	(bus_entry
 		(at 144.78 48.26)
 		(size -2.54 -2.54)
 		(stroke
@@ -16848,15 +16839,6 @@
 			(type default)
 		)
 		(uuid "ef7effd5-293f-4f51-a568-091d2200107c")
-	)
-	(bus_entry
-		(at 210.82 82.55)
-		(size 2.54 -2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f13e0e94-1a68-46d4-82b2-93c2adcdad83")
 	)
 	(bus_entry
 		(at 208.28 64.77)
@@ -18715,16 +18697,6 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 82.55) (xy 226.06 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc55ff00-e9fe-4488-9e37-94e2df2cf3e7")
-	)
-	(wire
-		(pts
 			(xy 86.36 50.8) (xy 99.06 50.8)
 		)
 		(stroke
@@ -18922,16 +18894,6 @@
 			(type default)
 		)
 		(uuid "ccadef95-feba-4e8b-acd4-3385c0c7354a")
-	)
-	(wire
-		(pts
-			(xy 213.36 80.01) (xy 226.06 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf907045-3940-4535-b070-88646604c8bf")
 	)
 	(wire
 		(pts
@@ -20553,16 +20515,6 @@
 		)
 		(uuid "a482d314-5935-47d8-811d-6045378e4045")
 	)
-	(label "NVL3.R9-"
-		(at 213.36 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a679d785-0032-45aa-8df6-09d02df48d02")
-	)
 	(label "NVL2.T7+"
 		(at 205.74 55.88 180)
 		(effects
@@ -20602,16 +20554,6 @@
 			(justify left bottom)
 		)
 		(uuid "aa5c3fb8-e31b-408a-907d-4aef60a254db")
-	)
-	(label "NVL3.R8-"
-		(at 213.36 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ac74cfc4-bd6d-402c-8b3b-dccd12de985e")
 	)
 	(label "NVL3.T6-"
 		(at 269.24 74.93 180)
