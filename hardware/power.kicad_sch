@@ -96,7 +96,7 @@
 		)
 		(uuid "020d0def-a180-4c5a-b72a-984d5a7d68ab")
 	)
-	(hierarchical_label "+12V_{ext}"
+	(hierarchical_label "+12V_{ext1}"
 		(shape input)
 		(at 83.82 62.23 0)
 		(effects
@@ -106,6 +106,17 @@
 			(justify left)
 		)
 		(uuid "1198776c-c7b7-4dd4-a5f5-8de650951010")
+	)
+	(hierarchical_label "+12V_{ext0}"
+		(shape input)
+		(at 83.82 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "372af7e4-2745-4868-b3aa-3b4c78719833")
 	)
 	(hierarchical_label "+3V3_{PCIe}"
 		(shape input)
@@ -132,7 +143,7 @@
 	(group ""
 		(uuid "58899712-edb7-4509-ac89-abb7ff037b5b")
 		(members "020d0def-a180-4c5a-b72a-984d5a7d68ab" "1198776c-c7b7-4dd4-a5f5-8de650951010"
-			"8584679d-6706-4506-b84b-00c4f327efb1"
+			"372af7e4-2745-4868-b3aa-3b4c78719833" "8584679d-6706-4506-b84b-00c4f327efb1"
 		)
 	)
 	(group ""

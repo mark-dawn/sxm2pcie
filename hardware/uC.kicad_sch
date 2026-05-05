@@ -470,7 +470,7 @@
 		)
 		(uuid "b7fa211e-2ad2-4cad-b163-9f3683b85652")
 	)
-	(hierarchical_label "EXTERNAL_POWER_GOOD"
+	(hierarchical_label "PWR_{ext}_GOOD"
 		(shape output)
 		(at 256.54 106.68 0)
 		(effects

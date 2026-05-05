@@ -666,6 +666,16 @@
 		)
 		(uuid "fc90da78-dc81-435f-b410-9919f7793305")
 	)
+	(wire
+		(pts
+			(xy 177.8 30.48) (xy 203.2 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01e5bc58-5ef5-48ed-bbcf-661c6e579f97")
+	)
 	(bus
 		(pts
 			(xy 177.8 107.95) (xy 203.2 107.95)
@@ -908,13 +918,13 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 31.75) (xy 203.2 31.75)
+			(xy 177.8 33.02) (xy 203.2 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "677e4c09-0bc3-45af-ab22-45d53d5d5496")
+		(uuid "72c782aa-5dbc-423d-93a7-49234c002219")
 	)
 	(bus
 		(pts
@@ -2095,7 +2105,7 @@
 				(justify right)
 			)
 		)
-		(pin "EXTERNAL_POWER_GOOD" output
+		(pin "PWR_{ext}_GOOD" output
 			(at 177.8 58.42 0)
 			(uuid "15f456f0-5632-4f4e-8cf9-31bb515d6c8b")
 			(effects
@@ -2443,9 +2453,19 @@
 				(justify left)
 			)
 		)
-		(pin "+12V_{ext}" input
-			(at 177.8 31.75 0)
-			(uuid "de4de6a2-85aa-42f9-9011-8a5dcb9e0772")
+		(pin "+12V_{ext0}" input
+			(at 177.8 30.48 0)
+			(uuid "56652efb-59ba-4bea-b730-8d07f0282825")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+12V_{ext1}" input
+			(at 177.8 33.02 0)
+			(uuid "194aa38e-0a09-41cc-9f6a-f209201f94dd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2685,7 +2705,7 @@
 				(justify left)
 			)
 		)
-		(pin "SEN_0" output
+		(pin "SEN_{0}" output
 			(at 203.2 62.23 180)
 			(uuid "017950f6-1d7f-456f-a7fc-d9cf3783fd28")
 			(effects
@@ -2695,7 +2715,7 @@
 				(justify left)
 			)
 		)
-		(pin "SEN_1" output
+		(pin "SEN_{1}" output
 			(at 203.2 64.77 180)
 			(uuid "cb2546ea-341e-49bb-8093-362b05a5f3ba")
 			(effects
@@ -2705,7 +2725,7 @@
 				(justify left)
 			)
 		)
-		(pin "SEN_2" output
+		(pin "SEN_{2}" output
 			(at 203.2 67.31 180)
 			(uuid "f4762aee-ba4c-481b-9bcc-565e8f1c1524")
 			(effects
@@ -2715,8 +2735,8 @@
 				(justify left)
 			)
 		)
-		(pin "+12V" output
-			(at 203.2 31.75 180)
+		(pin "+12V_{port0}" output
+			(at 203.2 30.48 180)
 			(uuid "a8cf4872-01c1-45cc-8955-f646906ecb11")
 			(effects
 				(font
@@ -2738,6 +2758,16 @@
 		(pin "TCH_{fan}" output
 			(at 203.2 73.66 180)
 			(uuid "dcc2e001-4b9b-4a22-9214-3a18173af223")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+12V_{port1}" output
+			(at 203.2 33.02 180)
+			(uuid "0a1a634c-f7ee-46f1-878b-e32adfe812f5")
 			(effects
 				(font
 					(size 1.27 1.27)
