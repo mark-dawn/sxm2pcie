@@ -385,7 +385,7 @@
 		)
 		(uuid "f5a96d74-2b81-4e66-9d63-6431255c5256")
 	)
-	(hierarchical_label "PWR_GOOD"
+	(hierarchical_label "PWR_{OK}"
 		(shape input)
 		(at 50.8 142.24 180)
 		(effects
@@ -429,7 +429,7 @@
 		)
 		(uuid "5f04ed67-77de-426d-a9f8-4f89755af546")
 	)
-	(hierarchical_label "~{THERMAL_OVER}"
+	(hierarchical_label "~{THERMAL_{OVER}}"
 		(shape input)
 		(at 50.8 139.7 180)
 		(effects
@@ -462,7 +462,7 @@
 		)
 		(uuid "ad611cb6-b257-47b2-ab22-d94859b3b448")
 	)
-	(hierarchical_label "PWR_ENABLED"
+	(hierarchical_label "PWR_{EN}"
 		(shape output)
 		(at 50.8 144.78 180)
 		(effects
