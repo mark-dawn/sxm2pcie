@@ -4,6 +4,9 @@
 	(generator_version "10.0")
 	(uuid "a4941be5-1020-4638-96c8-d11dd2ec8833")
 	(paper "A4")
+	(title_block
+		(title "SXM2 Adapter")
+	)
 	(lib_symbols
 		(symbol "Device:C_Polarized"
 			(pin_numbers
