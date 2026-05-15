@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "pcie_mod") (type "KiCad") (uri "${KIPRJMOD}/lib/pcie_mod.kicad_sym") (options "") (descr ""))
 	(lib (name "Nvidia_SXM") (type "KiCad") (uri "${KIPRJMOD}/lib/Nvidia_SXM.kicad_sym") (options "") (descr ""))
+	(lib (name "Sensors_Energy") (type "KiCad") (uri "${KIPRJMOD}/lib/Sensors_Energy.kicad_sym") (options "") (descr ""))
 )
