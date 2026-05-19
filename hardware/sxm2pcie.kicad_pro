@@ -2145,7 +2145,7 @@
       },
       {
         "netclass": "Power",
-        "pattern": "*+3V3*"
+        "pattern": "*+3.3V"
       }
     ]
   },
@@ -2323,7 +2323,7 @@
         "uuid": "7736022a-ad1f-429f-9204-0148684ab97d"
       }
     ],
-    "used_designators": "",
+    "used_designators": "C48,R8-13,#PWR19-20",
     "variants": []
   },
   "sheets": [

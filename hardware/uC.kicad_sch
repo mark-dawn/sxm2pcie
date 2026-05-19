@@ -451,7 +451,7 @@
 		)
 		(uuid "9b02ee90-76e3-4353-9ad3-0801fa60b717")
 	)
-	(hierarchical_label "I2C_{GPU}{DATA CLK}"
+	(hierarchical_label "I2C{DATA CLK}"
 		(shape bidirectional)
 		(at 50.8 148.59 180)
 		(effects

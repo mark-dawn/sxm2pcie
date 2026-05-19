@@ -774,6 +774,12 @@
 		)
 	)
 	(junction
+		(at 137.16 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "83ac4b0f-f27c-4fbe-8ee4-1f99ebcf49a1")
+	)
+	(junction
 		(at 109.22 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -975,6 +981,16 @@
 	)
 	(bus
 		(pts
+			(xy 137.16 82.55) (xy 137.16 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cb4bea8-5825-40ac-8699-5c4820beab56")
+	)
+	(bus
+		(pts
 			(xy 95.25 127) (xy 109.22 127)
 		)
 		(stroke
@@ -1005,6 +1021,16 @@
 	)
 	(bus
 		(pts
+			(xy 151.13 44.45) (xy 190.5 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2114e68b-0cb3-416c-acf6-f87a946877d4")
+	)
+	(bus
+		(pts
 			(xy 68.58 127) (xy 68.58 153.67)
 		)
 		(stroke
@@ -1015,7 +1041,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 76.2) (xy 135.89 88.9)
+			(xy 130.81 76.2) (xy 130.81 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1075,7 +1101,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 76.2) (xy 132.08 88.9)
+			(xy 127 76.2) (xy 127 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1135,7 +1161,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 76.2) (xy 128.27 88.9)
+			(xy 123.19 76.2) (xy 123.19 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1152,6 +1178,16 @@
 			(type default)
 		)
 		(uuid "61736395-5dc7-4ab4-87ba-469433756336")
+	)
+	(bus
+		(pts
+			(xy 151.13 38.1) (xy 151.13 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "639c9278-958a-42bf-9f59-27a192decdb3")
 	)
 	(bus
 		(pts
@@ -1202,6 +1238,16 @@
 			(type default)
 		)
 		(uuid "7cef2c75-846a-4126-80e0-381a07492d4d")
+	)
+	(bus
+		(pts
+			(xy 190.5 82.55) (xy 137.16 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f71991a-1194-45e2-a214-b7df4bfa335e")
 	)
 	(wire
 		(pts
@@ -1255,7 +1301,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 76.2) (xy 138.43 88.9)
+			(xy 133.35 76.2) (xy 133.35 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1285,7 +1331,7 @@
 	)
 	(bus
 		(pts
-			(xy 121.92 76.2) (xy 121.92 88.9)
+			(xy 137.16 76.2) (xy 137.16 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1295,7 +1341,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 76.2) (xy 125.73 88.9)
+			(xy 120.65 76.2) (xy 120.65 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1462,6 +1508,16 @@
 			(type default)
 		)
 		(uuid "e8f437bb-a63a-4f83-b789-76fb930d8b26")
+	)
+	(bus
+		(pts
+			(xy 190.5 44.45) (xy 190.5 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3a0f065-983b-413d-8946-4c025fc62b22")
 	)
 	(wire
 		(pts
@@ -2447,8 +2503,8 @@
 				(justify left top)
 			)
 		)
-		(pin "I2C_{GPU}{DATA CLK}" bidirectional
-			(at 121.92 76.2 270)
+		(pin "I2C{DATA CLK}" bidirectional
+			(at 137.16 76.2 270)
 			(uuid "7b758573-f15e-4c3c-bdac-760892af5691")
 			(effects
 				(font
@@ -2458,7 +2514,7 @@
 			)
 		)
 		(pin "PWR_{EN}" output
-			(at 125.73 76.2 270)
+			(at 120.65 76.2 270)
 			(uuid "975b100f-c94e-4e7d-ab6d-d0affa4cb0eb")
 			(effects
 				(font
@@ -2468,7 +2524,7 @@
 			)
 		)
 		(pin "PWR_{OK}" input
-			(at 128.27 76.2 270)
+			(at 123.19 76.2 270)
 			(uuid "33cb3119-668d-442f-b1f5-89bfb8a98923")
 			(effects
 				(font
@@ -2478,7 +2534,7 @@
 			)
 		)
 		(pin "~{BRAKE_{GPU}}" output
-			(at 135.89 76.2 270)
+			(at 130.81 76.2 270)
 			(uuid "217f0a00-ad99-44a1-b52a-1fcd26a14df6")
 			(effects
 				(font
@@ -2488,7 +2544,7 @@
 			)
 		)
 		(pin "~{RESET_{GPU}}" output
-			(at 138.43 76.2 270)
+			(at 133.35 76.2 270)
 			(uuid "556bfdb5-ef83-4e76-9478-f46bdecbd875")
 			(effects
 				(font
@@ -2498,7 +2554,7 @@
 			)
 		)
 		(pin "~{THERMAL_{OVER}}" input
-			(at 132.08 76.2 270)
+			(at 127 76.2 270)
 			(uuid "31e014bf-b9d4-4c5b-9291-f36402a57906")
 			(effects
 				(font
@@ -2925,6 +2981,26 @@
 				(justify right)
 			)
 		)
+		(pin "I2C{DATA CLK}" bidirectional
+			(at 151.13 38.1 270)
+			(uuid "1ac835ba-2cae-4bfd-b522-dc97b969e5a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWR_{CRIT}" output
+			(at 147.32 38.1 270)
+			(uuid "137f7173-f918-452b-8da4-943239ede7a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
@@ -2992,7 +3068,7 @@
 			)
 		)
 		(pin "I2C{DATA CLK}" bidirectional
-			(at 121.92 88.9 90)
+			(at 137.16 88.9 90)
 			(uuid "8a32008c-5b99-4fde-91aa-4cec6ce7efbe")
 			(effects
 				(font
@@ -3002,7 +3078,7 @@
 			)
 		)
 		(pin "PWR_{EN}" input
-			(at 125.73 88.9 90)
+			(at 120.65 88.9 90)
 			(uuid "0cd27031-b4aa-4ba0-87b9-8ad1f270c644")
 			(effects
 				(font
@@ -3012,7 +3088,7 @@
 			)
 		)
 		(pin "PWR_{OK}" output
-			(at 128.27 88.9 90)
+			(at 123.19 88.9 90)
 			(uuid "62361515-1c4e-4294-ae1b-0eccd4fca014")
 			(effects
 				(font
@@ -3022,7 +3098,7 @@
 			)
 		)
 		(pin "~{BRAKE}" input
-			(at 135.89 88.9 90)
+			(at 130.81 88.9 90)
 			(uuid "d34e6336-d884-4cc2-ac13-f5ee46bb8072")
 			(effects
 				(font
@@ -3032,7 +3108,7 @@
 			)
 		)
 		(pin "~{RESET}" input
-			(at 138.43 88.9 90)
+			(at 133.35 88.9 90)
 			(uuid "c66e6481-5d2c-4aa4-bfde-529b3980c121")
 			(effects
 				(font
@@ -3042,7 +3118,7 @@
 			)
 		)
 		(pin "~{THERMAL_{OVER}}" output
-			(at 132.08 88.9 90)
+			(at 127 88.9 90)
 			(uuid "15e64c4d-c941-490c-9384-42c55c885267")
 			(effects
 				(font
