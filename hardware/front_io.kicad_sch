@@ -1247,7 +1247,7 @@
 		)
 		(uuid "5bc1e0aa-a1bc-4fff-be69-051a52f32f2f")
 	)
-	(text_box "External Power"
+	(text_box "External Power\nTODO: add fuses"
 		(exclude_from_sim no)
 		(at 15.24 17.78 0)
 		(size 118.11 77.47)
