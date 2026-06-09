@@ -16180,7 +16180,7 @@
 	)
 	(text "TODO: prsnt signals"
 		(exclude_from_sim yes)
-		(at 155.448 52.578 0)
+		(at 154.432 57.912 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19540,9 +19540,9 @@
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20c78771-3f34-4539-9292-e4fc610922cf")
@@ -19577,7 +19577,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "file://${KIPRJMOD}/../docs/SXM2.pdf"
 			(at 81.28 -5.08 0)
 			(hide yes)
 			(show_name no)
@@ -22656,9 +22656,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a2c317bb-43d2-45ff-b987-8a2035ba733d")
 		(property "Reference" "A1"
@@ -22694,7 +22694,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "file://${KIPRJMOD}/../docs/SXM2.pdf"
 			(at 208.28 -5.08 0)
 			(hide yes)
 			(show_name no)
