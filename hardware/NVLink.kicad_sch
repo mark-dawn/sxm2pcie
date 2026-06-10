@@ -34,7 +34,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Nvidia_SXM:SXM2"
 				(at 24.13 91.44 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -45,7 +45,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "file://${KIPRJMOD}/../docs/SXM2.pdf"
 				(at 24.13 91.44 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -21431,7 +21431,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Nvidia_SXM:SXM2"
 			(at 138.43 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -24061,7 +24061,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Nvidia_SXM:SXM2"
 			(at 265.43 -31.75 0)
 			(hide yes)
 			(show_name no)
@@ -26691,7 +26691,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Nvidia_SXM:SXM2"
 			(at 74.93 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -29243,7 +29243,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Nvidia_SXM:SXM2"
 			(at 74.93 -31.75 0)
 			(hide yes)
 			(show_name no)
@@ -31795,7 +31795,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Nvidia_SXM:SXM2"
 			(at 138.43 -31.75 0)
 			(hide yes)
 			(show_name no)
@@ -34269,7 +34269,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Nvidia_SXM:SXM2"
 			(at 201.93 -31.75 0)
 			(hide yes)
 			(show_name no)

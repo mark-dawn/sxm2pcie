@@ -138,7 +138,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Nvidia_SXM:SXM2"
 			(at 24.13 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)

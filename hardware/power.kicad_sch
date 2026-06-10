@@ -33014,12 +33014,6 @@
 		(uuid "54df34e2-5cef-4fcd-9ccc-02bd62d5739b")
 	)
 	(junction
-		(at 181.61 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6ac4ed73-a7ab-44ef-b1c6-6b0856ca8029")
-	)
-	(junction
 		(at 60.96 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33078,6 +33072,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a682018b-1861-438b-9043-fa7fed3530ce")
+	)
+	(junction
+		(at 186.69 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7d2231c-e924-4792-b7d3-ed07345b8333")
 	)
 	(junction
 		(at 68.58 69.85)
@@ -33399,7 +33399,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 41.91) (xy 176.53 41.91)
+			(xy 176.53 41.91) (xy 186.69 41.91)
 		)
 		(stroke
 			(width 0)
@@ -33496,16 +33496,6 @@
 			(type default)
 		)
 		(uuid "8411642c-87cb-403d-b322-512b901c226a")
-	)
-	(wire
-		(pts
-			(xy 186.69 41.91) (xy 181.61 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "879e7d1c-09fc-4706-b6b9-4a007d6b36fe")
 	)
 	(wire
 		(pts
@@ -34560,7 +34550,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "7fc0a881-c228-4ba8-a288-7df1605df922")
 		(property "Reference" "R13"
 			(at 70.104 75.692 90)
@@ -34641,7 +34631,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "85d67289-fadc-4e2d-8b0c-db6ebefe65c8")
 		(property "Reference" "R11"
 			(at 62.484 75.692 90)
@@ -34722,7 +34712,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "9f26b1b8-28ea-4f16-b478-d59051a33129")
 		(property "Reference" "R10"
 			(at 58.674 75.692 90)
@@ -34796,7 +34786,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 181.61 41.91 180)
+		(at 186.69 41.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34807,7 +34797,7 @@
 		(fields_autoplaced yes)
 		(uuid "b289a415-0b48-4512-8ad1-fa272c17c174")
 		(property "Reference" "#FLG01"
-			(at 181.61 43.815 0)
+			(at 186.69 43.815 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34818,7 +34808,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 181.61 46.99 0)
+			(at 186.69 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34828,7 +34818,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 181.61 41.91 0)
+			(at 186.69 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34839,7 +34829,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 41.91 0)
+			(at 186.69 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34850,7 +34840,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 181.61 41.91 0)
+			(at 186.69 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
