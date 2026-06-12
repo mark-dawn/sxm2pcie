@@ -2839,7 +2839,7 @@
 				(justify left)
 			)
 		)
-		(pin "~{BRAKE_{PCIe}}" bidirectional
+		(pin "~{BRAKE_{PCIe}}" input
 			(at 101.6 72.39 180)
 			(uuid "197c2c6b-05f7-408d-9ceb-9f384b7563ab")
 			(effects
@@ -3005,7 +3005,7 @@
 				(justify right)
 			)
 		)
-		(pin "~{PWRBRK}" bidirectional
+		(pin "~{PWRBRK}" output
 			(at 76.2 72.39 0)
 			(uuid "7cf1749f-25e9-48f9-bbfe-23fb7ee4b499")
 			(effects

@@ -2370,6 +2370,10 @@
     [
       "48b3b814-7d4a-41af-9350-c3d2f6b6fb9d",
       "Power regulation"
+    ],
+    [
+      "eb1a58ed-7c43-4961-9791-8ab4a7aec6bc",
+      "Power Alarm Integration"
     ]
   ],
   "text_variables": {},

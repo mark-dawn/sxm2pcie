@@ -6656,7 +6656,7 @@
 		(uuid "3dc9e573-ea6f-460d-81b1-e30660bb7ad6")
 	)
 	(hierarchical_label "~{PWRBRK}"
-		(shape bidirectional)
+		(shape output)
 		(at 180.34 93.98 180)
 		(effects
 			(font
