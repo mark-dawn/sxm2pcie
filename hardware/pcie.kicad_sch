@@ -5583,7 +5583,7 @@
 		)
 		(uuid "ff4accb9-798a-44cb-b3cb-ac7ec1c1bf09")
 	)
-	(label "~{HR13-}"
+	(label "HR13-"
 		(at 82.55 139.7 0)
 		(effects
 			(font
@@ -5603,7 +5603,7 @@
 		)
 		(uuid "04633c8d-8395-4222-b9ea-74539bb3dc11")
 	)
-	(label "~{HR0-}"
+	(label "HR0-"
 		(at 82.55 106.68 0)
 		(effects
 			(font
@@ -5723,7 +5723,7 @@
 		)
 		(uuid "1f826f15-2053-49cc-8c42-a9790b5fa58d")
 	)
-	(label "~{HR12-}"
+	(label "HR12-"
 		(at 82.55 137.16 0)
 		(effects
 			(font
@@ -5863,7 +5863,7 @@
 		)
 		(uuid "3515c3f6-f889-4246-b194-e65198fbc3a8")
 	)
-	(label "~{HR6-}"
+	(label "HR6-"
 		(at 82.55 121.92 0)
 		(effects
 			(font
@@ -5913,7 +5913,7 @@
 		)
 		(uuid "4b300b8f-3c43-4807-acc5-9b319734919e")
 	)
-	(label "~{HR10-}"
+	(label "HR10-"
 		(at 82.55 132.08 0)
 		(effects
 			(font
@@ -5923,7 +5923,7 @@
 		)
 		(uuid "4c1a3608-99d8-4be9-9eab-0b16acee1bbc")
 	)
-	(label "~{HR7-}"
+	(label "HR7-"
 		(at 82.55 124.46 0)
 		(effects
 			(font
@@ -5933,7 +5933,7 @@
 		)
 		(uuid "4e0a32d4-3bf0-4980-81c7-e6e1ae7dace3")
 	)
-	(label "~{HR9-}"
+	(label "HR9-"
 		(at 82.55 129.54 0)
 		(effects
 			(font
@@ -5953,7 +5953,7 @@
 		)
 		(uuid "56f79e35-861c-4fec-8fa6-2460443ae8a1")
 	)
-	(label "~{HR3-}"
+	(label "HR3-"
 		(at 82.55 114.3 0)
 		(effects
 			(font
@@ -6133,7 +6133,7 @@
 		)
 		(uuid "8f9cf560-dce6-43c5-962d-0ce1d86f1bf1")
 	)
-	(label "~{HR15-}"
+	(label "HR15-"
 		(at 82.55 144.78 0)
 		(effects
 			(font
@@ -6233,7 +6233,7 @@
 		)
 		(uuid "9edaec37-5d7a-4ff2-b920-133f9b77c56f")
 	)
-	(label "~{HR5-}"
+	(label "HR5-"
 		(at 82.55 119.38 0)
 		(effects
 			(font
@@ -6243,7 +6243,7 @@
 		)
 		(uuid "a1fd4e9b-8825-4111-ad34-909bb4f9fdf7")
 	)
-	(label "~{HR8-}"
+	(label "HR8-"
 		(at 82.55 127 0)
 		(effects
 			(font
@@ -6303,7 +6303,7 @@
 		)
 		(uuid "a72d2236-0290-4594-8cfd-e6073ba6bfc9")
 	)
-	(label "~{HR2-}"
+	(label "HR2-"
 		(at 82.55 111.76 0)
 		(effects
 			(font
@@ -6373,7 +6373,7 @@
 		)
 		(uuid "c00b1d26-89d2-4ccc-9df5-260b9289c468")
 	)
-	(label "~{HR11-}"
+	(label "HR11-"
 		(at 82.55 134.62 0)
 		(effects
 			(font
@@ -6503,7 +6503,7 @@
 		)
 		(uuid "e471d81e-f6ea-4929-8bf8-9300ffd5ebd8")
 	)
-	(label "~{HR1-}"
+	(label "HR1-"
 		(at 82.55 109.22 0)
 		(effects
 			(font
@@ -6523,7 +6523,7 @@
 		)
 		(uuid "e75690d0-254e-4dca-91f2-32d7bf9d5efa")
 	)
-	(label "~{HR4-}"
+	(label "HR4-"
 		(at 82.55 116.84 0)
 		(effects
 			(font
@@ -6543,7 +6543,7 @@
 		)
 		(uuid "e8b1cce3-95f9-4261-b24a-56deb49d16e1")
 	)
-	(label "~{HR14-}"
+	(label "HR14-"
 		(at 82.55 142.24 0)
 		(effects
 			(font

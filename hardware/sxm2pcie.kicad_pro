@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -177,7 +177,7 @@
       "teardrop_parameters": [
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 0,
+          "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -188,7 +188,7 @@
         },
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 0,
+          "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -199,7 +199,7 @@
         },
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 0,
+          "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -255,7 +255,28 @@
       "mpn": "",
       "sch_revision": ""
     },
-    "layer_pairs": [],
+    "layer_pairs": [
+      {
+        "bottomLayer": 2,
+        "enabled": true,
+        "topLayer": 0
+      },
+      {
+        "bottomLayer": 4,
+        "enabled": true,
+        "topLayer": 0
+      },
+      {
+        "bottomLayer": 6,
+        "enabled": true,
+        "topLayer": 4
+      },
+      {
+        "bottomLayer": 6,
+        "enabled": true,
+        "topLayer": 2
+      }
+    ],
     "layer_presets": [],
     "viewports": []
   },
@@ -527,7 +548,7 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.125,
+        "clearance": 0.16,
         "diff_pair_gap": 0.15,
         "diff_pair_width": 0.13,
         "line_style": 1,
@@ -2071,49 +2092,97 @@
       "/PCIe connection/HR0+": [
         "HighSpeed"
       ],
+      "/PCIe connection/HR0-": [
+        "HighSpeed"
+      ],
       "/PCIe connection/HR1+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR1-": [
         "HighSpeed"
       ],
       "/PCIe connection/HR10+": [
         "HighSpeed"
       ],
+      "/PCIe connection/HR10-": [
+        "HighSpeed"
+      ],
       "/PCIe connection/HR11+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR11-": [
         "HighSpeed"
       ],
       "/PCIe connection/HR12+": [
         "HighSpeed"
       ],
+      "/PCIe connection/HR12-": [
+        "HighSpeed"
+      ],
       "/PCIe connection/HR13+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR13-": [
         "HighSpeed"
       ],
       "/PCIe connection/HR14+": [
         "HighSpeed"
       ],
+      "/PCIe connection/HR14-": [
+        "HighSpeed"
+      ],
       "/PCIe connection/HR15+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR15-": [
         "HighSpeed"
       ],
       "/PCIe connection/HR2+": [
         "HighSpeed"
       ],
+      "/PCIe connection/HR2-": [
+        "HighSpeed"
+      ],
       "/PCIe connection/HR3+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR3-": [
         "HighSpeed"
       ],
       "/PCIe connection/HR4+": [
         "HighSpeed"
       ],
+      "/PCIe connection/HR4-": [
+        "HighSpeed"
+      ],
       "/PCIe connection/HR5+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR5-": [
         "HighSpeed"
       ],
       "/PCIe connection/HR6+": [
         "HighSpeed"
       ],
+      "/PCIe connection/HR6-": [
+        "HighSpeed"
+      ],
       "/PCIe connection/HR7+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR7-": [
         "HighSpeed"
       ],
       "/PCIe connection/HR8+": [
         "HighSpeed"
       ],
+      "/PCIe connection/HR8-": [
+        "HighSpeed"
+      ],
       "/PCIe connection/HR9+": [
+        "HighSpeed"
+      ],
+      "/PCIe connection/HR9-": [
         "HighSpeed"
       ],
       "/PCIe connection/~{HR0-}": [
