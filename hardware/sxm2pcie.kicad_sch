@@ -518,7 +518,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Nvidia_SXM:PlaceHolder_MEG-Array_74221-101LF"
+		(symbol "Nvidia_SXM:PlaceHolder_MEG-Array_84740-202LF"
 			(exclude_from_sim yes)
 			(in_bom yes)
 			(on_board yes)
@@ -534,7 +534,7 @@
 					)
 				)
 			)
-			(property "Value" "MEG-Array® - 74221-101LF 40x10"
+			(property "Value" "MEG-Array® - 84740-202LF 40x10"
 				(at 0.254 -9.652 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -544,7 +544,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Nvidia_SXM:Mock-AMPHENOL_74221-101LF"
+			(property "Footprint" "Nvidia_SXM:Mock-AMPHENOL_84740-202LF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -589,7 +589,7 @@
 					)
 				)
 			)
-			(symbol "PlaceHolder_MEG-Array_74221-101LF_1_1"
+			(symbol "PlaceHolder_MEG-Array_84740-202LF_1_1"
 				(rectangle
 					(start -3.81 6.35)
 					(end 3.81 -6.35)
@@ -2173,7 +2173,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Nvidia_SXM:PlaceHolder_MEG-Array_74221-101LF")
+		(lib_id "Nvidia_SXM:PlaceHolder_MEG-Array_84740-202LF")
 		(at 149.86 172.72 0)
 		(unit 1)
 		(body_style 1)
@@ -2195,7 +2195,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MEG-Array® - 74221-101LF 40x10"
+		(property "Value" "MEG-Array® - 84740-202LF 40x10"
 			(at 154.94 173.355 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2206,7 +2206,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Nvidia_SXM:Mock-AMPHENOL_74221-101LF"
+		(property "Footprint" "Nvidia_SXM:Mock-AMPHENOL_84740-202LF"
 			(at 149.86 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -2251,7 +2251,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Nvidia_SXM:PlaceHolder_MEG-Array_74221-101LF")
+		(lib_id "Nvidia_SXM:PlaceHolder_MEG-Array_84740-202LF")
 		(at 149.86 187.96 0)
 		(unit 1)
 		(body_style 1)
@@ -2273,7 +2273,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MEG-Array® - 74221-101LF 40x10"
+		(property "Value" "MEG-Array® - 84740-202LF 40x10"
 			(at 154.94 188.595 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2284,7 +2284,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Nvidia_SXM:Mock-AMPHENOL_74221-101LF"
+		(property "Footprint" "Nvidia_SXM:Mock-AMPHENOL_84740-202LF"
 			(at 149.86 187.96 0)
 			(hide yes)
 			(show_name no)

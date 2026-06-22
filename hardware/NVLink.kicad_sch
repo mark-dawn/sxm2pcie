@@ -10,7 +10,7 @@
 	(lib_symbols
 		(symbol "Nvidia_SXM:SXM2"
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
