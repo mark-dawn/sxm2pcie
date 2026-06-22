@@ -6797,7 +6797,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15eca297-8d8f-4fc4-8786-5b35a8aec2ef")
-		(property "Reference" "C20"
+		(property "Reference" "C8"
 			(at 97.028 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6818,7 +6818,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6860,7 +6860,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C20")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -6877,7 +6877,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b97686a-5709-4654-8a99-edd3276c2f97")
-		(property "Reference" "C24"
+		(property "Reference" "C16"
 			(at 97.028 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6898,7 +6898,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6940,7 +6940,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C24")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -6957,7 +6957,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "242cde09-d4a4-46ab-add8-621500294eb2")
-		(property "Reference" "C16"
+		(property "Reference" "C31"
 			(at 93.218 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6978,7 +6978,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7020,7 +7020,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C16")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -7037,7 +7037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29212eeb-de0a-4ff1-85e3-040a833e646f")
-		(property "Reference" "C25"
+		(property "Reference" "C18"
 			(at 97.028 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7058,7 +7058,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7100,7 +7100,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C25")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -7117,7 +7117,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "357d75c0-7a5e-4c18-9cf8-af59e468ca84")
-		(property "Reference" "C28"
+		(property "Reference" "C24"
 			(at 97.028 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7138,7 +7138,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -7180,7 +7180,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C28")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -7197,7 +7197,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3699e52d-9626-4ead-b360-38764a26214b")
-		(property "Reference" "C21"
+		(property "Reference" "C10"
 			(at 97.028 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7218,7 +7218,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -7260,7 +7260,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C21")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -7297,7 +7297,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7356,7 +7356,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38f7fae9-a974-4ca5-9f53-c7b63a486332")
-		(property "Reference" "C30"
+		(property "Reference" "C28"
 			(at 97.028 133.35 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7377,7 +7377,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -7419,7 +7419,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C30")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -7436,7 +7436,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a25bb63-2238-4b4a-92d4-78fea109f677")
-		(property "Reference" "C17"
+		(property "Reference" "C2"
 			(at 97.028 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7457,7 +7457,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7499,7 +7499,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C17")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -7516,7 +7516,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a5e2820-613d-497f-bfa1-df51ad6b2613")
-		(property "Reference" "C3"
+		(property "Reference" "C5"
 			(at 93.218 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7537,7 +7537,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -7579,7 +7579,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C3")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -7596,7 +7596,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d69eec5-cef5-4984-bb64-e22d91c7fed0")
-		(property "Reference" "C6"
+		(property "Reference" "C11"
 			(at 93.218 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7617,7 +7617,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -7659,7 +7659,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C6")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -7676,7 +7676,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42743502-1072-440e-abc5-3ababed35770")
-		(property "Reference" "C18"
+		(property "Reference" "C4"
 			(at 97.028 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7697,7 +7697,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7739,7 +7739,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C18")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -7756,7 +7756,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "49fdda93-3ccc-444e-99bb-eaccad6eedb5")
-		(property "Reference" "C12"
+		(property "Reference" "C23"
 			(at 93.218 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7777,7 +7777,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7819,7 +7819,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C12")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -7836,7 +7836,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f0c3fde-863c-4f91-92c0-549accce1a76")
-		(property "Reference" "C8"
+		(property "Reference" "C15"
 			(at 93.218 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7857,7 +7857,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -7899,7 +7899,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C8")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -7916,7 +7916,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "61de64c3-08ba-44e4-88b1-c415947a7977")
-		(property "Reference" "C23"
+		(property "Reference" "C14"
 			(at 97.028 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7937,7 +7937,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -7979,7 +7979,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C23")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -8564,7 +8564,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "72b22ae7-e70e-4574-8817-d9519f42759e")
-		(property "Reference" "C15"
+		(property "Reference" "C29"
 			(at 93.218 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8585,7 +8585,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -8627,7 +8627,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C15")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -8644,7 +8644,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84aea7e1-e060-47b9-841d-781fa6661fe5")
-		(property "Reference" "C14"
+		(property "Reference" "C27"
 			(at 93.218 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8665,7 +8665,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8707,7 +8707,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C14")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -8802,7 +8802,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8be729f5-cf80-4648-8ef4-46092cd303cf")
-		(property "Reference" "C29"
+		(property "Reference" "C26"
 			(at 97.028 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8823,7 +8823,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8865,7 +8865,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C29")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -8882,7 +8882,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e7d5f34-6731-4c5e-8a0b-482b5101d8c8")
-		(property "Reference" "C26"
+		(property "Reference" "C20"
 			(at 97.028 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8903,7 +8903,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8945,7 +8945,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C26")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -8962,7 +8962,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97396574-ddbc-4a28-842f-8a2fef4c9683")
-		(property "Reference" "C7"
+		(property "Reference" "C13"
 			(at 93.218 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8983,7 +8983,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -9025,7 +9025,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C7")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -9042,7 +9042,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98db4c6c-d5d6-4975-aa03-428c032194ec")
-		(property "Reference" "C4"
+		(property "Reference" "C7"
 			(at 93.218 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9063,7 +9063,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9105,7 +9105,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C4")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -9122,7 +9122,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fb02ea0-46fb-4fe6-bbc7-f0f6a4c53e54")
-		(property "Reference" "C22"
+		(property "Reference" "C12"
 			(at 97.028 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9143,7 +9143,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9185,7 +9185,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C22")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -9279,7 +9279,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa434669-3ad4-456f-b62d-011e87db6ccd")
-		(property "Reference" "C10"
+		(property "Reference" "C19"
 			(at 93.218 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9300,7 +9300,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -9342,7 +9342,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C10")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -9380,7 +9380,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9439,7 +9439,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae36cd88-c762-48e3-8dfd-ac85c9722d96")
-		(property "Reference" "C31"
+		(property "Reference" "C30"
 			(at 97.028 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9460,7 +9460,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -9502,7 +9502,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C31")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -9519,7 +9519,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1bccc42-d7dd-4ece-b83e-57a603b97f86")
-		(property "Reference" "C13"
+		(property "Reference" "C25"
 			(at 93.218 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9540,7 +9540,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 127 0)
 			(hide yes)
 			(show_name no)
@@ -9582,7 +9582,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C13")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -10165,7 +10165,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8f7bdc6-6337-4ff3-97eb-a286e256e367")
-		(property "Reference" "C27"
+		(property "Reference" "C22"
 			(at 97.028 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10186,7 +10186,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10228,7 +10228,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C27")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -10245,7 +10245,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c95059ca-8054-4366-8877-8e95d8ae36bd")
-		(property "Reference" "C2"
+		(property "Reference" "C3"
 			(at 93.218 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10266,7 +10266,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -10308,7 +10308,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C2")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -10325,7 +10325,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eefbc750-2dd8-4c51-a009-74086031468f")
-		(property "Reference" "C11"
+		(property "Reference" "C21"
 			(at 93.218 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10346,7 +10346,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -10388,7 +10388,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C11")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -10405,7 +10405,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f73216fd-3881-4544-991d-7427afe50702")
-		(property "Reference" "C9"
+		(property "Reference" "C17"
 			(at 93.218 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10426,7 +10426,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10468,7 +10468,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C9")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -10485,7 +10485,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7fabcc3-36d6-4389-b0e3-226b81d982be")
-		(property "Reference" "C19"
+		(property "Reference" "C6"
 			(at 97.028 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10506,7 +10506,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 95.25 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -10548,7 +10548,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C19")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -10565,7 +10565,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f850f4b8-beb9-4cb9-a994-ef8ed1e6a8f3")
-		(property "Reference" "C5"
+		(property "Reference" "C9"
 			(at 93.218 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10586,7 +10586,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -10628,7 +10628,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
-					(reference "C5")
+					(reference "C9")
 					(unit 1)
 				)
 			)
