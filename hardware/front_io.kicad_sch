@@ -1288,12 +1288,6 @@
 		(uuid "e1c826cc-6dd3-4341-bf18-20d380aa0404")
 	)
 	(junction
-		(at 101.6 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "263dfe31-daf0-4030-989f-e1a9d9aadea5")
-	)
-	(junction
 		(at 72.39 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1318,12 +1312,6 @@
 		(uuid "67e4305a-9442-40e2-9f2f-69193a07db8b")
 	)
 	(junction
-		(at 101.6 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "68db821f-8db9-4bae-8cf6-f8b61e49078f")
-	)
-	(junction
 		(at 88.9 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1340,18 +1328,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b4848a69-8aae-40d1-9cf5-9f2f1bfbb122")
-	)
-	(junction
-		(at 101.6 24.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dd2f2814-402f-4873-affd-c3f6acc2d684")
-	)
-	(junction
-		(at 101.6 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e577138d-959d-475e-97f8-2eac134f6e10")
 	)
 	(junction
 		(at 72.39 87.63)
@@ -1408,16 +1384,6 @@
 			(type default)
 		)
 		(uuid "1d272b06-cf13-4121-bbc1-21ccea935712")
-	)
-	(wire
-		(pts
-			(xy 114.3 49.53) (xy 101.6 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fbab269-9c0c-4155-bf78-ec7d55e953bb")
 	)
 	(wire
 		(pts
@@ -1511,16 +1477,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 24.13) (xy 101.6 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42c1798a-d028-49db-9942-0bb42ab1a5f4")
-	)
-	(wire
-		(pts
 			(xy 25.4 63.5) (xy 72.39 63.5)
 		)
 		(stroke
@@ -1561,16 +1517,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 63.5) (xy 114.3 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e5812ba-9010-42f8-bbe6-534b35f6fd0a")
-	)
-	(wire
-		(pts
 			(xy 46.99 156.21) (xy 53.34 156.21)
 		)
 		(stroke
@@ -1608,36 +1554,6 @@
 			(type default)
 		)
 		(uuid "845d7a74-a39f-4b93-ac47-8328619b30bc")
-	)
-	(wire
-		(pts
-			(xy 114.3 80.01) (xy 114.3 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88d749c6-edc9-4630-9ef7-4ffb36fe89d4")
-	)
-	(wire
-		(pts
-			(xy 114.3 87.63) (xy 101.6 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c1decb2-58a4-456d-82a5-da7846bff89b")
-	)
-	(wire
-		(pts
-			(xy 114.3 63.5) (xy 101.6 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a9f60f6-e55b-4c11-9d46-f6fe765d18c7")
 	)
 	(wire
 		(pts
@@ -1711,16 +1627,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 41.91) (xy 114.3 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd12d516-4817-45e1-be53-508d1e652420")
-	)
-	(wire
-		(pts
 			(xy 25.4 76.2) (xy 62.23 76.2)
 		)
 		(stroke
@@ -1738,16 +1644,6 @@
 			(type default)
 		)
 		(uuid "ef673466-3c36-42c6-8d99-98aac5d774df")
-	)
-	(wire
-		(pts
-			(xy 114.3 34.29) (xy 114.3 24.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f73625c0-8a24-410a-8fd6-71ecf64c55fa")
 	)
 	(hierarchical_label "+12V_{port0}"
 		(shape output)
@@ -2007,7 +1903,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "5KF32-16V"
 			(at 90.424 73.406 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2018,7 +1914,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.8"
 			(at 89.8652 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2410,87 +2306,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 114.3 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6e98d5be-645e-4700-932b-02d8df7ec234")
-		(property "Reference" "C37"
-			(at 115.316 41.148 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C_Polarized"
-			(at 115.824 35.306 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 115.2652 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 114.3 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "461ef22f-faf6-4ae5-a9d4-119d137f2a15")
-		)
-		(pin "2"
-			(uuid "3e4ce616-efa6-4599-bb00-2c955da5ec95")
-		)
-		(instances
-			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2"
-					(reference "C37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 60.96 167.64 0)
 		(unit 1)
@@ -2570,87 +2385,6 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 114.3 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a30a6516-622a-43f3-b599-d8ada51d19d6")
-		(property "Reference" "C42"
-			(at 115.316 79.248 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C_Polarized"
-			(at 115.824 73.406 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 115.2652 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 114.3 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7efc6a11-b1e3-4bbe-bce7-f499d78f6edc")
-		)
-		(pin "2"
-			(uuid "5324f9e8-e737-4456-903f-76e9ba45489a")
-		)
-		(instances
-			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2"
-					(reference "C42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
 		(at 101.6 38.1 0)
 		(unit 1)
 		(body_style 1)
@@ -2671,7 +2405,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "5KF32-16V"
 			(at 103.124 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2682,7 +2416,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.8"
 			(at 102.5652 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2830,7 +2564,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "5KF32-16V"
 			(at 103.124 73.406 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2841,7 +2575,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.8"
 			(at 102.5652 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2911,7 +2645,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "5KF32-16V"
 			(at 90.424 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2922,7 +2656,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.8"
 			(at 89.8652 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -2971,39 +2705,32 @@
 		)
 	)
 	(group ""
-		(uuid "2b4f27a5-0a3a-4d22-a816-b2ccf6617d64")
+		(uuid "279a3b18-fecf-48b9-a3f5-ba0d57c99ebc")
 		(members "003d9ef4-d6d8-4bc1-9596-64df2dd1a7b3" "02d9d8d2-54ac-4084-994a-4127f19f1955"
 			"06d4fa73-410a-4ffd-b9a9-43b20a3788af" "087d36e7-75a0-48c4-8b9a-c28dbb0686ec"
 			"0e33e094-9afa-41d7-8b39-b54a4b0e7929" "14ff1857-9e2b-4d80-92ef-9ea43a4449cb"
 			"1cc88da3-6a9b-4b2f-aba0-64dccaa3d3b6" "1d272b06-cf13-4121-bbc1-21ccea935712"
 			"1e0fa9b0-6cc3-48c7-8768-6f67276588d7" "1eada44e-fe7d-441e-90f8-00782f18f349"
-			"1fbab269-9c0c-4155-bf78-ec7d55e953bb" "262d1a64-bbd4-4454-a8e9-4fe13c4efd41"
-			"263dfe31-daf0-4030-989f-e1a9d9aadea5" "271baff5-6600-49a7-8d2e-b561783992a6"
+			"262d1a64-bbd4-4454-a8e9-4fe13c4efd41" "271baff5-6600-49a7-8d2e-b561783992a6"
 			"2c4a305c-43fd-4d30-95cb-6f229742205f" "2d02f22b-7e52-49db-ae1c-0a2d13400d6f"
 			"2f8900a9-3c9d-4a06-a730-5eac05569ce7" "32845acd-7af1-4e5e-9a64-bbc796b77e8e"
 			"344e65c7-3626-4a06-b345-81829debbaad" "3504ef30-702b-48a0-8973-31fcb6e1b15a"
 			"4015bde1-d5ba-43b0-b64f-54cdba773778" "422f9f15-dbb9-4cae-8e86-613b9494d450"
-			"42c1798a-d028-49db-9942-0bb42ab1a5f4" "4d39c363-00d5-4db2-b15f-efb106ecb8ce"
-			"4dd3ec40-632c-4d80-9f01-cc172cdebd2b" "4ffe1bb4-efb9-47f9-8edd-c5d92a9a1c90"
-			"5040b622-6069-439b-a0d4-c856d3478b1e" "54560ace-2a04-49fd-8c26-67061497795c"
-			"5952b6fc-fdb6-4c67-9c6e-782582bc03dd" "5c711ccf-2ea6-4418-ac55-f06a5593d2ff"
-			"5e5812ba-9010-42f8-bbe6-534b35f6fd0a" "67e4305a-9442-40e2-9f2f-69193a07db8b"
-			"68db821f-8db9-4bae-8cf6-f8b61e49078f" "6e98d5be-645e-4700-932b-02d8df7ec234"
+			"4d39c363-00d5-4db2-b15f-efb106ecb8ce" "4dd3ec40-632c-4d80-9f01-cc172cdebd2b"
+			"4ffe1bb4-efb9-47f9-8edd-c5d92a9a1c90" "5040b622-6069-439b-a0d4-c856d3478b1e"
+			"54560ace-2a04-49fd-8c26-67061497795c" "5952b6fc-fdb6-4c67-9c6e-782582bc03dd"
+			"5c711ccf-2ea6-4418-ac55-f06a5593d2ff" "67e4305a-9442-40e2-9f2f-69193a07db8b"
 			"6ed7f7a6-3b26-4124-85f2-cd3a553cd031" "7122dbf9-97eb-48a6-a55b-2e0baebdd974"
-			"845d7a74-a39f-4b93-ac47-8328619b30bc" "88d749c6-edc9-4630-9ef7-4ffb36fe89d4"
-			"8a312db3-4b5a-4921-bf23-66da6c30bc70" "8c1decb2-58a4-456d-82a5-da7846bff89b"
-			"948241d3-7bb0-4cd0-9c47-d10556e7d22d" "9a9f60f6-e55b-4c11-9d46-f6fe765d18c7"
-			"9bff09fb-97e4-4685-ab1c-afb7db1f3ecb" "a30a6516-622a-43f3-b599-d8ada51d19d6"
+			"845d7a74-a39f-4b93-ac47-8328619b30bc" "8a312db3-4b5a-4921-bf23-66da6c30bc70"
+			"948241d3-7bb0-4cd0-9c47-d10556e7d22d" "9bff09fb-97e4-4685-ab1c-afb7db1f3ecb"
 			"a5652aa0-849f-4a34-b495-ebf1b3d60776" "aa0ffd59-de49-4b87-aa29-211d7556f3e2"
 			"aa526cee-fd19-40b4-beea-5f3c40406d20" "ac5ade23-e1ab-4019-9956-24a69c9dc205"
 			"b2319af2-77e3-402a-bbf9-00ae9ade282b" "b4848a69-8aae-40d1-9cf5-9f2f1bfbb122"
 			"bca4f95e-0a0e-4343-8abc-b9b9cb12d27a" "c5868417-46aa-4940-a176-c326bc161c7d"
 			"cab26e7b-897b-45e9-8dd9-ff6ce737d7b5" "dafbe555-2c2c-4efa-8f65-e77abdc2bd33"
-			"dd12d516-4817-45e1-be53-508d1e652420" "dd2f2814-402f-4873-affd-c3f6acc2d684"
 			"de1fc2ff-6f9f-43b0-be73-d9a4bb09b630" "dec5371c-82db-4ddd-9020-5f019cd123b2"
-			"e577138d-959d-475e-97f8-2eac134f6e10" "ef673466-3c36-42c6-8d99-98aac5d774df"
-			"f077d049-521c-40b8-8014-3e010a0418dc" "f6baf788-7b89-4db2-99eb-4b7c3124aacb"
-			"f73625c0-8a24-410a-8fd6-71ecf64c55fa" "fd0c0bc2-5e59-4f9a-8b1b-5bf99f86a761"
+			"ef673466-3c36-42c6-8d99-98aac5d774df" "f077d049-521c-40b8-8014-3e010a0418dc"
+			"f6baf788-7b89-4db2-99eb-4b7c3124aacb" "fd0c0bc2-5e59-4f9a-8b1b-5bf99f86a761"
 		)
 	)
 	(group ""

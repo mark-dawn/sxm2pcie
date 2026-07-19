@@ -34973,7 +34973,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 102.87 74.93 0)
 			(hide yes)
 			(show_name no)

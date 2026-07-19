@@ -1850,7 +1850,7 @@
 			(justify right bottom)
 		)
 		(uuid "1854635a-6e59-40c0-821e-2c4676b259f3")
-		(property "Net Class" "HighSpeed"
+		(property "Netclass" "HighSpeed"
 			(at 191.1985 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1885,7 +1885,7 @@
 			(justify right bottom)
 		)
 		(uuid "9a09fcc3-5387-4873-83e2-10b0edefb887")
-		(property "Net Class" "HighSpeed"
+		(property "Netclass" "HighSpeed"
 			(at 89.5985 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
