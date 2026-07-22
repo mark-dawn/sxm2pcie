@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "Connector_Amphenol_MEG-Array") (type "KiCad") (uri "${KIPRJMOD}/lib/Connector_Amphenol_MEG-Array.pretty") (options "") (descr ""))
 	(lib (name "Nvidia_SXM") (type "KiCad") (uri "${KIPRJMOD}/lib/Nvidia_SXM.pretty") (options "") (descr ""))
+	(lib (name "Connector_Molex") (type "KiCad") (uri "${KIPRJMOD}/lib/Connector_Molex.pretty") (options "") (descr ""))
 )

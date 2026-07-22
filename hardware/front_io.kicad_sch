@@ -1821,7 +1821,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Mini-Fit_Jr_45558-0003_2x03_P2.36mm_Horizontal"
 			(at 72.39 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1995,7 +1995,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Molex:Molex_Mini-Fit_Jr_45586-0006_2x04_P2.36mm_Horizontal"
 			(at 72.39 38.1 0)
 			(hide yes)
 			(show_name no)
