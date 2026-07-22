@@ -1917,7 +1917,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "05375637-b59f-4832-a84e-4c4de015df18")
 		(property "Reference" "J2"
