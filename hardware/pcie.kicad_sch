@@ -7998,7 +7998,7 @@
 		(fields_autoplaced yes)
 		(uuid "70376569-e26d-47c6-a2bb-2bff0a6a8741")
 		(property "Reference" "J1"
-			(at 205.3433 116.84 0)
+			(at 205.5371 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8009,7 +8009,7 @@
 			)
 		)
 		(property "Value" "Card_PCIe_x16"
-			(at 205.3433 119.38 0)
+			(at 205.5371 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

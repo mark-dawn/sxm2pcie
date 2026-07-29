@@ -445,6 +445,253 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Power_Management:TPS2116DRL"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -7.874 9.144 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TPS2116DRL"
+				(at 0.508 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-583-8"
+				(at 0 -22.352 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2116.pdf"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "2 Channnels Power Mux with Manual and Priority Switchover, 1.6-5.5V Input Voltage, 2.5A Output Current, Ron 40 mOhm, SOT-583-8"
+				(at 0 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Texas-Instruments power-mux switchover"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?5?3*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS2116DRL_0_1"
+				(rectangle
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS2116DRL_1_0"
+				(pin power_out line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(hide yes)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "TPS2116DRL_1_1"
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "VIN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "PR1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "MODE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "VIN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 10.16 -5.08 180)
+					(length 2.54)
+					(name "ST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Sensors_Energy:INA3221"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -32519,7 +32766,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3.3V"
+		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -32544,7 +32791,7 @@
 					)
 				)
 			)
-			(property "Value" "+3.3V"
+			(property "Value" "+3V3"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -32576,7 +32823,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -32598,7 +32845,7 @@
 					)
 				)
 			)
-			(symbol "+3.3V_0_1"
+			(symbol "+3V3_0_1"
 				(polyline
 					(pts
 						(xy -0.762 1.27) (xy 0 2.54)
@@ -32636,7 +32883,7 @@
 					)
 				)
 			)
-			(symbol "+3.3V_1_1"
+			(symbol "+3V3_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -32949,10 +33196,10 @@
 		)
 		(uuid "8584679d-6706-4506-b84b-00c4f327efb1")
 	)
-	(text_box "3V3 Power merge\n\nTODO: check how to merge the aux power\nfor uC\n"
+	(text_box "3V3 Power merge\n\nTODO: check inrush current and input decoupling\n\n"
 		(exclude_from_sim no)
-		(at 66.04 153.67 0)
-		(size 44.45 34.29)
+		(at 19.05 137.16 0)
+		(size 69.85 46.99)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -33042,6 +33289,12 @@
 		(uuid "82e6f289-3ab3-467e-bb73-ecd549e916fd")
 	)
 	(junction
+		(at 81.28 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8cb54957-f156-4ae1-a0ca-f24e0eab6943")
+	)
+	(junction
 		(at 49.53 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33078,6 +33331,12 @@
 		(uuid "9d1dbf8b-5e85-453a-b38f-6bd046ea41e5")
 	)
 	(junction
+		(at 59.69 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e69287c-3dd6-41d5-9494-7a176ebc38ad")
+	)
+	(junction
 		(at 57.15 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33096,6 +33355,24 @@
 		(uuid "aa304698-4ebe-45c8-8615-72503e397508")
 	)
 	(junction
+		(at 39.37 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4b7efa2-88c5-4df6-b78a-063b9b124c10")
+	)
+	(junction
+		(at 48.26 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6581e43-72d3-413c-8fe4-b9b53c1b4abd")
+	)
+	(junction
+		(at 39.37 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d674b1be-b9fa-4533-ad99-a791adcae7d5")
+	)
+	(junction
 		(at 144.78 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33106,6 +33383,10 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f94c5edb-474b-4551-9a64-f6eef37c33a5")
+	)
+	(no_connect
+		(at 69.85 162.56)
+		(uuid "4693e81f-a941-42f0-aeee-93cee407f01f")
 	)
 	(no_connect
 		(at 46.99 86.36)
@@ -33146,6 +33427,16 @@
 			(type default)
 		)
 		(uuid "00dcd5c1-faaf-4084-af2e-e75b6de5a6b6")
+	)
+	(wire
+		(pts
+			(xy 46.99 154.94) (xy 48.26 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03415fe5-4931-4ac3-a99a-7885c711edb0")
 	)
 	(wire
 		(pts
@@ -33399,6 +33690,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 170.18) (xy 59.69 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68b4419d-0cca-4f86-842d-df16ad1bedb0")
+	)
+	(wire
+		(pts
 			(xy 118.11 50.8) (xy 115.57 50.8)
 		)
 		(stroke
@@ -33406,6 +33707,16 @@
 			(type default)
 		)
 		(uuid "7073884f-5c41-4bf5-ac05-a90013ff3628")
+	)
+	(wire
+		(pts
+			(xy 49.53 170.18) (xy 48.26 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71210295-7b65-4775-9dfb-a6a84926a338")
 	)
 	(wire
 		(pts
@@ -33456,6 +33767,36 @@
 			(type default)
 		)
 		(uuid "7711d7c9-3691-43c7-9dcb-4404945fa54a")
+	)
+	(wire
+		(pts
+			(xy 39.37 152.4) (xy 49.53 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "772131dc-356d-460e-9927-b0b70d1da4f7")
+	)
+	(wire
+		(pts
+			(xy 48.26 154.94) (xy 49.53 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78d09799-486c-477f-8b78-543172bf8879")
+	)
+	(wire
+		(pts
+			(xy 39.37 160.02) (xy 39.37 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79cfac74-3c04-4962-bf75-f3c462c3f8fe")
 	)
 	(wire
 		(pts
@@ -33559,6 +33900,16 @@
 	)
 	(wire
 		(pts
+			(xy 34.29 162.56) (xy 49.53 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92ae761f-6212-481c-8079-0a7dbabe9ca9")
+	)
+	(wire
+		(pts
 			(xy 113.03 50.8) (xy 113.03 81.28)
 		)
 		(stroke
@@ -33576,6 +33927,16 @@
 			(type default)
 		)
 		(uuid "9a94879a-2592-4a5f-bf62-18fb596f2568")
+	)
+	(wire
+		(pts
+			(xy 59.69 167.64) (xy 59.69 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dafe358-d447-4d81-9f04-964df5fcf06c")
 	)
 	(wire
 		(pts
@@ -33706,6 +34067,16 @@
 			(type default)
 		)
 		(uuid "b535efee-02af-43d9-88b0-c265adab1385")
+	)
+	(wire
+		(pts
+			(xy 49.53 160.02) (xy 39.37 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b743ba37-a473-44c4-ad6e-6ceac490f4f4")
 	)
 	(wire
 		(pts
@@ -33849,6 +34220,26 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 170.18) (xy 59.69 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d97898c3-3c05-4d12-b5c6-d21acbb60bbf")
+	)
+	(wire
+		(pts
+			(xy 81.28 148.59) (xy 81.28 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da27a9e8-5824-4cd6-a7cb-a34f669a5c15")
+	)
+	(wire
+		(pts
 			(xy 102.87 77.47) (xy 102.87 107.95)
 		)
 		(stroke
@@ -33869,6 +34260,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 154.94) (xy 41.91 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2bb6f55-4b71-4973-bb99-ee96eba1579f")
+	)
+	(wire
+		(pts
 			(xy 64.77 83.82) (xy 64.77 77.47)
 		)
 		(stroke
@@ -33876,6 +34277,26 @@
 			(type default)
 		)
 		(uuid "e8debc31-57dc-4072-a365-589d86184212")
+	)
+	(wire
+		(pts
+			(xy 48.26 170.18) (xy 48.26 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9ea43e0-3ae6-45cd-9e2c-58306dbb85b6")
+	)
+	(wire
+		(pts
+			(xy 39.37 154.94) (xy 39.37 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed4587f7-8f85-4649-ae9c-b1810d949c1b")
 	)
 	(wire
 		(pts
@@ -33906,6 +34327,26 @@
 			(type default)
 		)
 		(uuid "f3f0f263-80f4-4a3a-8676-334cdb49e9f9")
+	)
+	(wire
+		(pts
+			(xy 69.85 152.4) (xy 81.28 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f76a6db5-4338-4665-83e5-fa7c9c2841a9")
+	)
+	(wire
+		(pts
+			(xy 34.29 152.4) (xy 39.37 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f97da156-f8a6-4804-8cbc-b381f2e599dc")
 	)
 	(wire
 		(pts
@@ -33993,7 +34434,7 @@
 	)
 	(hierarchical_label "+3V3_{PCIe}"
 		(shape input)
-		(at 82.55 166.37 180)
+		(at 34.29 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -34004,7 +34445,7 @@
 	)
 	(hierarchical_label "AUX+3V3_{PCIe}"
 		(shape input)
-		(at 82.55 163.83 180)
+		(at 34.29 162.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -34023,6 +34464,163 @@
 			(justify right)
 		)
 		(uuid "f2cf3ccb-06b9-462b-bd5d-32c00a66997c")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 44.45 154.94 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "23501a8c-e49f-49fd-aa4f-7debe2c6e801")
+		(property "Reference" "R17"
+			(at 44.45 156.718 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 44.196 154.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 44.45 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 44.45 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "484ff261-0b03-42e0-bf8e-3f25a8f1a119")
+		)
+		(pin "1"
+			(uuid "7248b1d6-18c4-43ce-8913-2348dc7e0262")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 87.63 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2720a587-49df-42ba-98d1-f53755357381")
+		(property "Reference" "#PWR029"
+			(at 87.63 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 87.63 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 87.63 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 87.63 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abfd9679-2e8c-4324-812d-10906582b967")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Sensors_Energy:INA3221")
@@ -34231,6 +34829,163 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
+		(at 52.07 170.18 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ccf900b-e606-4dee-b6bb-94cedab772d3")
+		(property "Reference" "R16"
+			(at 52.07 172.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "7.5k"
+			(at 51.816 170.18 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 52.07 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 52.07 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "536b555d-e48d-49c9-9c06-a18c22857a7d")
+		)
+		(pin "1"
+			(uuid "3419335e-cd03-4d06-a3b3-2300ea810f12")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 59.69 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "428e9e50-d3de-49b8-9a1b-9742d447bf77")
+		(property "Reference" "#PWR027"
+			(at 59.69 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 59.69 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.69 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 59.69 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43a929bc-fa83-457a-94bb-22326c102362")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
 		(at 53.34 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -34262,7 +35017,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 53.34 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -34422,7 +35177,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 64.77 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -34503,7 +35258,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 49.53 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -34552,6 +35307,104 @@
 		)
 	)
 	(symbol
+		(lib_id "Power_Management:TPS2116DRL")
+		(at 59.69 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "74ca5644-e7ca-4c91-b99c-28d86933c60c")
+		(property "Reference" "U3"
+			(at 59.69 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS2116DRL"
+			(at 59.69 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-583-8"
+			(at 59.69 179.832 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2116.pdf"
+			(at 59.69 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2 Channnels Power Mux with Manual and Priority Switchover, 1.6-5.5V Input Voltage, 2.5A Output Current, Ron 40 mOhm, SOT-583-8"
+			(at 59.69 158.496 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "382fb423-d96c-4e58-8e7c-afcfa7106ee7")
+		)
+		(pin "7"
+			(uuid "5ecd71eb-efc5-45f1-8ec2-58a345ccd922")
+		)
+		(pin "1"
+			(uuid "03c74f69-270c-41a9-ac3a-803b518ce2b3")
+		)
+		(pin "2"
+			(uuid "b47a6034-e4f1-4d51-af2c-c93287a59871")
+		)
+		(pin "5"
+			(uuid "06a6b704-5f2a-4108-bda9-3a852fd9225c")
+		)
+		(pin "6"
+			(uuid "b549222a-6f59-4943-b523-035c52ac7563")
+		)
+		(pin "4"
+			(uuid "0a4f04e7-6764-43f3-9ef1-9e19822b1822")
+		)
+		(pin "3"
+			(uuid "53a4e609-3cc1-4b83-bbdf-d76f5a782352")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 68.58 74.93 0)
 		(unit 1)
@@ -34584,7 +35437,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 68.58 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -34665,7 +35518,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 60.96 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -34746,7 +35599,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 57.15 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -34873,8 +35726,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 87.63 64.77 0)
+		(lib_id "power:PWR_FLAG")
+		(at 81.28 152.4 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34883,9 +35736,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b3f08bdb-6b1b-4220-bc66-89767f262431")
-		(property "Reference" "#PWR020"
-			(at 87.63 68.58 0)
+		(uuid "b51acde1-70fb-4c15-a8d8-aca32b194b83")
+		(property "Reference" "#FLG02"
+			(at 81.28 154.305 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34895,8 +35748,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 87.63 59.69 0)
+		(property "Value" "PWR_FLAG"
+			(at 81.28 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34906,7 +35759,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.63 64.77 0)
+			(at 81.28 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34917,7 +35770,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 64.77 0)
+			(at 81.28 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34927,8 +35780,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 87.63 64.77 0)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 81.28 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34939,12 +35792,90 @@
 			)
 		)
 		(pin "1"
-			(uuid "a3d33149-b72e-4a78-b686-5dcd4e513213")
+			(uuid "b28c2588-66c6-4ad3-bb03-e5f0cee6e2de")
 		)
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
-					(reference "#PWR020")
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 81.28 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c1fb8ec9-8ec5-49d9-883d-820dc5dc0977")
+		(property "Reference" "#PWR026"
+			(at 81.28 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 81.28 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 81.28 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06c1725b-2722-47ec-92bf-f1130f8fa721")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -35275,47 +36206,47 @@
 			"12efe9fa-e8eb-4c4e-9d92-de36ea1aa459" "13c6209f-4496-49d8-9cc5-d6dfdaa282c6"
 			"15dd23ab-5678-4f20-b879-14dae71619a2" "16f91491-94cf-47e1-955b-71fe97f09a5a"
 			"187b4d86-6bcd-469e-bc7f-88dbcde680ca" "1ccf8551-8969-48d8-9365-316019d08552"
-			"1d87d1cf-898a-49b2-8b2b-96e31289c7f0" "27a8fa85-eaaa-4b3e-9a78-8ed257182157"
-			"2b388a24-b92c-4b6f-b911-784671c0fc0a" "2be39eb3-4874-4455-9629-457eba998e63"
-			"2ea0ddcf-a7c9-4624-a8e9-36fd330af6cb" "2f9257fb-996f-4605-8436-a97af890f88b"
-			"305804e2-d05a-4954-a7c1-2dbce6f6b2f6" "31679e83-f395-4274-9a81-72b06ead2e5c"
-			"34572cd0-2a8f-4b3e-8052-027260920b32" "3578b26e-2844-4440-b2e9-fb5c40fcd126"
-			"36023004-880b-41a7-bea2-99e428d45ac6" "372af7e4-2745-4868-b3aa-3b4c78719833"
-			"37f2b961-bd56-4a40-8d82-0770c3a7be17" "3911cd70-194e-4f4b-bcb2-1b5ee1af1762"
-			"3cb0b5d9-cbef-4194-9882-61265296e6c8" "3f2a85f2-58ac-4203-ba8e-79702018cf06"
-			"449f0bef-e7ea-4561-a000-631b817423d8" "45439ffc-a26b-402d-8a4a-e300b6babcd2"
-			"47053200-8dc3-479a-8fdc-ffe40e4173ee" "483cf1e3-0e12-4845-ab2b-906c042cac30"
-			"496e8723-ef2c-4445-b128-a63a257b163f" "4e13aeed-ce28-437a-823d-7369a8791aa7"
-			"537ec545-2534-45cd-928b-f175f0d574ff" "54df34e2-5cef-4fcd-9ccc-02bd62d5739b"
-			"55e4f912-86c8-4727-9987-2c3b727bfc61" "585480db-329f-461f-85aa-8af46e8ad6dd"
-			"587464f7-6ccd-4088-9028-52566a409bac" "594ee07e-abde-4c1c-9fd7-e7cf3e3e764b"
-			"59657055-e7c6-4179-9780-e8b940aac360" "5a962b9d-825a-451e-83be-781f5777c2bf"
-			"601f3ea5-2a1b-4e5b-bc26-77d7467dac1d" "6125de1e-86d6-45dd-9ec5-d99694c0c6ba"
-			"66ff9165-157e-4d14-826c-58377ee9c079" "67fd7efa-a6eb-42c6-a0b7-30582cb5e744"
-			"69c6d1d8-c47a-4dc3-9959-be88dd0a7111" "7073884f-5c41-4bf5-ac05-a90013ff3628"
-			"73fe20ed-dacc-4267-8deb-5871f2a9742b" "75cbf9ea-b527-47fe-a586-130afa5399c5"
-			"766ad47f-6cbd-49b8-a267-08cc6886b477" "7711d7c9-3691-43c7-9dcb-4404945fa54a"
-			"77ef97ea-5864-49ea-947c-20c56c381574" "792fedcc-bcc2-425e-82be-407f0ed1e62b"
-			"7b2cf86e-299f-4962-9ef6-58506be2301a" "7fc0a881-c228-4ba8-a288-7df1605df922"
-			"827ca368-a613-4467-94d1-4d27d2e91477" "82e6f289-3ab3-467e-bb73-ecd549e916fd"
-			"83563855-8008-465d-924a-e49671addbe3" "837045b4-fe71-427a-9bdf-6603ec530ab9"
-			"8411642c-87cb-403d-b322-512b901c226a" "8584679d-6706-4506-b84b-00c4f327efb1"
-			"85d67289-fadc-4e2d-8b0c-db6ebefe65c8" "8923fe7d-3eb5-447f-b36b-981ea20d259e"
-			"8ab8ba49-3a27-4d74-82ab-36656bbc876e" "8d9263c5-b713-4b45-84a8-af8bd58c9d36"
-			"8dd2722b-9c6a-402c-8518-3bdd6488287c" "8f5e4c46-6d73-4bf5-b87b-012ed2a4d136"
-			"903f4da1-862e-4a87-a4d0-983d154c8b71" "9110ddad-1939-45c1-9d49-2ff2523a0834"
-			"93f1b4ab-af28-4571-8d31-a284a1f8d1ec" "96428f99-5728-4f62-b0c6-bc707899dcdb"
-			"96a67f83-96b8-47a2-b97b-a681f74eaf7b" "990bad5c-1a09-4726-82ad-20722379b7f5"
-			"9a170207-77df-4426-89e9-fe31eafa177e" "9a94879a-2592-4a5f-bf62-18fb596f2568"
-			"9d1dbf8b-5e85-453a-b38f-6bd046ea41e5" "9f26b1b8-28ea-4f16-b478-d59051a33129"
-			"9f312719-c717-48a3-83a7-c76b1cf5fa7e" "9fcbc318-bf7f-4ae6-831d-51c57c050c0c"
-			"a2371f98-6d88-41b9-b0cb-25256eb25759" "a2d39a81-602e-49df-818f-768aa82c8730"
-			"a387d1cf-3c69-4796-9885-91b9baeb1ebb" "a3db69a0-87cd-4bfa-b792-b3f6baee72ec"
-			"a6093c0c-cf9e-4b65-8505-6af712cc0674" "a682018b-1861-438b-9043-fa7fed3530ce"
-			"a8f75d1f-13ad-4c0d-b47b-fed0b6f9038c" "aa304698-4ebe-45c8-8615-72503e397508"
-			"aa521ea4-b47d-45c9-825e-d27c34ad649e" "aaaf896a-6453-4660-9132-6c5ae8757484"
-			"ad34fa9a-8bd8-4c65-b77b-dfb0b36dca59" "afaac416-8f8d-4905-913d-e3afe68f6af5"
-			"b3f08bdb-6b1b-4220-bc66-89767f262431" "b535efee-02af-43d9-88b0-c265adab1385"
+			"1d87d1cf-898a-49b2-8b2b-96e31289c7f0" "2720a587-49df-42ba-98d1-f53755357381"
+			"27a8fa85-eaaa-4b3e-9a78-8ed257182157" "2b388a24-b92c-4b6f-b911-784671c0fc0a"
+			"2be39eb3-4874-4455-9629-457eba998e63" "2ea0ddcf-a7c9-4624-a8e9-36fd330af6cb"
+			"2f9257fb-996f-4605-8436-a97af890f88b" "305804e2-d05a-4954-a7c1-2dbce6f6b2f6"
+			"31679e83-f395-4274-9a81-72b06ead2e5c" "34572cd0-2a8f-4b3e-8052-027260920b32"
+			"3578b26e-2844-4440-b2e9-fb5c40fcd126" "36023004-880b-41a7-bea2-99e428d45ac6"
+			"372af7e4-2745-4868-b3aa-3b4c78719833" "37f2b961-bd56-4a40-8d82-0770c3a7be17"
+			"3911cd70-194e-4f4b-bcb2-1b5ee1af1762" "3cb0b5d9-cbef-4194-9882-61265296e6c8"
+			"3f2a85f2-58ac-4203-ba8e-79702018cf06" "449f0bef-e7ea-4561-a000-631b817423d8"
+			"45439ffc-a26b-402d-8a4a-e300b6babcd2" "47053200-8dc3-479a-8fdc-ffe40e4173ee"
+			"483cf1e3-0e12-4845-ab2b-906c042cac30" "496e8723-ef2c-4445-b128-a63a257b163f"
+			"4e13aeed-ce28-437a-823d-7369a8791aa7" "537ec545-2534-45cd-928b-f175f0d574ff"
+			"54df34e2-5cef-4fcd-9ccc-02bd62d5739b" "55e4f912-86c8-4727-9987-2c3b727bfc61"
+			"585480db-329f-461f-85aa-8af46e8ad6dd" "587464f7-6ccd-4088-9028-52566a409bac"
+			"594ee07e-abde-4c1c-9fd7-e7cf3e3e764b" "59657055-e7c6-4179-9780-e8b940aac360"
+			"5a962b9d-825a-451e-83be-781f5777c2bf" "601f3ea5-2a1b-4e5b-bc26-77d7467dac1d"
+			"6125de1e-86d6-45dd-9ec5-d99694c0c6ba" "66ff9165-157e-4d14-826c-58377ee9c079"
+			"67fd7efa-a6eb-42c6-a0b7-30582cb5e744" "69c6d1d8-c47a-4dc3-9959-be88dd0a7111"
+			"7073884f-5c41-4bf5-ac05-a90013ff3628" "73fe20ed-dacc-4267-8deb-5871f2a9742b"
+			"75cbf9ea-b527-47fe-a586-130afa5399c5" "766ad47f-6cbd-49b8-a267-08cc6886b477"
+			"7711d7c9-3691-43c7-9dcb-4404945fa54a" "77ef97ea-5864-49ea-947c-20c56c381574"
+			"792fedcc-bcc2-425e-82be-407f0ed1e62b" "7b2cf86e-299f-4962-9ef6-58506be2301a"
+			"7fc0a881-c228-4ba8-a288-7df1605df922" "827ca368-a613-4467-94d1-4d27d2e91477"
+			"82e6f289-3ab3-467e-bb73-ecd549e916fd" "83563855-8008-465d-924a-e49671addbe3"
+			"837045b4-fe71-427a-9bdf-6603ec530ab9" "8411642c-87cb-403d-b322-512b901c226a"
+			"8584679d-6706-4506-b84b-00c4f327efb1" "85d67289-fadc-4e2d-8b0c-db6ebefe65c8"
+			"8923fe7d-3eb5-447f-b36b-981ea20d259e" "8ab8ba49-3a27-4d74-82ab-36656bbc876e"
+			"8d9263c5-b713-4b45-84a8-af8bd58c9d36" "8dd2722b-9c6a-402c-8518-3bdd6488287c"
+			"8f5e4c46-6d73-4bf5-b87b-012ed2a4d136" "903f4da1-862e-4a87-a4d0-983d154c8b71"
+			"9110ddad-1939-45c1-9d49-2ff2523a0834" "93f1b4ab-af28-4571-8d31-a284a1f8d1ec"
+			"96428f99-5728-4f62-b0c6-bc707899dcdb" "96a67f83-96b8-47a2-b97b-a681f74eaf7b"
+			"990bad5c-1a09-4726-82ad-20722379b7f5" "9a170207-77df-4426-89e9-fe31eafa177e"
+			"9a94879a-2592-4a5f-bf62-18fb596f2568" "9d1dbf8b-5e85-453a-b38f-6bd046ea41e5"
+			"9f26b1b8-28ea-4f16-b478-d59051a33129" "9f312719-c717-48a3-83a7-c76b1cf5fa7e"
+			"9fcbc318-bf7f-4ae6-831d-51c57c050c0c" "a2371f98-6d88-41b9-b0cb-25256eb25759"
+			"a2d39a81-602e-49df-818f-768aa82c8730" "a387d1cf-3c69-4796-9885-91b9baeb1ebb"
+			"a3db69a0-87cd-4bfa-b792-b3f6baee72ec" "a6093c0c-cf9e-4b65-8505-6af712cc0674"
+			"a682018b-1861-438b-9043-fa7fed3530ce" "a8f75d1f-13ad-4c0d-b47b-fed0b6f9038c"
+			"aa304698-4ebe-45c8-8615-72503e397508" "aa521ea4-b47d-45c9-825e-d27c34ad649e"
+			"aaaf896a-6453-4660-9132-6c5ae8757484" "ad34fa9a-8bd8-4c65-b77b-dfb0b36dca59"
+			"afaac416-8f8d-4905-913d-e3afe68f6af5" "b535efee-02af-43d9-88b0-c265adab1385"
 			"b854d72e-cc9b-4850-9c69-b4f5df58f682" "b934975a-66f4-4ca3-ba52-ad71d1bafe07"
 			"b9be4d36-ddc5-4351-a340-5308ad65cc4e" "bc46180f-0c76-416b-b4c5-e3ff975220e0"
 			"bd047f56-3a56-49d1-82f3-3dcb1a555cdc" "c0f45512-8a70-4988-ab6e-3a19478cbb68"
@@ -35336,8 +36267,22 @@
 	)
 	(group ""
 		(uuid "b72fbf38-7463-4130-879e-07a53059fbaf")
-		(members "cfe2c464-64f3-4ae3-ad69-124bedbb8f76" "d8c0f3a9-09c0-4dd5-94c4-57b606d428fc"
-			"eb32f594-1098-4284-be25-7491abef5621"
+		(members "03415fe5-4931-4ac3-a99a-7885c711edb0" "23501a8c-e49f-49fd-aa4f-7debe2c6e801"
+			"3ccf900b-e606-4dee-b6bb-94cedab772d3" "428e9e50-d3de-49b8-9a1b-9742d447bf77"
+			"4693e81f-a941-42f0-aeee-93cee407f01f" "68b4419d-0cca-4f86-842d-df16ad1bedb0"
+			"71210295-7b65-4775-9dfb-a6a84926a338" "74ca5644-e7ca-4c91-b99c-28d86933c60c"
+			"772131dc-356d-460e-9927-b0b70d1da4f7" "78d09799-486c-477f-8b78-543172bf8879"
+			"79cfac74-3c04-4962-bf75-f3c462c3f8fe" "8cb54957-f156-4ae1-a0ca-f24e0eab6943"
+			"92ae761f-6212-481c-8079-0a7dbabe9ca9" "9dafe358-d447-4d81-9f04-964df5fcf06c"
+			"9e69287c-3dd6-41d5-9494-7a176ebc38ad" "b4b7efa2-88c5-4df6-b78a-063b9b124c10"
+			"b51acde1-70fb-4c15-a8d8-aca32b194b83" "b6581e43-72d3-413c-8fe4-b9b53c1b4abd"
+			"b743ba37-a473-44c4-ad6e-6ceac490f4f4" "c1fb8ec9-8ec5-49d9-883d-820dc5dc0977"
+			"cfe2c464-64f3-4ae3-ad69-124bedbb8f76" "d674b1be-b9fa-4533-ad99-a791adcae7d5"
+			"d8c0f3a9-09c0-4dd5-94c4-57b606d428fc" "d97898c3-3c05-4d12-b5c6-d21acbb60bbf"
+			"da27a9e8-5824-4cd6-a7cb-a34f669a5c15" "e2bb6f55-4b71-4973-bb99-ee96eba1579f"
+			"e9ea43e0-3ae6-45cd-9e2c-58306dbb85b6" "eb32f594-1098-4284-be25-7491abef5621"
+			"ed4587f7-8f85-4649-ae9c-b1810d949c1b" "f76a6db5-4338-4665-83e5-fa7c9c2841a9"
+			"f97da156-f8a6-4804-8cbc-b381f2e599dc"
 		)
 	)
 )

@@ -168,7 +168,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin output clock
 				(at 16.51 2.54 180)
 				(length 3.81)
 				(name "TCK"
@@ -445,7 +445,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin output inverted
 				(at 16.51 5.08 180)
 				(length 3.81)
 				(name "~{TRST}"
@@ -973,7 +973,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin output clock
 				(at 16.51 2.54 180)
 				(length 3.81)
 				(name "TCK"
@@ -1250,7 +1250,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin output inverted
 				(at 16.51 5.08 180)
 				(length 3.81)
 				(name "~{TRST}"
@@ -4142,7 +4142,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin output clock
 				(at 16.51 2.54 180)
 				(length 3.81)
 				(name "TCK"
@@ -4419,7 +4419,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin output inverted
 				(at 16.51 5.08 180)
 				(length 3.81)
 				(name "~{TRST}"
@@ -5407,7 +5407,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin output clock
 				(at 16.51 2.54 180)
 				(length 3.81)
 				(name "TCK"
@@ -5684,7 +5684,7 @@
 					)
 				)
 			)
-			(pin output line
+			(pin output inverted
 				(at 16.51 5.08 180)
 				(length 3.81)
 				(name "~{TRST}"
