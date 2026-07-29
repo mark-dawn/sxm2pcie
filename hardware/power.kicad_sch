@@ -32899,6 +32899,16 @@
 		)
 		(uuid "585480db-329f-461f-85aa-8af46e8ad6dd")
 	)
+	(text "TODO: move sda/scl pullups in orchestration for clarity"
+		(exclude_from_sim no)
+		(at 54.61 68.072 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8b97f184-8e7b-40bf-a8c4-ce9f74948bd0")
+	)
 	(text_box "5V Power conversion"
 		(exclude_from_sim no)
 		(at 167.64 120.65 0)

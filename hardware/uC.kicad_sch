@@ -8,15 +8,15 @@
 		(title "SXM2 Adapter")
 	)
 	(lib_symbols)
-	(text "TODO: Invert Thermal\n signal for led"
+	(text "TODO: should we brake if we get a thermal event\nor the gpu does it by itself?"
 		(exclude_from_sim no)
-		(at 236.728 108.204 0)
+		(at 112.268 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "a332e185-fff9-4f01-9a98-3d13c02c75fe")
+		(uuid "07b2fc6f-3f97-4f78-9e80-24bb0279f16b")
 	)
 	(text_box "uC\nTODO: find a  good one"
 		(exclude_from_sim no)
@@ -57,63 +57,25 @@
 		)
 		(uuid "bedbbd69-4f86-4f57-b29a-bd91a4eb4eb8")
 	)
-	(junction
-		(at 97.79 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4404e92c-bc2c-44d3-a0d3-7c06ec35125f")
-	)
-	(junction
-		(at 105.41 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cbb94b21-4918-41d1-855c-a3abbfe05f79")
-	)
-	(junction
-		(at 109.22 142.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f9ac80db-3cac-4bc5-bcf2-743d096f41c3")
-	)
 	(wire
 		(pts
-			(xy 232.41 110.49) (xy 237.49 110.49)
+			(xy 195.58 91.44) (xy 224.79 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0312bcef-958c-4d32-ad76-64c9c36f9404")
+		(uuid "11e54872-cfef-428d-ab85-4119bcbfb80d")
 	)
 	(wire
 		(pts
-			(xy 109.22 118.11) (xy 116.84 118.11)
+			(xy 195.58 88.9) (xy 224.79 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "053b0ea4-36d3-4767-9584-0d41c21e8e73")
-	)
-	(wire
-		(pts
-			(xy 102.87 90.17) (xy 116.84 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a4b929c-9670-49fe-abc2-1697474ee7b4")
-	)
-	(wire
-		(pts
-			(xy 113.03 120.65) (xy 116.84 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f450d2e-55ba-4daa-b7a7-9bb91b0f3f0c")
+		(uuid "138bba7b-1d4d-440c-848f-67993c591cb1")
 	)
 	(wire
 		(pts
@@ -127,33 +89,13 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 144.78) (xy 113.03 144.78)
+			(xy 135.89 92.71) (xy 147.32 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2ce2adaa-a3b4-465f-90fc-5b0791809731")
-	)
-	(wire
-		(pts
-			(xy 97.79 95.25) (xy 97.79 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "404ef787-f058-4013-9910-eb9e6aca842d")
-	)
-	(wire
-		(pts
-			(xy 105.41 139.7) (xy 232.41 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c23213a-4052-447b-9011-f99a83ef4681")
 	)
 	(bus
 		(pts
@@ -167,13 +109,33 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 115.57) (xy 116.84 115.57)
+			(xy 135.89 87.63) (xy 147.32 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5afecee9-e54d-46cd-8c21-21fd6987b6fe")
+	)
+	(wire
+		(pts
+			(xy 196.85 104.14) (xy 224.79 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bc1c893-ab1f-424b-9f00-acdcbfd71b6a")
+	)
+	(wire
+		(pts
+			(xy 135.89 69.85) (xy 144.78 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "696b9d6a-c62d-4b9b-9e98-41f840704857")
 	)
 	(bus
 		(pts
@@ -187,47 +149,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 48.26) (xy 102.87 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6db8a40e-d09f-4171-85be-68633d67d777")
-	)
-	(wire
-		(pts
-			(xy 109.22 142.24) (xy 250.19 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "764c1b9f-9a76-409e-bf8b-3d1621a14a0b")
-	)
-	(wire
-		(pts
-			(xy 250.19 142.24) (xy 250.19 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80bd4925-4bb4-4d9a-852d-06feff5b4de1")
-	)
-	(wire
-		(pts
-			(xy 53.34 53.34) (xy 97.79 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83648fae-6a0d-416a-8e1f-a032374797ce")
-	)
-	(wire
-		(pts
-			(xy 53.34 48.26) (xy 102.87 48.26)
+			(xy 133.35 76.2) (xy 151.13 76.2)
 		)
 		(stroke
 			(width 0)
@@ -237,17 +159,17 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 53.34) (xy 97.79 95.25)
+			(xy 196.85 106.68) (xy 224.79 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9b4e439b-cc87-4b06-9680-7c87447c2af1")
+		(uuid "9bac2f23-e5b6-4f64-83c4-0576196b7bfe")
 	)
 	(wire
 		(pts
-			(xy 50.8 142.24) (xy 109.22 142.24)
+			(xy 135.89 90.17) (xy 147.32 90.17)
 		)
 		(stroke
 			(width 0)
@@ -275,56 +197,6 @@
 		)
 		(uuid "ad07ac0c-a1e9-4e56-b4f5-8842db8d012f")
 	)
-	(wire
-		(pts
-			(xy 109.22 142.24) (xy 109.22 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b224a8bf-fdca-46b3-b2ee-77d4f482b5b9")
-	)
-	(wire
-		(pts
-			(xy 105.41 139.7) (xy 105.41 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7fcdc85-499f-4319-a0ee-499f8e1e0210")
-	)
-	(wire
-		(pts
-			(xy 50.8 134.62) (xy 97.79 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c15216a8-44ad-4c3e-94e9-9eb1d6842fce")
-	)
-	(wire
-		(pts
-			(xy 250.19 113.03) (xy 256.54 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c915e5f2-139c-494e-a958-f391e6e58195")
-	)
-	(wire
-		(pts
-			(xy 97.79 95.25) (xy 116.84 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc9ae697-060f-4dad-add9-0d3fc69cd414")
-	)
 	(bus
 		(pts
 			(xy 53.34 44.45) (xy 171.45 44.45)
@@ -337,23 +209,33 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 139.7) (xy 232.41 110.49)
+			(xy 195.58 86.36) (xy 224.79 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ced661f1-9968-41cf-ae36-a9586e7c28bd")
+		(uuid "da9831b9-1268-478f-b220-ceebccd06c40")
 	)
 	(wire
 		(pts
-			(xy 113.03 144.78) (xy 113.03 120.65)
+			(xy 195.58 83.82) (xy 224.79 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "df0796e5-db62-4ddf-9d5b-f488acdcf4a2")
+		(uuid "e804ac8a-8c5d-4337-9d7c-64c3f74506a7")
+	)
+	(wire
+		(pts
+			(xy 135.89 96.52) (xy 149.86 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eeea2bc1-9dee-450f-be29-30a98e7be185")
 	)
 	(bus
 		(pts
@@ -364,16 +246,6 @@
 			(type default)
 		)
 		(uuid "f4581026-34b9-4683-b530-904e197a5e02")
-	)
-	(wire
-		(pts
-			(xy 50.8 139.7) (xy 105.41 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5a96d74-2b81-4e66-9d63-6431255c5256")
 	)
 	(table
 		(column_count 3)
@@ -654,9 +526,31 @@
 			)
 		)
 	)
+	(hierarchical_label "PWM_{fan}"
+		(shape output)
+		(at 224.79 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1466fc8c-3f59-4938-841e-41d8d1e08159")
+	)
+	(hierarchical_label "PWRSEN_{10}"
+		(shape input)
+		(at 224.79 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1d4a2bf2-aeb9-4b67-bb32-d7c74537aa32")
+	)
 	(hierarchical_label "PWR_{OK}"
 		(shape input)
-		(at 50.8 142.24 180)
+		(at 135.89 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -665,16 +559,16 @@
 		)
 		(uuid "33487a16-4d61-4c6e-9084-7d3c4d402455")
 	)
-	(hierarchical_label "~{RESET_{GPU}}"
-		(shape output)
-		(at 50.8 134.62 180)
+	(hierarchical_label "TCH_{fan}"
+		(shape input)
+		(at 224.79 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "368d64e1-84d2-4d28-a93d-df328e5359c0")
+		(uuid "47ef56ad-51b4-49b1-8057-b869abb2e5b1")
 	)
 	(hierarchical_label "~{BRAKE_{PCIe}}"
 		(shape input)
@@ -711,7 +605,7 @@
 	)
 	(hierarchical_label "~{THERMAL_{OVER}}"
 		(shape input)
-		(at 50.8 139.7 180)
+		(at 135.89 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -719,17 +613,6 @@
 			(justify right)
 		)
 		(uuid "8af8e826-afe8-403a-9501-09c8782ab4fc")
-	)
-	(hierarchical_label "THERMAL_ALERT"
-		(shape output)
-		(at 256.54 110.49 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9b02ee90-76e3-4353-9ad3-0801fa60b717")
 	)
 	(hierarchical_label "I2C{DATA CLK}"
 		(shape bidirectional)
@@ -744,7 +627,7 @@
 	)
 	(hierarchical_label "PWR_{EN}"
 		(shape output)
-		(at 50.8 144.78 180)
+		(at 135.89 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -752,17 +635,6 @@
 			(justify right)
 		)
 		(uuid "b7fa211e-2ad2-4cad-b163-9f3683b85652")
-	)
-	(hierarchical_label "PWR_{ext}_GOOD"
-		(shape output)
-		(at 256.54 106.68 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b9cde7f4-f9d7-4e73-9739-e997d5a07749")
 	)
 	(hierarchical_label "~{BRAKE_{GPU}}"
 		(shape output)
@@ -775,20 +647,53 @@
 		)
 		(uuid "bd0bf277-7561-4971-9b12-256f4ae08147")
 	)
-	(hierarchical_label "CURRENT_ALERT"
-		(shape output)
-		(at 256.54 104.14 0)
+	(hierarchical_label "PWRSEN_{00}"
+		(shape input)
+		(at 224.79 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "cca3a94f-72c8-4511-be1d-4fee6f0d5752")
+		(uuid "bf4c0678-4c43-4548-b7a1-0a51edde83ce")
+	)
+	(hierarchical_label "PWRSEN_{01}"
+		(shape input)
+		(at 224.79 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c4f085bc-9281-4061-9dd6-9af83ccb9a47")
+	)
+	(hierarchical_label "GPU_{ABSENT}"
+		(shape input)
+		(at 135.89 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cb20a531-ab2d-4fd6-ad2c-4936f108415d")
+	)
+	(hierarchical_label "PWRSEN_{11}"
+		(shape input)
+		(at 224.79 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e04ae4b3-392a-49bd-8ff5-980994bb0814")
 	)
 	(hierarchical_label "~{CLKREQ}"
 		(shape output)
-		(at 53.34 48.26 180)
+		(at 133.35 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -797,20 +702,9 @@
 		)
 		(uuid "e5d27a16-70ff-4a42-9f2a-6b432e832322")
 	)
-	(hierarchical_label "GPU_ONLINE"
-		(shape output)
-		(at 256.54 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e99da41c-fe6b-4de3-a89b-76841da2da73")
-	)
-	(hierarchical_label "~{RESET_{PCIe}}"
+	(hierarchical_label "~{RESET}"
 		(shape input)
-		(at 53.34 53.34 180)
+		(at 135.89 69.85 180)
 		(effects
 			(font
 				(size 1.27 1.27)
