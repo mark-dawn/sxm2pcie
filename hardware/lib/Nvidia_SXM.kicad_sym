@@ -4229,7 +4229,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin output line
 				(at -16.51 27.94 0)
 				(length 3.81)
 				(name "PRSNA"
@@ -5192,7 +5192,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin input line
 				(at -16.51 25.4 0)
 				(length 3.81)
 				(name "PRSNB"
@@ -5229,7 +5229,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin output line
 				(at -16.51 19.05 0)
 				(length 3.81)
 				(name "PRSND"
@@ -5247,7 +5247,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin input line
 				(at -16.51 21.59 0)
 				(length 3.81)
 				(name "PRSNC"

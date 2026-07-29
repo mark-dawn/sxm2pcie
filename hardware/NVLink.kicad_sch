@@ -4015,7 +4015,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at -16.51 27.94 0)
 					(length 3.81)
 					(name "PRSNA"
@@ -4978,7 +4978,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at -16.51 25.4 0)
 					(length 3.81)
 					(name "PRSNB"
@@ -5015,7 +5015,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at -16.51 19.05 0)
 					(length 3.81)
 					(name "PRSND"
@@ -5033,7 +5033,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at -16.51 21.59 0)
 					(length 3.81)
 					(name "PRSNC"
@@ -21407,7 +21407,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "38b150cf-de7c-4d4c-ba48-d3857c0c236f")
@@ -24037,7 +24037,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83bcc0da-95fc-45ab-8dd8-e898cd86d8e4")
@@ -26667,7 +26667,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "953c1e10-d5cf-45aa-9281-5337eadac887")
@@ -29219,7 +29219,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c77bb4b7-ab95-4ab5-976a-63361ed06251")
@@ -31771,7 +31771,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dcbf01a1-7fd0-4545-8c7b-3ba8c84d899d")
@@ -34245,7 +34245,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9968a69-9013-4103-af01-dc7ee8d4726c")

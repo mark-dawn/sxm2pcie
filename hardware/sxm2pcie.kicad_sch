@@ -1349,6 +1349,16 @@
 		)
 		(uuid "7cef2c75-846a-4126-80e0-381a07492d4d")
 	)
+	(wire
+		(pts
+			(xy 147.32 38.1) (xy 147.32 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e9754a1-3220-4e8e-9476-53d3a7599717")
+	)
 	(bus
 		(pts
 			(xy 190.5 82.55) (xy 137.16 82.55)
@@ -2902,6 +2912,16 @@
 		(pin "THERMAL_ALERT" output
 			(at 177.8 66.04 0)
 			(uuid "55c6acdc-5106-4fff-a74e-e48d5303f796")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWR_{ALRT}" input
+			(at 147.32 50.8 90)
+			(uuid "3800e14f-65ab-4e5d-8d9a-aeb78c14d6ce")
 			(effects
 				(font
 					(size 1.27 1.27)
