@@ -537,7 +537,7 @@
 		)
 		(uuid "1466fc8c-3f59-4938-841e-41d8d1e08159")
 	)
-	(hierarchical_label "PWRSEN_{10}"
+	(hierarchical_label "PWRSEN_{1}^{0}"
 		(shape input)
 		(at 224.79 88.9 0)
 		(effects
@@ -647,7 +647,7 @@
 		)
 		(uuid "bd0bf277-7561-4971-9b12-256f4ae08147")
 	)
-	(hierarchical_label "PWRSEN_{00}"
+	(hierarchical_label "PWRSEN_{0}^{0}"
 		(shape input)
 		(at 224.79 83.82 0)
 		(effects
@@ -658,7 +658,7 @@
 		)
 		(uuid "bf4c0678-4c43-4548-b7a1-0a51edde83ce")
 	)
-	(hierarchical_label "PWRSEN_{01}"
+	(hierarchical_label "PWRSEN_{0}^{1}"
 		(shape input)
 		(at 224.79 86.36 0)
 		(effects
@@ -680,7 +680,7 @@
 		)
 		(uuid "cb20a531-ab2d-4fd6-ad2c-4936f108415d")
 	)
-	(hierarchical_label "PWRSEN_{11}"
+	(hierarchical_label "PWRSEN_{1}^{1}"
 		(shape input)
 		(at 224.79 91.44 0)
 		(effects

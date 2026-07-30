@@ -1956,7 +1956,7 @@
 			(justify right bottom)
 		)
 		(uuid "1854635a-6e59-40c0-821e-2c4676b259f3")
-		(property "Netclass" "HighSpeed"
+		(property "Netclass" "HighSpeed_85"
 			(at 191.1985 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1991,7 +1991,7 @@
 			(justify right bottom)
 		)
 		(uuid "9a09fcc3-5387-4873-83e2-10b0edefb887")
-		(property "Netclass" "HighSpeed"
+		(property "Netclass" "HighSpeed_100"
 			(at 89.5985 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2985,7 +2985,7 @@
 				(justify left)
 			)
 		)
-		(pin "PWRSEN_{00}" input
+		(pin "PWRSEN_{0}^{0}" input
 			(at 177.8 59.69 0)
 			(uuid "7fdac5ea-e2e5-4506-b041-15358339fd3f")
 			(effects
@@ -2995,7 +2995,7 @@
 				(justify right)
 			)
 		)
-		(pin "PWRSEN_{01}" input
+		(pin "PWRSEN_{0}^{1}" input
 			(at 177.8 62.23 0)
 			(uuid "0e49a215-5091-41c6-85e0-5efad7866bb4")
 			(effects
@@ -3005,7 +3005,7 @@
 				(justify right)
 			)
 		)
-		(pin "PWRSEN_{10}" input
+		(pin "PWRSEN_{1}^{0}" input
 			(at 177.8 64.77 0)
 			(uuid "d6e5933c-ff34-47c8-8e8b-dea801e98c6f")
 			(effects
@@ -3015,7 +3015,7 @@
 				(justify right)
 			)
 		)
-		(pin "PWRSEN_{11}" input
+		(pin "PWRSEN_{1}^{1}" input
 			(at 177.8 67.31 0)
 			(uuid "c67ae71e-e22d-47b5-be62-d0140e2acab8")
 			(effects
@@ -3685,7 +3685,7 @@
 				(justify left)
 			)
 		)
-		(pin "SENSE_{00}" output
+		(pin "SENSE_{0}^{0}" output
 			(at 203.2 59.69 180)
 			(uuid "a6719731-d067-41b0-b077-660361d612cd")
 			(effects
@@ -3695,7 +3695,7 @@
 				(justify left)
 			)
 		)
-		(pin "SENSE_{01}" output
+		(pin "SENSE_{0}^{1}" output
 			(at 203.2 62.23 180)
 			(uuid "d9db937a-d21a-4a3f-870b-b930e2cdc447")
 			(effects
@@ -3705,7 +3705,7 @@
 				(justify left)
 			)
 		)
-		(pin "SENSE_{10}" output
+		(pin "SENSE_{1}^{0}" output
 			(at 203.2 64.77 180)
 			(uuid "b6ea5bf0-320a-44dd-848f-30784c668934")
 			(effects

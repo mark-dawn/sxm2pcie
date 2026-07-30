@@ -6763,7 +6763,7 @@
 			(justify right bottom)
 		)
 		(uuid "d2944875-31f8-4753-8932-bf700c32b2f1")
-		(property "Netclass" "HighSpeed"
+		(property "Netclass" "HighSpeed_100"
 			(at 85.7885 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)

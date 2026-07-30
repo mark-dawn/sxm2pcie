@@ -1701,7 +1701,7 @@
 		)
 		(uuid "8fca604f-c416-4c9f-abae-f64721cb2e33")
 	)
-	(hierarchical_label "SENSE_{10}"
+	(hierarchical_label "SENSE_{1}^{0}"
 		(shape output)
 		(at 25.4 76.2 180)
 		(effects
@@ -1723,7 +1723,7 @@
 		)
 		(uuid "9ecb38d3-f7c7-4e72-b512-709e23bf8a9d")
 	)
-	(hierarchical_label "SENSE_{00}"
+	(hierarchical_label "SENSE_{0}^{0}"
 		(shape output)
 		(at 25.4 39.37 180)
 		(effects
@@ -1767,7 +1767,7 @@
 		)
 		(uuid "fc5eeaeb-c6ec-4ef5-aaf3-7a43c7a2176b")
 	)
-	(hierarchical_label "SENSE_{01}"
+	(hierarchical_label "SENSE_{0}^{1}"
 		(shape output)
 		(at 25.4 36.83 180)
 		(effects

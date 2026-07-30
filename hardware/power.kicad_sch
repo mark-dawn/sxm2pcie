@@ -33196,7 +33196,7 @@
 		)
 		(uuid "8584679d-6706-4506-b84b-00c4f327efb1")
 	)
-	(text_box "3V3 Power merge\n\nTODO: check inrush current and input decoupling\n\n"
+	(text_box "3V3 Power priority mux\n\nTODO: check inrush current and input decoupling\n\n"
 		(exclude_from_sim no)
 		(at 19.05 137.16 0)
 		(size 69.85 46.99)
