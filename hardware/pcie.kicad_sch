@@ -164,6 +164,159 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Fuse_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse_Small"
+				(at 0 1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_Small_0_1"
+				(rectangle
+					(start -1.27 0.508)
+					(end 1.27 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_Small_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "pcie_mod:Card_PCIe_x16"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3576,7 +3729,7 @@
 	)
 	(text "TODO decoupling here?"
 		(exclude_from_sim yes)
-		(at 201.676 62.484 0)
+		(at 172.212 67.818 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4283,16 +4436,6 @@
 		)
 		(uuid "fefdeda8-0dce-4a76-b23e-ab5c8cb77c82")
 	)
-	(wire
-		(pts
-			(xy 212.09 66.04) (xy 199.39 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "013ee674-fc4c-4e6c-be1b-c81d8611d353")
-	)
 	(bus
 		(pts
 			(xy 236.22 93.98) (xy 236.22 105.41)
@@ -4442,16 +4585,6 @@
 			(type default)
 		)
 		(uuid "1b2efea4-cf73-420f-8a6a-fbf445df777d")
-	)
-	(wire
-		(pts
-			(xy 207.01 71.12) (xy 212.09 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bf5c80f-dfdc-4726-ba9e-0d7c4b568909")
 	)
 	(wire
 		(pts
@@ -5055,16 +5188,6 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 68.58) (xy 203.2 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b8a723a-52ca-47e1-8c04-eda74110055f")
-	)
-	(wire
-		(pts
 			(xy 82.55 95.25) (xy 88.9 95.25)
 		)
 		(stroke
@@ -5075,7 +5198,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 68.58) (xy 203.2 76.2)
+			(xy 203.2 44.45) (xy 203.2 67.31)
 		)
 		(stroke
 			(width 0)
@@ -5295,7 +5418,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 66.04) (xy 199.39 76.2)
+			(xy 199.39 58.42) (xy 199.39 76.2)
 		)
 		(stroke
 			(width 0)
@@ -5372,6 +5495,16 @@
 			(type default)
 		)
 		(uuid "d49308a7-8838-456c-8ea6-586fc9b60dcf")
+	)
+	(wire
+		(pts
+			(xy 203.2 72.39) (xy 203.2 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5514e5b-edbe-4357-b43d-4c7a9b580b78")
 	)
 	(wire
 		(pts
@@ -5495,7 +5628,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 76.2) (xy 207.01 71.12)
+			(xy 207.01 76.2) (xy 207.01 58.42)
 		)
 		(stroke
 			(width 0)
@@ -6646,7 +6779,7 @@
 	)
 	(hierarchical_label "+3V3"
 		(shape output)
-		(at 212.09 71.12 0)
+		(at 207.01 58.42 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6679,7 +6812,7 @@
 	)
 	(hierarchical_label "AUX+3V3"
 		(shape output)
-		(at 212.09 66.04 0)
+		(at 199.39 58.42 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6690,7 +6823,7 @@
 	)
 	(hierarchical_label "+12V"
 		(shape output)
-		(at 212.09 68.58 0)
+		(at 203.2 44.45 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8628,6 +8761,88 @@
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
 					(reference "C29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse_Small")
+		(at 203.2 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8211739d-15d3-4a90-b938-41b9298fdef4")
+		(property "Reference" "F3"
+			(at 204.47 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "7A@12V"
+			(at 204.47 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse, small symbol"
+			(at 203.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f431e538-3f34-4beb-802a-b02938f62dd5")
+		)
+		(pin "2"
+			(uuid "af47cfd5-cae9-441b-9837-789dda0ac783")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/448e0e9a-be6a-4d80-a7b7-194ea4e4e555"
+					(reference "F3")
 					(unit 1)
 				)
 			)

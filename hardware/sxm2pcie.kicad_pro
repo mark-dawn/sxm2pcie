@@ -2435,7 +2435,7 @@
         "uuid": "7736022a-ad1f-429f-9204-0148684ab97d"
       }
     ],
-    "used_designators": "#FLG2,#PWR24-29,R15-17,C1-37,C42-45,U2-3",
+    "used_designators": "#FLG2,#PWR24-29,R15-17,D1,C1-37,C42-45,F1-4,U2-3",
     "variants": []
   },
   "sheets": [
