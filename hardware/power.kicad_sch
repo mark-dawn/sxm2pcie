@@ -33146,16 +33146,6 @@
 		)
 		(uuid "585480db-329f-461f-85aa-8af46e8ad6dd")
 	)
-	(text "TODO: move sda/scl pullups in orchestration for clarity"
-		(exclude_from_sim no)
-		(at 54.61 68.072 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "8b97f184-8e7b-40bf-a8c4-ce9f74948bd0")
-	)
 	(text_box "5V Power conversion"
 		(exclude_from_sim no)
 		(at 167.64 120.65 0)
@@ -33223,12 +33213,6 @@
 		(uuid "12efe9fa-e8eb-4c4e-9d92-de36ea1aa459")
 	)
 	(junction
-		(at 53.34 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "16f91491-94cf-47e1-955b-71fe97f09a5a")
-	)
-	(junction
 		(at 176.53 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33277,28 +33261,10 @@
 		(uuid "77ef97ea-5864-49ea-947c-20c56c381574")
 	)
 	(junction
-		(at 57.15 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "792fedcc-bcc2-425e-82be-407f0ed1e62b")
-	)
-	(junction
-		(at 53.34 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "82e6f289-3ab3-467e-bb73-ecd549e916fd")
-	)
-	(junction
 		(at 81.28 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8cb54957-f156-4ae1-a0ca-f24e0eab6943")
-	)
-	(junction
-		(at 49.53 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8f5e4c46-6d73-4bf5-b87b-012ed2a4d136")
 	)
 	(junction
 		(at 90.17 69.85)
@@ -33500,16 +33466,6 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 72.39) (xy 49.53 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ccf8551-8969-48d8-9365-316019d08552")
-	)
-	(wire
-		(pts
 			(xy 186.69 38.1) (xy 186.69 41.91)
 		)
 		(stroke
@@ -33570,16 +33526,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 77.47) (xy 53.34 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36023004-880b-41a7-bea2-99e428d45ac6")
-	)
-	(wire
-		(pts
 			(xy 46.99 81.28) (xy 68.58 81.28)
 		)
 		(stroke
@@ -33597,16 +33543,6 @@
 			(type default)
 		)
 		(uuid "3cb0b5d9-cbef-4194-9882-61265296e6c8")
-	)
-	(wire
-		(pts
-			(xy 49.53 77.47) (xy 49.53 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f2a85f2-58ac-4203-ba8e-79702018cf06")
 	)
 	(wire
 		(pts
@@ -33830,16 +33766,6 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 69.85) (xy 53.34 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "837045b4-fe71-427a-9bdf-6603ec530ab9")
-	)
-	(wire
-		(pts
 			(xy 85.09 73.66) (xy 85.09 69.85)
 		)
 		(stroke
@@ -33877,16 +33803,6 @@
 			(type default)
 		)
 		(uuid "8d9263c5-b713-4b45-84a8-af8bd58c9d36")
-	)
-	(wire
-		(pts
-			(xy 53.34 69.85) (xy 53.34 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8dd2722b-9c6a-402c-8518-3bdd6488287c")
 	)
 	(wire
 		(pts
@@ -34087,16 +34003,6 @@
 			(type default)
 		)
 		(uuid "b934975a-66f4-4ca3-ba52-ad71d1bafe07")
-	)
-	(wire
-		(pts
-			(xy 53.34 69.85) (xy 57.15 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9be4d36-ddc5-4351-a340-5308ad65cc4e")
 	)
 	(wire
 		(pts
@@ -34985,87 +34891,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 53.34 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "59657055-e7c6-4179-9780-e8b940aac360")
-		(property "Reference" "R9"
-			(at 54.864 75.692 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 53.34 76.454 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.143 1.143)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 53.34 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 53.34 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b6031e9c-b300-46ea-84fa-7c8198dba979")
-		)
-		(pin "1"
-			(uuid "a0bbca3e-2ab2-466f-a62a-178d66529a3c")
-		)
-		(instances
-			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 114.3 48.26 90)
 		(unit 1)
@@ -35220,87 +35045,6 @@
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
 					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 49.53 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "69c6d1d8-c47a-4dc3-9959-be88dd0a7111")
-		(property "Reference" "R8"
-			(at 51.054 75.692 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 49.53 76.454 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.143 1.143)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 49.53 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 49.53 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8206e2fa-3740-4759-9a8b-3c84a53d1ee5")
-		)
-		(pin "1"
-			(uuid "143b4de9-f55f-4a6c-94ab-b189a964d016")
-		)
-		(instances
-			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
-					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -36204,51 +35948,45 @@
 			"035249b9-37f3-468f-b73c-c7ee12d51af4" "04180e9e-af37-43d5-8df2-6ec11cf1adcc"
 			"09fc7313-eeea-4a42-8838-2630824f9a0b" "1198776c-c7b7-4dd4-a5f5-8de650951010"
 			"12efe9fa-e8eb-4c4e-9d92-de36ea1aa459" "13c6209f-4496-49d8-9cc5-d6dfdaa282c6"
-			"15dd23ab-5678-4f20-b879-14dae71619a2" "16f91491-94cf-47e1-955b-71fe97f09a5a"
-			"187b4d86-6bcd-469e-bc7f-88dbcde680ca" "1ccf8551-8969-48d8-9365-316019d08552"
+			"15dd23ab-5678-4f20-b879-14dae71619a2" "187b4d86-6bcd-469e-bc7f-88dbcde680ca"
 			"1d87d1cf-898a-49b2-8b2b-96e31289c7f0" "2720a587-49df-42ba-98d1-f53755357381"
 			"27a8fa85-eaaa-4b3e-9a78-8ed257182157" "2b388a24-b92c-4b6f-b911-784671c0fc0a"
 			"2be39eb3-4874-4455-9629-457eba998e63" "2ea0ddcf-a7c9-4624-a8e9-36fd330af6cb"
 			"2f9257fb-996f-4605-8436-a97af890f88b" "305804e2-d05a-4954-a7c1-2dbce6f6b2f6"
 			"31679e83-f395-4274-9a81-72b06ead2e5c" "34572cd0-2a8f-4b3e-8052-027260920b32"
-			"3578b26e-2844-4440-b2e9-fb5c40fcd126" "36023004-880b-41a7-bea2-99e428d45ac6"
-			"372af7e4-2745-4868-b3aa-3b4c78719833" "37f2b961-bd56-4a40-8d82-0770c3a7be17"
-			"3911cd70-194e-4f4b-bcb2-1b5ee1af1762" "3cb0b5d9-cbef-4194-9882-61265296e6c8"
-			"3f2a85f2-58ac-4203-ba8e-79702018cf06" "449f0bef-e7ea-4561-a000-631b817423d8"
+			"3578b26e-2844-4440-b2e9-fb5c40fcd126" "372af7e4-2745-4868-b3aa-3b4c78719833"
+			"37f2b961-bd56-4a40-8d82-0770c3a7be17" "3911cd70-194e-4f4b-bcb2-1b5ee1af1762"
+			"3cb0b5d9-cbef-4194-9882-61265296e6c8" "449f0bef-e7ea-4561-a000-631b817423d8"
 			"45439ffc-a26b-402d-8a4a-e300b6babcd2" "47053200-8dc3-479a-8fdc-ffe40e4173ee"
 			"483cf1e3-0e12-4845-ab2b-906c042cac30" "496e8723-ef2c-4445-b128-a63a257b163f"
 			"4e13aeed-ce28-437a-823d-7369a8791aa7" "537ec545-2534-45cd-928b-f175f0d574ff"
 			"54df34e2-5cef-4fcd-9ccc-02bd62d5739b" "55e4f912-86c8-4727-9987-2c3b727bfc61"
 			"585480db-329f-461f-85aa-8af46e8ad6dd" "587464f7-6ccd-4088-9028-52566a409bac"
-			"594ee07e-abde-4c1c-9fd7-e7cf3e3e764b" "59657055-e7c6-4179-9780-e8b940aac360"
-			"5a962b9d-825a-451e-83be-781f5777c2bf" "601f3ea5-2a1b-4e5b-bc26-77d7467dac1d"
-			"6125de1e-86d6-45dd-9ec5-d99694c0c6ba" "66ff9165-157e-4d14-826c-58377ee9c079"
-			"67fd7efa-a6eb-42c6-a0b7-30582cb5e744" "69c6d1d8-c47a-4dc3-9959-be88dd0a7111"
+			"594ee07e-abde-4c1c-9fd7-e7cf3e3e764b" "5a962b9d-825a-451e-83be-781f5777c2bf"
+			"601f3ea5-2a1b-4e5b-bc26-77d7467dac1d" "6125de1e-86d6-45dd-9ec5-d99694c0c6ba"
+			"66ff9165-157e-4d14-826c-58377ee9c079" "67fd7efa-a6eb-42c6-a0b7-30582cb5e744"
 			"7073884f-5c41-4bf5-ac05-a90013ff3628" "73fe20ed-dacc-4267-8deb-5871f2a9742b"
 			"75cbf9ea-b527-47fe-a586-130afa5399c5" "766ad47f-6cbd-49b8-a267-08cc6886b477"
 			"7711d7c9-3691-43c7-9dcb-4404945fa54a" "77ef97ea-5864-49ea-947c-20c56c381574"
-			"792fedcc-bcc2-425e-82be-407f0ed1e62b" "7b2cf86e-299f-4962-9ef6-58506be2301a"
-			"7fc0a881-c228-4ba8-a288-7df1605df922" "827ca368-a613-4467-94d1-4d27d2e91477"
-			"82e6f289-3ab3-467e-bb73-ecd549e916fd" "83563855-8008-465d-924a-e49671addbe3"
-			"837045b4-fe71-427a-9bdf-6603ec530ab9" "8411642c-87cb-403d-b322-512b901c226a"
-			"8584679d-6706-4506-b84b-00c4f327efb1" "85d67289-fadc-4e2d-8b0c-db6ebefe65c8"
-			"8923fe7d-3eb5-447f-b36b-981ea20d259e" "8ab8ba49-3a27-4d74-82ab-36656bbc876e"
-			"8d9263c5-b713-4b45-84a8-af8bd58c9d36" "8dd2722b-9c6a-402c-8518-3bdd6488287c"
-			"8f5e4c46-6d73-4bf5-b87b-012ed2a4d136" "903f4da1-862e-4a87-a4d0-983d154c8b71"
-			"9110ddad-1939-45c1-9d49-2ff2523a0834" "93f1b4ab-af28-4571-8d31-a284a1f8d1ec"
-			"96428f99-5728-4f62-b0c6-bc707899dcdb" "96a67f83-96b8-47a2-b97b-a681f74eaf7b"
-			"990bad5c-1a09-4726-82ad-20722379b7f5" "9a170207-77df-4426-89e9-fe31eafa177e"
-			"9a94879a-2592-4a5f-bf62-18fb596f2568" "9d1dbf8b-5e85-453a-b38f-6bd046ea41e5"
-			"9f26b1b8-28ea-4f16-b478-d59051a33129" "9f312719-c717-48a3-83a7-c76b1cf5fa7e"
-			"9fcbc318-bf7f-4ae6-831d-51c57c050c0c" "a2371f98-6d88-41b9-b0cb-25256eb25759"
-			"a2d39a81-602e-49df-818f-768aa82c8730" "a387d1cf-3c69-4796-9885-91b9baeb1ebb"
-			"a3db69a0-87cd-4bfa-b792-b3f6baee72ec" "a6093c0c-cf9e-4b65-8505-6af712cc0674"
-			"a682018b-1861-438b-9043-fa7fed3530ce" "a8f75d1f-13ad-4c0d-b47b-fed0b6f9038c"
-			"aa304698-4ebe-45c8-8615-72503e397508" "aa521ea4-b47d-45c9-825e-d27c34ad649e"
-			"aaaf896a-6453-4660-9132-6c5ae8757484" "ad34fa9a-8bd8-4c65-b77b-dfb0b36dca59"
-			"afaac416-8f8d-4905-913d-e3afe68f6af5" "b535efee-02af-43d9-88b0-c265adab1385"
-			"b854d72e-cc9b-4850-9c69-b4f5df58f682" "b934975a-66f4-4ca3-ba52-ad71d1bafe07"
-			"b9be4d36-ddc5-4351-a340-5308ad65cc4e" "bc46180f-0c76-416b-b4c5-e3ff975220e0"
+			"7b2cf86e-299f-4962-9ef6-58506be2301a" "7fc0a881-c228-4ba8-a288-7df1605df922"
+			"827ca368-a613-4467-94d1-4d27d2e91477" "83563855-8008-465d-924a-e49671addbe3"
+			"8411642c-87cb-403d-b322-512b901c226a" "8584679d-6706-4506-b84b-00c4f327efb1"
+			"85d67289-fadc-4e2d-8b0c-db6ebefe65c8" "8923fe7d-3eb5-447f-b36b-981ea20d259e"
+			"8ab8ba49-3a27-4d74-82ab-36656bbc876e" "8d9263c5-b713-4b45-84a8-af8bd58c9d36"
+			"903f4da1-862e-4a87-a4d0-983d154c8b71" "9110ddad-1939-45c1-9d49-2ff2523a0834"
+			"93f1b4ab-af28-4571-8d31-a284a1f8d1ec" "96428f99-5728-4f62-b0c6-bc707899dcdb"
+			"96a67f83-96b8-47a2-b97b-a681f74eaf7b" "990bad5c-1a09-4726-82ad-20722379b7f5"
+			"9a170207-77df-4426-89e9-fe31eafa177e" "9a94879a-2592-4a5f-bf62-18fb596f2568"
+			"9d1dbf8b-5e85-453a-b38f-6bd046ea41e5" "9f26b1b8-28ea-4f16-b478-d59051a33129"
+			"9f312719-c717-48a3-83a7-c76b1cf5fa7e" "9fcbc318-bf7f-4ae6-831d-51c57c050c0c"
+			"a2371f98-6d88-41b9-b0cb-25256eb25759" "a2d39a81-602e-49df-818f-768aa82c8730"
+			"a387d1cf-3c69-4796-9885-91b9baeb1ebb" "a3db69a0-87cd-4bfa-b792-b3f6baee72ec"
+			"a6093c0c-cf9e-4b65-8505-6af712cc0674" "a682018b-1861-438b-9043-fa7fed3530ce"
+			"a8f75d1f-13ad-4c0d-b47b-fed0b6f9038c" "aa304698-4ebe-45c8-8615-72503e397508"
+			"aa521ea4-b47d-45c9-825e-d27c34ad649e" "aaaf896a-6453-4660-9132-6c5ae8757484"
+			"ad34fa9a-8bd8-4c65-b77b-dfb0b36dca59" "afaac416-8f8d-4905-913d-e3afe68f6af5"
+			"b535efee-02af-43d9-88b0-c265adab1385" "b854d72e-cc9b-4850-9c69-b4f5df58f682"
+			"b934975a-66f4-4ca3-ba52-ad71d1bafe07" "bc46180f-0c76-416b-b4c5-e3ff975220e0"
 			"bd047f56-3a56-49d1-82f3-3dcb1a555cdc" "c0f45512-8a70-4988-ab6e-3a19478cbb68"
 			"c2a9b123-08d4-446a-a097-11fa21a0a78a" "c86fe127-15d7-4ef1-82e2-80c9bd4060aa"
 			"cac1d273-323e-4f36-a812-d4cc84dd048c" "cb15c119-b72c-4cff-9d10-a7d6a79110ca"

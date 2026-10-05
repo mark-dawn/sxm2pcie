@@ -5,4 +5,5 @@
 	(lib (name "Sensors_Energy") (type "KiCad") (uri "${KIPRJMOD}/lib/Sensors_Energy.kicad_sym") (options "") (descr ""))
 	(lib (name "Connector_Amphenol_MEG-Array") (type "KiCad") (uri "${KIPRJMOD}/lib/Connector_Amphenol_MEG-Array.kicad_sym") (options "") (descr ""))
 	(lib (name "74xGxx_mod") (type "KiCad") (uri "${KIPRJMOD}/lib/74xGxx.kicad_sym") (options "") (descr ""))
+	(lib (name "Connector_Amphenol_SlimSAS-Ultraport") (type "KiCad") (uri "${KIPRJMOD}/lib/Connector_Amphenol_SlimSAS-Ultraport.kicad_sym") (options "") (descr ""))
 )
