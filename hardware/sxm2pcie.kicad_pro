@@ -2435,7 +2435,7 @@
         "uuid": "7736022a-ad1f-429f-9204-0148684ab97d"
       }
     ],
-    "used_designators": "#FLG2,#PWR24-29,R15-17,D1,C1-37,C42-45,F1-4,U2-3",
+    "used_designators": "#FLG2,#PWR20,#PWR22,#PWR24-42,R8-9,R15-17,D1,C1-37,C42-45,F1-4,U2-3,J7-12",
     "variants": []
   },
   "sheets": [
@@ -2470,6 +2470,30 @@
     [
       "eb1a58ed-7c43-4961-9791-8ab4a7aec6bc",
       "Power Alarm Integration"
+    ],
+    [
+      "3009b3aa-76dc-42e6-8a8a-4372095e2557",
+      "NvLink on SlimSAS"
+    ],
+    [
+      "0071c5a8-e788-4bcd-94ca-c27a692eb1d5",
+      "NvLink on SlimSAS1"
+    ],
+    [
+      "c1cf881b-d58b-4cde-a9d9-f3782156ae6e",
+      "NvLink on SlimSAS2"
+    ],
+    [
+      "c19ff425-07a3-40f1-be47-d8f7c6b4ab98",
+      "NvLink on SlimSAS3"
+    ],
+    [
+      "ff3a397a-b7a6-4636-b3a0-05d3b672b881",
+      "NvLink on SlimSAS4"
+    ],
+    [
+      "89f38eb7-c72c-4e0a-9070-c59822f2e8f7",
+      "NvLink on SlimSAS5"
     ]
   ],
   "text_variables": {},

@@ -82,7 +82,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "U10A474*"
+		(property "ki_fp_filters" "*U10A474*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

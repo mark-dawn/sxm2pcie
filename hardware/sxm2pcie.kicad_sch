@@ -2046,7 +2046,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wuerth:Wuerth_WR-PHD_61300825721_Standard_2x04_P2.54mm_Vertical"
+		(property "Footprint" "Connector_Wuerth:Wuerth_WR-PHD_610008243021_SMD_2x04_P2.54mm_Vertical"
 			(at 87.63 171.45 0)
 			(hide yes)
 			(show_name no)

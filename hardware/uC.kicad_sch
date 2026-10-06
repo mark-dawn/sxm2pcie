@@ -296,7 +296,7 @@
 	)
 	(text_box "Power alarms integration\nTODO: thnk if we wanna probe on uC the source of alert\n"
 		(exclude_from_sim yes)
-		(at 24.13 70.485 0)
+		(at 22.86 69.215 0)
 		(size 55.88 47.625)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
