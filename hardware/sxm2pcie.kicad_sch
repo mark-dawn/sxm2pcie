@@ -1057,7 +1057,7 @@
 	)
 	(bus
 		(pts
-			(xy 177.8 107.95) (xy 203.2 107.95)
+			(xy 177.8 106.68) (xy 203.2 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1077,7 +1077,7 @@
 	)
 	(bus
 		(pts
-			(xy 177.8 95.25) (xy 203.2 95.25)
+			(xy 177.8 93.98) (xy 203.2 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1227,7 +1227,7 @@
 	)
 	(bus
 		(pts
-			(xy 177.8 102.87) (xy 203.2 102.87)
+			(xy 177.8 101.6) (xy 203.2 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1417,6 +1417,16 @@
 	)
 	(bus
 		(pts
+			(xy 177.8 109.22) (xy 203.2 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b69c574-add1-4457-ae5c-f4b4519420fa")
+	)
+	(bus
+		(pts
 			(xy 68.58 166.37) (xy 68.58 161.29)
 		)
 		(stroke
@@ -1577,7 +1587,7 @@
 	)
 	(bus
 		(pts
-			(xy 177.8 105.41) (xy 203.2 105.41)
+			(xy 177.8 104.14) (xy 203.2 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1587,7 +1597,7 @@
 	)
 	(bus
 		(pts
-			(xy 177.8 97.79) (xy 203.2 97.79)
+			(xy 177.8 96.52) (xy 203.2 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1677,7 +1687,7 @@
 	)
 	(bus
 		(pts
-			(xy 177.8 100.33) (xy 203.2 100.33)
+			(xy 177.8 99.06) (xy 203.2 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1932,7 +1942,7 @@
 		(dnp no)
 		(polyline
 			(pts
-				(xy 182.88 92.71) (xy 182.88 110.49) (xy 198.12 110.49) (xy 198.12 92.71)
+				(xy 182.88 91.44) (xy 182.88 111.76) (xy 198.12 111.76) (xy 198.12 91.44)
 			)
 			(stroke
 				(width 0)
@@ -1947,8 +1957,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 190.5 110.49 180)
-		(fields_autoplaced yes)
+		(at 190.5 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1957,7 +1966,7 @@
 		)
 		(uuid "1854635a-6e59-40c0-821e-2c4676b259f3")
 		(property "Netclass" "HighSpeed_85"
-			(at 191.1985 113.03 0)
+			(at 185.928 116.332 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1968,7 +1977,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -43.18 41.91 0)
+			(at -43.18 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3227,18 +3236,8 @@
 				(justify left top)
 			)
 		)
-		(pin "NVL0{NVL CLK+ CLK-}" bidirectional
-			(at 177.8 95.25 0)
-			(uuid "81aeb218-ee1c-48b0-9b66-4958a1423b6b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "NVL1{NVL}" bidirectional
-			(at 177.8 97.79 0)
+			(at 177.8 96.52 0)
 			(uuid "bd1afb3f-6221-4955-ad2e-c28286820409")
 			(effects
 				(font
@@ -3248,7 +3247,7 @@
 			)
 		)
 		(pin "NVL2{NVL}" bidirectional
-			(at 177.8 100.33 0)
+			(at 177.8 99.06 0)
 			(uuid "1838e69e-322b-4fae-b406-eeac0a821777")
 			(effects
 				(font
@@ -3258,7 +3257,7 @@
 			)
 		)
 		(pin "NVL3{NVL}" bidirectional
-			(at 177.8 102.87 0)
+			(at 177.8 101.6 0)
 			(uuid "95ae7d4e-4ec5-47de-bdd2-224f05d1b1b2")
 			(effects
 				(font
@@ -3268,7 +3267,7 @@
 			)
 		)
 		(pin "NVL4{NVL}" bidirectional
-			(at 177.8 105.41 0)
+			(at 177.8 104.14 0)
 			(uuid "064bf140-e9a3-4927-a275-22bc65017e18")
 			(effects
 				(font
@@ -3278,8 +3277,28 @@
 			)
 		)
 		(pin "NVL5{NVL}" bidirectional
-			(at 177.8 107.95 0)
+			(at 177.8 106.68 0)
 			(uuid "1c50796a-57cc-4971-8623-aff5f26b94bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NVL0{NVL}" bidirectional
+			(at 177.8 93.98 0)
+			(uuid "df550eb3-dcbe-49dd-a4a9-482252fa1428")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{NVCLK+ NVCLK-}" input
+			(at 177.8 109.22 0)
+			(uuid "ff0064d9-74f5-48e2-a025-f2b7a35f343e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3396,6 +3415,16 @@
 		(pin "PWR_{CRIT}" output
 			(at 147.32 38.1 270)
 			(uuid "137f7173-f918-452b-8da4-943239ede7a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENABLE_{5V}" input
+			(at 134.62 38.1 270)
+			(uuid "42f1af8d-2ee5-4410-b78c-a304f66198fa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3585,18 +3614,8 @@
 				(justify left top)
 			)
 		)
-		(pin "NVL0{NVL NVCLK+ NVCLK-}" bidirectional
-			(at 203.2 95.25 180)
-			(uuid "ffee87d8-629b-4549-af35-c5e9e9ee0d6a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "NVL1{NVL}" bidirectional
-			(at 203.2 97.79 180)
+			(at 203.2 96.52 180)
 			(uuid "b0d8a3a6-c233-4f57-81d6-9a8538fbd265")
 			(effects
 				(font
@@ -3606,7 +3625,7 @@
 			)
 		)
 		(pin "NVL2{NVL}" bidirectional
-			(at 203.2 100.33 180)
+			(at 203.2 99.06 180)
 			(uuid "ffb3b85a-3a1c-4809-a79b-50100b26bd05")
 			(effects
 				(font
@@ -3616,7 +3635,7 @@
 			)
 		)
 		(pin "NVL3{NVL}" bidirectional
-			(at 203.2 102.87 180)
+			(at 203.2 101.6 180)
 			(uuid "2330af56-00e4-40b0-906a-73b3b6c1a33e")
 			(effects
 				(font
@@ -3626,7 +3645,7 @@
 			)
 		)
 		(pin "NVL4{NVL}" bidirectional
-			(at 203.2 105.41 180)
+			(at 203.2 104.14 180)
 			(uuid "b8703b54-4390-4751-9590-69aef407da75")
 			(effects
 				(font
@@ -3636,7 +3655,7 @@
 			)
 		)
 		(pin "NVL5{NVL}" bidirectional
-			(at 203.2 107.95 180)
+			(at 203.2 106.68 180)
 			(uuid "db4d02c3-8264-44ca-a39c-d6ff3c1cb28f")
 			(effects
 				(font
@@ -3715,6 +3734,26 @@
 				(justify left)
 			)
 		)
+		(pin "NVL0{NVL}" bidirectional
+			(at 203.2 93.98 180)
+			(uuid "b8faddc1-93a2-4d4f-a2ce-331d2f6c4163")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{NVCLK+ NVCLK-}" output
+			(at 203.2 109.22 180)
+			(uuid "4e7f40d0-44a1-4736-a037-2e3f3fe74363")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d"
@@ -3728,5 +3767,5 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
+	(embedded_fonts yes)
 )

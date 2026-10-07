@@ -8364,24 +8364,6 @@
 					)
 				)
 			)
-			(pin input inverted_clock
-				(at -15.24 25.4 0)
-				(length 3.81)
-				(name "~{NVCLK-}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2E20"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin passive line
 				(at 0 -33.02 90)
 				(length 3.81)
@@ -8489,24 +8471,6 @@
 					)
 				)
 				(number "2E40"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input clock
-				(at -15.24 27.94 0)
-				(length 3.81)
-				(name "NVCLK+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2F20"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9072,7 +9036,7 @@
 		(symbol "SXM2_3_1"
 			(unit_name "NVlink Channel 0")
 			(rectangle
-				(start -11.43 31.75)
+				(start -11.43 25.4)
 				(end 11.43 -29.21)
 				(stroke
 					(width 0)
@@ -15390,6 +15354,67 @@
 			)
 			(text "SXM2\nNVLink Ch5"
 				(at 0 -21.59 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+		)
+		(symbol "SXM2_9_0"
+			(unit_name "NVLink Clock")
+			(pin input inverted_clock
+				(at -8.89 -1.27 0)
+				(length 3.81)
+				(name "~{NVCLK-}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2E20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input clock
+				(at -8.89 1.27 0)
+				(length 3.81)
+				(name "NVCLK+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2F20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "SXM2_9_1"
+			(unit_name "NVLink Clock")
+			(rectangle
+				(start -5.08 3.81)
+				(end 5.08 -8.89)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(text "SXM2\nNVLink Clock"
+				(at 0 -6.604 0)
 				(effects
 					(font
 						(size 1.27 1.27)

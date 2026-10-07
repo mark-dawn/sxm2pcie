@@ -1105,10 +1105,10 @@
 		)
 		(symbol "U10A474_2_0"
 			(unit_name "Sideband")
-			(pin unspecified line
+			(pin output line
 				(at 8.89 10.16 180)
 				(length 2.54)
-				(name "SB7"
+				(name "SB0_Rx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1123,10 +1123,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 8.89 7.62 180)
 				(length 2.54)
-				(name "SB3"
+				(name "SB1_Rx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1141,10 +1141,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 8.89 5.08 180)
 				(length 2.54)
-				(name "SB9"
+				(name "SB2_Rx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1159,10 +1159,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 8.89 2.54 180)
 				(length 2.54)
-				(name "SB4"
+				(name "SB3_Rx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1177,10 +1177,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 8.89 0 180)
 				(length 2.54)
-				(name "SB5"
+				(name "SB4_Rx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1195,10 +1195,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 8.89 -2.54 180)
 				(length 2.54)
-				(name "SB15"
+				(name "SB5_Rx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1213,10 +1213,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 8.89 -5.08 180)
 				(length 2.54)
-				(name "SB11"
+				(name "SB6_Rx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1231,10 +1231,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 8.89 -7.62 180)
 				(length 2.54)
-				(name "SB17"
+				(name "SB7_Rx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1249,10 +1249,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 8.89 -10.16 180)
 				(length 2.54)
-				(name "SB12"
+				(name "SB8_Rx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1267,10 +1267,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 8.89 -12.7 180)
 				(length 2.54)
-				(name "SB13"
+				(name "SB9_Rx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1285,10 +1285,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -8.89 10.16 0)
 				(length 2.54)
-				(name "SB0"
+				(name "SB0_Tx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1303,10 +1303,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -8.89 7.62 0)
 				(length 2.54)
-				(name "SB1"
+				(name "SB1_Tx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1321,10 +1321,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -8.89 5.08 0)
 				(length 2.54)
-				(name "SB8"
+				(name "SB2_Tx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1339,10 +1339,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -8.89 2.54 0)
 				(length 2.54)
-				(name "SB2"
+				(name "SB3_Tx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1357,10 +1357,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -8.89 0 0)
 				(length 2.54)
-				(name "SB6"
+				(name "SB4_Tx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1375,10 +1375,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -8.89 -2.54 0)
 				(length 2.54)
-				(name "SB10"
+				(name "SB5_Tx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1393,10 +1393,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -8.89 -5.08 0)
 				(length 2.54)
-				(name "SB12"
+				(name "SB6_Tx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1411,10 +1411,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -8.89 -7.62 0)
 				(length 2.54)
-				(name "SB16"
+				(name "SB7_Tx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1429,10 +1429,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -8.89 -10.16 0)
 				(length 2.54)
-				(name "SB13"
+				(name "SB8_Tx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1447,10 +1447,10 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -8.89 -12.7 0)
 				(length 2.54)
-				(name "SB14"
+				(name "SB9_Tx"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1470,7 +1470,7 @@
 			(unit_name "Sideband")
 			(rectangle
 				(start -6.35 12.7)
-				(end 6.35 -15.24)
+				(end 6.35 -17.78)
 				(stroke
 					(width 0)
 					(type solid)
@@ -1480,7 +1480,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -17.78 90)
+				(at 0 -20.32 90)
 				(length 2.54)
 				(name "Shield"
 					(effects
@@ -1498,7 +1498,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -17.78 90)
+				(at 0 -20.32 90)
 				(length 2.54)
 				(hide yes)
 				(name "Shield"
@@ -1517,7 +1517,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -17.78 90)
+				(at 0 -20.32 90)
 				(length 2.54)
 				(hide yes)
 				(name "Shield"
@@ -1536,7 +1536,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -17.78 90)
+				(at 0 -20.32 90)
 				(length 2.54)
 				(hide yes)
 				(name "Shield"

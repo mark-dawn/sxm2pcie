@@ -1377,6 +1377,12 @@
       "/GPU_NVLink/NVL5{NVL}": [
         "HighSpeed"
       ],
+      "/IO/NVCLK+": [
+        "HighSpeed_85"
+      ],
+      "/IO/NVCLK-": [
+        "HighSpeed_85"
+      ],
       "/IO/NVL0.NVCLK+": [
         "HighSpeed_85"
       ],
@@ -1576,6 +1582,9 @@
         "HighSpeed"
       ],
       "/IO/NVL0{NVL NVCLK+ NVCLK-}": [
+        "HighSpeed_85"
+      ],
+      "/IO/NVL0{NVL}": [
         "HighSpeed_85"
       ],
       "/IO/NVL1.R0+": [
@@ -2073,6 +2082,9 @@
       "/IO/NVL5{NVL}": [
         "HighSpeed_85"
       ],
+      "/IO/{NVCLK+ NVCLK-}": [
+        "HighSpeed_85"
+      ],
       "/NL0.CLK+": [
         "HighSpeed"
       ],
@@ -2435,7 +2447,7 @@
         "uuid": "7736022a-ad1f-429f-9204-0148684ab97d"
       }
     ],
-    "used_designators": "L1,#FLG1-3,#PWR19-22,#PWR24-43,R5-13,R15-19,D1,C1-52,F1-4,U1-4,C?1-4,J7-12",
+    "used_designators": "L1,#FLG1-3,#PWR19-22,#PWR24-49,R5-13,R15-19,D1,C1-52,F1-4,U1-4,C?1-4,J7-12",
     "variants": []
   },
   "sheets": [
@@ -2472,28 +2484,16 @@
       "Power Alarm Integration"
     ],
     [
-      "3009b3aa-76dc-42e6-8a8a-4372095e2557",
-      "NvLink on SlimSAS"
+      "e162a609-a19d-4c77-83ed-218636266cfd",
+      "NvLink on SlimSAS2"
     ],
     [
       "0071c5a8-e788-4bcd-94ca-c27a692eb1d5",
       "NvLink on SlimSAS1"
     ],
     [
-      "c1cf881b-d58b-4cde-a9d9-f3782156ae6e",
-      "NvLink on SlimSAS2"
-    ],
-    [
-      "c19ff425-07a3-40f1-be47-d8f7c6b4ab98",
+      "0938472b-dbee-4a6d-993e-228ac3503435",
       "NvLink on SlimSAS3"
-    ],
-    [
-      "ff3a397a-b7a6-4636-b3a0-05d3b672b881",
-      "NvLink on SlimSAS4"
-    ],
-    [
-      "89f38eb7-c72c-4e0a-9070-c59822f2e8f7",
-      "NvLink on SlimSAS5"
     ]
   ],
   "text_variables": {},

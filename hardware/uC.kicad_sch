@@ -320,8 +320,8 @@
 	)
 	(text_box "Power alarms integration\nTODO: thnk if we wanna probe on uC the source of alert\n"
 		(exclude_from_sim yes)
-		(at 22.86 69.215 0)
-		(size 55.88 47.625)
+		(at 22.86 67.31 0)
+		(size 66.04 57.15)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -337,6 +337,26 @@
 			(justify left top)
 		)
 		(uuid "bedbbd69-4f86-4f57-b29a-bd91a4eb4eb8")
+	)
+	(text_box "uC job:\ncheck power input -> setup power monitor\ncheck GPU presence\nspin up fans\ni2c to GPU -setup power-\nsend clockreq (TODO: check if this is first)\nif power OK\n	enable 5V\n	enable interrupts\n	loop \n		check interrupts -> break\n		i2c INA -> set brake\n		i2c GPU -> set fan -> check TCH -> break?\n		set leds\nsleep\n\nint @lines(thermal, pwr, brake)\n	brake\n	"
+		(exclude_from_sim yes)
+		(at 213.36 115.57 0)
+		(size 38.1 42.4438)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d7d3deaa-ca29-40f5-9471-7f26c781497b")
 	)
 	(junction
 		(at 182.88 132.08)
@@ -1128,7 +1148,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "10f4582e-3f7d-4bc2-8c94-900463576c10")
 		(property "Reference" "#PWR020"
 			(at 182.88 135.89 0)
@@ -1142,7 +1161,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 182.88 127 0)
+			(at 185.42 130.302 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
