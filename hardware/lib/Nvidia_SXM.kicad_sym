@@ -340,7 +340,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 0 -36.83 90)
 				(length 3.81)
 				(name "GND"

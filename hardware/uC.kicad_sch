@@ -149,7 +149,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:GND"
+		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -164,7 +164,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
+				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -174,8 +174,8 @@
 					)
 				)
 			)
-			(property "Value" "GND"
-				(at 0 -3.81 0)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -206,7 +206,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -228,10 +228,34 @@
 					)
 				)
 			)
-			(symbol "GND_0_1"
+			(symbol "+3V3_0_1"
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -242,9 +266,9 @@
 					)
 				)
 			)
-			(symbol "GND_1_1"
+			(symbol "+3V3_1_1"
 				(pin power_in line
-					(at 0 0 270)
+					(at 0 0 90)
 					(length 0)
 					(name ""
 						(effects
@@ -315,28 +339,38 @@
 		(uuid "bedbbd69-4f86-4f57-b29a-bd91a4eb4eb8")
 	)
 	(junction
-		(at 182.88 140.97)
+		(at 182.88 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "57e26863-e8a0-4a2f-b3fe-44fa5638e943")
+		(uuid "dadd0722-5808-4dda-968f-120420e429ee")
 	)
 	(bus_entry
-		(at 171.45 133.35)
+		(at 171.45 143.51)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0b514333-e3be-465d-b2b6-6c9228839e66")
+		(uuid "058d948a-ddd8-4a70-bcfe-f26a25f0b0de")
 	)
 	(bus_entry
-		(at 171.45 130.81)
+		(at 171.45 146.05)
 		(size 2.54 -2.54)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ea4f6ea8-d185-4c75-b180-647771a705fd")
+		(uuid "fb96f9f4-b0bc-43e4-b3ca-964194b7295c")
+	)
+	(wire
+		(pts
+			(xy 185.42 132.08) (xy 182.88 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05475575-715a-4b9d-a385-0ba4ee7725a2")
 	)
 	(wire
 		(pts
@@ -350,6 +384,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 132.08) (xy 182.88 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12830817-38d1-4e20-a11f-137aa2fe437d")
+	)
+	(wire
+		(pts
 			(xy 195.58 88.9) (xy 224.79 88.9)
 		)
 		(stroke
@@ -357,16 +401,6 @@
 			(type default)
 		)
 		(uuid "138bba7b-1d4d-440c-848f-67993c591cb1")
-	)
-	(wire
-		(pts
-			(xy 185.42 140.97) (xy 182.88 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e28de6c-c21c-4759-aac9-cd862ae02bde")
 	)
 	(wire
 		(pts
@@ -400,6 +434,26 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 138.43) (xy 185.42 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e68669a-08b3-42a0-bfc1-721441bbc691")
+	)
+	(wire
+		(pts
+			(xy 180.34 132.08) (xy 180.34 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53b805a8-994b-4a1b-81c9-5285aea6c19e")
+	)
+	(wire
+		(pts
 			(xy 135.89 87.63) (xy 147.32 87.63)
 		)
 		(stroke
@@ -420,13 +474,13 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 140.97) (xy 182.88 140.97)
+			(xy 173.99 140.97) (xy 180.34 140.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5c6f95b8-117b-4c2d-843c-6c68bea59b03")
+		(uuid "61847bab-0026-41ae-8e32-d4f8456844be")
 	)
 	(wire
 		(pts
@@ -450,16 +504,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 128.27) (xy 185.42 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82d62544-ffe3-42a6-891b-2a14e1151120")
-	)
-	(wire
-		(pts
 			(xy 133.35 76.2) (xy 151.13 76.2)
 		)
 		(stroke
@@ -467,16 +511,6 @@
 			(type default)
 		)
 		(uuid "8ae3b016-2a6c-4d08-8d30-cf664052dc21")
-	)
-	(wire
-		(pts
-			(xy 185.42 138.43) (xy 185.42 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98299171-55a7-4bcb-a584-1eaebe38d579")
 	)
 	(wire
 		(pts
@@ -490,16 +524,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 130.81) (xy 180.34 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f9f226f-60fa-40fe-9223-9debc6d09bc0")
-	)
-	(wire
-		(pts
 			(xy 135.89 90.17) (xy 147.32 90.17)
 		)
 		(stroke
@@ -510,7 +534,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 128.27) (xy 185.42 133.35)
+			(xy 185.42 132.08) (xy 185.42 133.35)
 		)
 		(stroke
 			(width 0)
@@ -537,6 +561,16 @@
 			(type default)
 		)
 		(uuid "ad07ac0c-a1e9-4e56-b4f5-8842db8d012f")
+	)
+	(wire
+		(pts
+			(xy 173.99 143.51) (xy 185.42 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc0d610f-8c77-4316-981b-afcb0be07487")
 	)
 	(bus
 		(pts
@@ -597,16 +631,6 @@
 			(type default)
 		)
 		(uuid "f4581026-34b9-4683-b530-904e197a5e02")
-	)
-	(wire
-		(pts
-			(xy 180.34 130.81) (xy 180.34 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fee924e2-d200-4b0e-a6af-6c8b80049ff5")
 	)
 	(table
 		(column_count 3)
@@ -888,24 +912,24 @@
 		)
 	)
 	(label "I2C.CLK"
-		(at 173.99 130.81 0)
+		(at 173.99 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "3d0b6c84-ac77-4171-8670-aa3e2148ff4c")
+		(uuid "58b04142-e51d-4c5e-9b3c-2628758d2c39")
 	)
 	(label "I2C.DATA"
-		(at 173.99 128.27 0)
+		(at 173.99 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "d0232bff-3e1c-4513-ad97-84f29828d8bd")
+		(uuid "70d261fe-1533-408f-bcd6-4f568b837244")
 	)
 	(hierarchical_label "PWM_{fan}"
 		(shape output)
@@ -1095,6 +1119,84 @@
 		(uuid "f34f95ea-3afb-4fee-bd37-13aa8f95297c")
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 182.88 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10f4582e-3f7d-4bc2-8c94-900463576c10")
+		(property "Reference" "#PWR020"
+			(at 182.88 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 182.88 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 182.88 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79eba2b3-0a8f-41c1-b74d-ed71a36de359")
+		)
+		(instances
+			(project "sxm2pcie"
+				(path "/7736022a-ad1f-429f-9204-0148684ab97d/2df06a5b-89aa-49f3-ac3a-fdd54a69e9b5"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 185.42 135.89 0)
 		(unit 1)
@@ -1251,84 +1353,6 @@
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/2df06a5b-89aa-49f3-ac3a-fdd54a69e9b5"
 					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 182.88 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e655ba47-3a83-4b55-ac65-d316df007a94")
-		(property "Reference" "#PWR020"
-			(at 182.88 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 182.88 146.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fb7c1cc8-6f91-461a-8ddd-7f8b764cc420")
-		)
-		(instances
-			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/2df06a5b-89aa-49f3-ac3a-fdd54a69e9b5"
-					(reference "#PWR020")
 					(unit 1)
 				)
 			)
