@@ -22898,7 +22898,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7846f9dd-c51e-44b1-8954-9d3747afbea2")
-		(property "Reference" "C34"
+		(property "Reference" "C37"
 			(at 134.62 40.386 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22962,7 +22962,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
-					(reference "C34")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -23057,7 +23057,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9593584f-eb44-4129-b0f6-361619d8e703")
-		(property "Reference" "C44"
+		(property "Reference" "C40"
 			(at 163.576 41.148 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23069,7 +23069,7 @@
 			)
 		)
 		(property "Value" "100uFT16V"
-			(at 164.084 35.306 0)
+			(at 165.862 39.116 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23121,7 +23121,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
-					(reference "C44")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -25614,7 +25614,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6655072-2056-49e3-ae2c-89462b144dba")
-		(property "Reference" "C45"
+		(property "Reference" "C39"
 			(at 150.876 41.148 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25626,7 +25626,7 @@
 			)
 		)
 		(property "Value" "100uFT16V"
-			(at 151.384 35.306 0)
+			(at 153.162 39.116 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25678,7 +25678,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
-					(reference "C45")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -25777,7 +25777,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d81ac61a-bb15-475b-838c-8250bbe7a47e")
-		(property "Reference" "C46"
+		(property "Reference" "C34"
 			(at 115.57 40.386 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25799,7 +25799,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -25841,7 +25841,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
-					(reference "C46")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -25935,7 +25935,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6d849aa-d1ae-4f0e-9b3c-22f497706131")
-		(property "Reference" "C47"
+		(property "Reference" "C33"
 			(at 109.22 40.386 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25957,7 +25957,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 107.95 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -25999,7 +25999,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
-					(reference "C47")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -26016,7 +26016,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec84357d-da9e-46b9-8e5d-4edcb21cf074")
-		(property "Reference" "C33"
+		(property "Reference" "C38"
 			(at 140.97 40.386 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26080,7 +26080,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
-					(reference "C33")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -26097,7 +26097,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec88b586-4083-443c-aebe-3a84bf405ace")
-		(property "Reference" "C36"
+		(property "Reference" "C35"
 			(at 121.92 40.386 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26161,7 +26161,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
-					(reference "C36")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -26178,7 +26178,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0eb7d57-5683-47e0-aa4d-fec58a37d202")
-		(property "Reference" "C35"
+		(property "Reference" "C36"
 			(at 128.27 40.386 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26242,7 +26242,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
-					(reference "C35")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -26259,7 +26259,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f3f05d93-af60-4ed4-ab50-a44e341828d4")
-		(property "Reference" "C43"
+		(property "Reference" "C41"
 			(at 176.276 41.148 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26271,7 +26271,7 @@
 			)
 		)
 		(property "Value" "100uFT16V"
-			(at 176.784 35.306 0)
+			(at 178.562 39.116 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26323,10 +26323,44 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/87d341c3-e79a-42e7-a71d-26b480335a95"
-					(reference "C43")
+					(reference "C41")
 					(unit 1)
 				)
 			)
+		)
+	)
+	(group "GPU decoupling"
+		(uuid "fbdf89f6-bcda-49c7-b7c1-7436cafed3fe")
+		(members "024a03e3-d56e-4992-85da-3ea0ac461939" "05cac1b9-4dfb-4c2f-828e-f48b9f35917c"
+			"09173e65-b5c9-4706-994a-9e9c0117e852" "09fb18b3-913d-4f46-80bf-e46e80eac2b0"
+			"10e5a90f-be41-4203-8f40-5a61f36ffbdd" "335a2dcb-b003-47d4-ad51-c93fbce4ef0e"
+			"33c1965f-9c2d-45f2-bc6c-2353e9336e64" "3712f9cb-66e6-46f7-816d-5845291e1db1"
+			"38d46664-2215-41b7-bb7e-6ae4e4f6d032" "3a3ccc74-baaa-4c89-83db-45bd8999b981"
+			"3a5aad4a-872b-4883-8d23-beb2ffe71678" "3be5de47-8885-4a4b-82e8-b03d00a9a51c"
+			"44d3fba6-82f7-4f9f-8be6-da90e51563bf" "5110152f-6551-4048-b5a1-29d30f6a4792"
+			"56aebae7-1ba1-4c23-9c85-85bf5d44a574" "64d79818-f3de-446c-ad81-65669d9a3547"
+			"64e2dd1f-b9be-4748-bf26-6a8e13fda9c3" "6ad8fe72-60cc-4f4f-95bc-e9506f73413a"
+			"7846f9dd-c51e-44b1-8954-9d3747afbea2" "7a4a6272-fae2-4cac-bfef-7060fd1057c4"
+			"7dc63a5e-0c65-4448-9233-f5d7e1c6d853" "8125d49f-a769-41a0-83a3-33f3f1c47860"
+			"8cd04012-7eab-472d-9619-97ea0f139639" "8fad527d-6551-447c-b573-00b3cae4a1c5"
+			"928046f2-8107-4bdd-8779-80ed534f2a3c" "94cb704f-a7ba-4192-a8df-a43cad61b2ab"
+			"958f287a-3611-4859-a75c-bd3a437aa078" "9593584f-eb44-4129-b0f6-361619d8e703"
+			"974092cc-a273-466a-b76b-4db1b385490a" "97e1426c-de13-4b49-9189-679e687c5b10"
+			"a2294191-7ba4-4374-ab02-36a25f269f28" "a5bc041f-66e5-42fb-8002-4770bc9dd7d7"
+			"a63d3b52-709e-46a4-841c-dae4ac4977fc" "a6e9c78b-f6b3-4b94-af9b-856fb99f43e8"
+			"aaf37640-6daf-444e-b0ce-d28317a68cc0" "ab22d080-a6ac-4b9b-a25c-4269b173247f"
+			"ab9f47ba-53f6-4ea9-bf6b-0cc5d104e1c5" "b6655072-2056-49e3-ae2c-89462b144dba"
+			"b77e8190-7cca-4848-b383-926db7cdd3ca" "be5e03aa-1690-4198-9d51-a121aaaeedd4"
+			"c0d09a43-f5c5-4bc8-b454-47b4dd669415" "c19c766c-ea55-4471-aa0d-192c581acbe3"
+			"d0481bd6-5f74-4bcb-81de-3a23bbc43247" "d3493ba3-4d06-4b5a-8d85-488799bbfaa0"
+			"d3d5aa2c-c29d-4b7d-97cf-932719c280db" "d81ac61a-bb15-475b-838c-8250bbe7a47e"
+			"d85b178a-ae6c-45fa-a3b2-943cce96adcc" "de3b8b1e-04e5-4b22-9612-d9812da8368a"
+			"defa056b-a99d-4767-ab0d-7e2ec004a3eb" "e300c7ff-3924-4287-81de-296c4c255f65"
+			"e6d849aa-d1ae-4f0e-9b3c-22f497706131" "ec84357d-da9e-46b9-8e5d-4edcb21cf074"
+			"ec88b586-4083-443c-aebe-3a84bf405ace" "ede6d943-5449-4a54-a729-a20401375f71"
+			"f0eb7d57-5683-47e0-aa4d-fec58a37d202" "f3f05d93-af60-4ed4-ab50-a44e341828d4"
+			"f5348621-9800-4eae-a10e-bf44dad12da9" "f8ef8e04-fe64-486b-ae18-1ff8cddb3e66"
+			"fe280b1e-34a6-4894-bf95-bb1376b298b4"
 		)
 	)
 )

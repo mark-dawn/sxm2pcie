@@ -320,162 +320,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "C_Small_3"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.254 1.778 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Small"
-				(at 0.254 -2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "capacitor cap"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Small_3_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_Small_3_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "C_Small_4"
 			(pin_numbers
 				(hide yes)
@@ -34682,12 +34526,6 @@
 		(uuid "3911cd70-194e-4f4b-bcb2-1b5ee1af1762")
 	)
 	(junction
-		(at 95.25 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3a884ba7-a70a-469c-ad78-525626432af6")
-	)
-	(junction
 		(at 85.09 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -34706,7 +34544,7 @@
 		(uuid "483cf1e3-0e12-4845-ab2b-906c042cac30")
 	)
 	(junction
-		(at 102.87 135.89)
+		(at 92.71 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4d19d17a-904c-4b4f-a191-3bf02fb876c7")
@@ -34760,7 +34598,7 @@
 		(uuid "93f1b4ab-af28-4571-8d31-a284a1f8d1ec")
 	)
 	(junction
-		(at 30.48 151.13)
+		(at 33.02 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94e2903b-3ac2-4e49-ba09-96646d65fb0b")
@@ -34772,19 +34610,13 @@
 		(uuid "96a67f83-96b8-47a2-b97b-a681f74eaf7b")
 	)
 	(junction
-		(at 95.25 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "991a1c5e-cc2a-471c-925c-90643277333d")
-	)
-	(junction
 		(at 116.84 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a170207-77df-4426-89e9-fe31eafa177e")
 	)
 	(junction
-		(at 110.49 135.89)
+		(at 100.33 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a2993ea-4215-4455-b756-a2b84ab13fdf")
@@ -34802,7 +34634,7 @@
 		(uuid "9e69287c-3dd6-41d5-9494-7a176ebc38ad")
 	)
 	(junction
-		(at 30.48 135.89)
+		(at 33.02 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a3415ff1-6ff3-444e-805f-e9099aa94c3f")
@@ -34838,7 +34670,7 @@
 		(uuid "b6581e43-72d3-413c-8fe4-b9b53c1b4abd")
 	)
 	(junction
-		(at 102.87 151.13)
+		(at 92.71 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9cf15b5-44d3-44a1-83d9-1422f758cf99")
@@ -34919,7 +34751,7 @@
 	)
 	(polyline
 		(pts
-			(xy 123.19 161.29) (xy 123.19 124.46)
+			(xy 110.49 161.29) (xy 110.49 124.46)
 		)
 		(stroke
 			(width 0)
@@ -34979,17 +34811,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 144.78) (xy 95.25 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0fcadd39-1fdd-4ecc-b7f8-1bbc1b70a650")
-	)
-	(wire
-		(pts
-			(xy 21.59 139.7) (xy 21.59 135.89)
+			(xy 24.13 139.7) (xy 24.13 135.89)
 		)
 		(stroke
 			(width 0)
@@ -35039,7 +34861,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 135.89) (xy 110.49 135.89)
+			(xy 72.39 135.89) (xy 100.33 135.89)
 		)
 		(stroke
 			(width 0)
@@ -35059,7 +34881,7 @@
 	)
 	(polyline
 		(pts
-			(xy 19.05 124.46) (xy 123.19 124.46)
+			(xy 21.59 124.46) (xy 110.49 124.46)
 		)
 		(stroke
 			(width 0)
@@ -35149,7 +34971,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 151.13) (xy 110.49 151.13)
+			(xy 85.09 151.13) (xy 100.33 151.13)
 		)
 		(stroke
 			(width 0)
@@ -35239,7 +35061,7 @@
 	)
 	(polyline
 		(pts
-			(xy 19.05 161.29) (xy 123.19 161.29)
+			(xy 21.59 161.29) (xy 110.49 161.29)
 		)
 		(stroke
 			(width 0)
@@ -35269,7 +35091,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 151.13) (xy 53.34 151.13)
+			(xy 24.13 151.13) (xy 53.34 151.13)
 		)
 		(stroke
 			(width 0)
@@ -35299,7 +35121,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 151.13) (xy 21.59 144.78)
+			(xy 24.13 151.13) (xy 24.13 144.78)
 		)
 		(stroke
 			(width 0)
@@ -35339,7 +35161,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 135.89) (xy 40.64 135.89)
+			(xy 24.13 135.89) (xy 40.64 135.89)
 		)
 		(stroke
 			(width 0)
@@ -35349,7 +35171,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 144.78) (xy 110.49 151.13)
+			(xy 100.33 144.78) (xy 100.33 151.13)
 		)
 		(stroke
 			(width 0)
@@ -35379,7 +35201,7 @@
 	)
 	(polyline
 		(pts
-			(xy 19.05 124.46) (xy 19.05 161.29)
+			(xy 21.59 124.46) (xy 21.59 161.29)
 		)
 		(stroke
 			(width 0)
@@ -35489,16 +35311,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 151.13) (xy 95.25 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77320c9a-f87e-4f19-a5e1-dc6ba1362b39")
-	)
-	(wire
-		(pts
 			(xy 224.79 36.83) (xy 226.06 36.83)
 		)
 		(stroke
@@ -35589,7 +35401,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 139.7) (xy 30.48 135.89)
+			(xy 33.02 139.7) (xy 33.02 135.89)
 		)
 		(stroke
 			(width 0)
@@ -35739,7 +35551,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 144.78) (xy 102.87 151.13)
+			(xy 92.71 144.78) (xy 92.71 151.13)
 		)
 		(stroke
 			(width 0)
@@ -35799,23 +35611,13 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 139.7) (xy 110.49 135.89)
+			(xy 100.33 139.7) (xy 100.33 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b0398927-d8cb-4a09-8057-48cf4f4b04bb")
-	)
-	(wire
-		(pts
-			(xy 95.25 139.7) (xy 95.25 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b51a7902-9f33-4420-ad72-d66c4e360119")
 	)
 	(wire
 		(pts
@@ -35959,7 +35761,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 132.08) (xy 110.49 135.89)
+			(xy 100.33 132.08) (xy 100.33 135.89)
 		)
 		(stroke
 			(width 0)
@@ -36069,7 +35871,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 144.78) (xy 30.48 151.13)
+			(xy 33.02 144.78) (xy 33.02 151.13)
 		)
 		(stroke
 			(width 0)
@@ -36159,7 +35961,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 139.7) (xy 102.87 135.89)
+			(xy 92.71 139.7) (xy 92.71 135.89)
 		)
 		(stroke
 			(width 0)
@@ -36336,7 +36138,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06a058c8-925e-4fb8-9d0b-505c3a4dab4e")
-		(property "Reference" "C42"
+		(property "Reference" "C47"
 			(at 75.438 138.176 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36358,7 +36160,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 74.93 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -36400,7 +36202,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
-					(reference "C42")
+					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -37179,7 +36981,7 @@
 	(symbol
 		(lib_name "C_Small_4")
 		(lib_id "Device:C_Small")
-		(at 21.59 142.24 0)
+		(at 24.13 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37189,7 +36991,7 @@
 		(dnp no)
 		(uuid "5698ec82-ee56-4a8e-9e46-fe4262f859bf")
 		(property "Reference" "C48"
-			(at 22.098 140.716 0)
+			(at 24.638 140.716 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37199,8 +37001,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Small"
-			(at 22.098 144.018 0)
+		(property "Value" "100n 50V"
+			(at 24.638 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37210,8 +37012,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 21.59 142.24 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 24.13 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37222,7 +37024,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 142.24 0)
+			(at 24.13 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37233,7 +37035,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 21.59 152.4 0)
+			(at 24.13 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37519,7 +37321,7 @@
 	(symbol
 		(lib_name "C_Small_6")
 		(lib_id "Device:C_Small")
-		(at 110.49 142.24 0)
+		(at 100.33 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37528,8 +37330,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79640d69-363e-4ecd-bf39-a9b2cbedcbde")
-		(property "Reference" "C52"
-			(at 110.998 140.716 0)
+		(property "Reference" "C51"
+			(at 100.838 140.716 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37539,8 +37341,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Small"
-			(at 110.998 144.018 0)
+		(property "Value" "100n 15V"
+			(at 100.838 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37550,8 +37352,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 110.49 142.24 0)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 100.33 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37562,7 +37364,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 142.24 0)
+			(at 100.33 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37573,7 +37375,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 110.49 152.4 0)
+			(at 100.33 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37592,7 +37394,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
-					(reference "C52")
+					(reference "C51")
 					(unit 1)
 				)
 			)
@@ -37601,7 +37403,7 @@
 	(symbol
 		(lib_name "C_Small_1")
 		(lib_id "Device:C_Small")
-		(at 102.87 142.24 0)
+		(at 92.71 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37610,8 +37412,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f84979e-545f-4dd4-8299-a4358d4bf2d6")
-		(property "Reference" "C51"
-			(at 103.378 140.716 0)
+		(property "Reference" "C50"
+			(at 93.218 140.716 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37621,8 +37423,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Small"
-			(at 103.378 144.018 0)
+		(property "Value" "50u 15V"
+			(at 93.218 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37632,8 +37434,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 102.87 142.24 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 92.71 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37644,7 +37446,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 142.24 0)
+			(at 92.71 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37655,7 +37457,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 102.87 152.4 0)
+			(at 92.71 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37674,7 +37476,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
-					(reference "C51")
+					(reference "C50")
 					(unit 1)
 				)
 			)
@@ -37925,7 +37727,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 110.49 132.08 0)
+		(at 100.33 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37936,7 +37738,7 @@
 		(fields_autoplaced yes)
 		(uuid "95c1b6b7-20bd-4e09-bb04-e100cf87f86e")
 		(property "Reference" "#PWR030"
-			(at 110.49 135.89 0)
+			(at 100.33 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37947,7 +37749,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 110.49 127 0)
+			(at 100.33 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37957,7 +37759,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.49 132.08 0)
+			(at 100.33 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37968,7 +37770,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 132.08 0)
+			(at 100.33 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37979,7 +37781,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 110.49 132.08 0)
+			(at 100.33 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38242,7 +38044,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 110.49 135.89 270)
+		(at 100.33 135.89 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -38252,7 +38054,7 @@
 		(dnp no)
 		(uuid "b6b34633-cb37-4d59-ac70-d592ec4b9104")
 		(property "Reference" "#FLG02"
-			(at 112.395 135.89 0)
+			(at 102.235 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38263,7 +38065,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 114.554 133.604 0)
+			(at 104.394 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38274,7 +38076,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.49 135.89 0)
+			(at 100.33 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38285,7 +38087,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 135.89 0)
+			(at 100.33 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38296,7 +38098,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 110.49 135.89 0)
+			(at 100.33 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38407,7 +38209,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d88d6a5b-174b-4313-bac7-d3454123d230")
-		(property "Reference" "C37"
+		(property "Reference" "C42"
 			(at 102.108 74.168 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38471,7 +38273,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
-					(reference "C37")
+					(reference "C42")
 					(unit 1)
 				)
 			)
@@ -38551,88 +38353,6 @@
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
 					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "C_Small_3")
-		(lib_id "Device:C_Small")
-		(at 95.25 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ddc87aa8-ecc0-436a-88cd-b6c08abea30c")
-		(property "Reference" "C50"
-			(at 95.758 140.716 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C_Small"
-			(at 95.758 144.018 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 95.25 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 95.25 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 95.25 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7c899459-77d6-455b-9b48-c210cc620d83")
-		)
-		(pin "2"
-			(uuid "b0b9b853-abda-40ee-ad7b-41ac4bcc3f96")
-		)
-		(instances
-			(project "sxm2pcie"
-				(path "/7736022a-ad1f-429f-9204-0148684ab97d/48b3b814-7d4a-41af-9350-c3d2f6b6fb9d"
-					(reference "C50")
 					(unit 1)
 				)
 			)
@@ -38719,7 +38439,7 @@
 	(symbol
 		(lib_name "C_Small_5")
 		(lib_id "Device:C_Small")
-		(at 30.48 142.24 0)
+		(at 33.02 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -38729,7 +38449,7 @@
 		(dnp no)
 		(uuid "e90ae1fa-605f-4c71-9d34-54c43bf36643")
 		(property "Reference" "C49"
-			(at 30.988 140.716 0)
+			(at 33.528 140.716 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38739,8 +38459,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Small"
-			(at 30.988 144.018 0)
+		(property "Value" "5u 50V"
+			(at 33.528 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38750,8 +38470,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 30.48 142.24 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 33.02 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38762,7 +38482,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 142.24 0)
+			(at 33.02 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38773,7 +38493,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 30.48 152.4 0)
+			(at 33.02 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39044,12 +38764,11 @@
 		(uuid "ea34328e-11e0-4e34-bcb1-cf4465931a25")
 		(members "02ea0a69-e85e-452d-b1dd-4009e8d86737" "06a058c8-925e-4fb8-9d0b-505c3a4dab4e"
 			"09677791-d4fa-415b-814a-81381fd6514d" "0d0ab00d-0f3d-489d-9b08-ca0f55972cd3"
-			"0fcadd39-1fdd-4ecc-b7f8-1bbc1b70a650" "10469ef7-6039-4a20-806c-ad2e5c299ca3"
-			"1f431d67-7f27-40df-a2e2-d7ca50259457" "20462c58-c919-486d-855d-f7b9414c3cf7"
-			"23266729-598c-4e35-9281-4db20ba32aaf" "24085c07-9466-4fe5-aff3-0d63641668cc"
-			"26009a55-cd97-47d7-a5e1-4e8b058f77a2" "2b69bbf3-8bff-47d4-9108-5d3721d29520"
-			"3195966d-fcac-4427-ba7a-ac6935880fc1" "326f6521-1497-4d56-b560-e0211c55acfa"
-			"3a884ba7-a70a-469c-ad78-525626432af6" "3bf2001d-5ca1-4d4d-8744-60fdf6873bc1"
+			"10469ef7-6039-4a20-806c-ad2e5c299ca3" "1f431d67-7f27-40df-a2e2-d7ca50259457"
+			"20462c58-c919-486d-855d-f7b9414c3cf7" "23266729-598c-4e35-9281-4db20ba32aaf"
+			"24085c07-9466-4fe5-aff3-0d63641668cc" "26009a55-cd97-47d7-a5e1-4e8b058f77a2"
+			"2b69bbf3-8bff-47d4-9108-5d3721d29520" "3195966d-fcac-4427-ba7a-ac6935880fc1"
+			"326f6521-1497-4d56-b560-e0211c55acfa" "3bf2001d-5ca1-4d4d-8744-60fdf6873bc1"
 			"3c0db479-723b-456c-85c5-ef18ea17b7a0" "3e9f9a94-7c6f-4c5f-a6d6-1dca35d55136"
 			"3eb59436-e6be-4b57-b15a-3e08b826e936" "41f11d39-aef0-4bb4-b79b-162b4ed79721"
 			"4bbaaabc-e88a-4034-b1d3-e884b3329bee" "4d19d17a-904c-4b4f-a191-3bf02fb876c7"
@@ -39058,20 +38777,18 @@
 			"5698ec82-ee56-4a8e-9e46-fe4262f859bf" "56cad446-ce36-4d35-85a4-00feb56fc693"
 			"5b129bce-12c5-4dcb-917e-c91802249f1a" "5b563906-0d44-4f8c-90bd-326b7b5fc1bf"
 			"64b58f78-3e1e-4286-941e-0c9301105628" "6a47bacb-748c-4993-8e0d-bca292f57fe7"
-			"71fd2686-4657-4f6a-8514-ba42007cfe62" "77320c9a-f87e-4f19-a5e1-dc6ba1362b39"
-			"795d171f-3a78-4ec0-a8ab-7531b5c2c615" "79640d69-363e-4ecd-bf39-a9b2cbedcbde"
-			"7f84979e-545f-4dd4-8299-a4358d4bf2d6" "8d430be6-6b42-460c-8cad-f30ef287600d"
-			"8de7aef2-1351-4de3-a2c0-0a62154b5913" "91301ba8-2b4a-4808-8fe6-8b24ce3586ff"
-			"94e2903b-3ac2-4e49-ba09-96646d65fb0b" "95c1b6b7-20bd-4e09-bb04-e100cf87f86e"
-			"991a1c5e-cc2a-471c-925c-90643277333d" "9a1fd719-47a4-4ffb-b006-042bfd290606"
+			"71fd2686-4657-4f6a-8514-ba42007cfe62" "795d171f-3a78-4ec0-a8ab-7531b5c2c615"
+			"79640d69-363e-4ecd-bf39-a9b2cbedcbde" "7f84979e-545f-4dd4-8299-a4358d4bf2d6"
+			"8d430be6-6b42-460c-8cad-f30ef287600d" "8de7aef2-1351-4de3-a2c0-0a62154b5913"
+			"91301ba8-2b4a-4808-8fe6-8b24ce3586ff" "94e2903b-3ac2-4e49-ba09-96646d65fb0b"
+			"95c1b6b7-20bd-4e09-bb04-e100cf87f86e" "9a1fd719-47a4-4ffb-b006-042bfd290606"
 			"9a2993ea-4215-4455-b756-a2b84ab13fdf" "9e38b7e2-992b-4851-99f3-2f47fd824fac"
 			"a3415ff1-6ff3-444e-805f-e9099aa94c3f" "aa080556-97c6-47e4-b4a3-c33eba3ec530"
 			"af5e3c21-d374-46eb-9ea1-660d65fc90a8" "afae7431-8cef-4be6-9bd9-1cde86760092"
-			"b0398927-d8cb-4a09-8057-48cf4f4b04bb" "b51a7902-9f33-4420-ad72-d66c4e360119"
-			"b5bd2a3d-3bb9-440a-adb8-8e2d495a4c12" "b6b34633-cb37-4d59-ac70-d592ec4b9104"
-			"b9cf15b5-44d3-44a1-83d9-1422f758cf99" "c6dcb2cb-6a63-4373-978c-4018e02a53da"
-			"d25e5e04-d1b8-4b92-a4c6-557d45340b01" "da83e0cf-566e-43a5-ad6d-b82ae5356aee"
-			"ddc87aa8-ecc0-436a-88cd-b6c08abea30c" "e0c9e6f5-c84b-4367-91e6-8264ee107f71"
+			"b0398927-d8cb-4a09-8057-48cf4f4b04bb" "b5bd2a3d-3bb9-440a-adb8-8e2d495a4c12"
+			"b6b34633-cb37-4d59-ac70-d592ec4b9104" "b9cf15b5-44d3-44a1-83d9-1422f758cf99"
+			"c6dcb2cb-6a63-4373-978c-4018e02a53da" "d25e5e04-d1b8-4b92-a4c6-557d45340b01"
+			"da83e0cf-566e-43a5-ad6d-b82ae5356aee" "e0c9e6f5-c84b-4367-91e6-8264ee107f71"
 			"e4da369f-df75-4f3e-8a78-c65fa2a728be" "e90ae1fa-605f-4c71-9d34-54c43bf36643"
 			"f0d0a495-8b2d-4ddc-86ad-7747f3584f86" "f1c34099-1d47-4b49-abc6-aa0976909db8"
 			"f1dd6a51-937a-4e88-b523-08c3accc471a" "f29123de-b7ef-4ddd-8dd2-cf0b7ba4ac70"

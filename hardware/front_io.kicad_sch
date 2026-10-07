@@ -2459,7 +2459,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "14ff1857-9e2b-4d80-92ef-9ea43a4449cb")
-		(property "Reference" "C40"
+		(property "Reference" "C45"
 			(at 92.456 81.788 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2523,7 +2523,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2"
-					(reference "C40")
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -3229,7 +3229,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa0ffd59-de49-4b87-aa29-211d7556f3e2")
-		(property "Reference" "C38"
+		(property "Reference" "C44"
 			(at 105.156 43.688 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3293,7 +3293,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2"
-					(reference "C38")
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -3388,7 +3388,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de1fc2ff-6f9f-43b0-be73-d9a4bb09b630")
-		(property "Reference" "C41"
+		(property "Reference" "C46"
 			(at 105.156 81.788 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3452,7 +3452,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2"
-					(reference "C41")
+					(reference "C46")
 					(unit 1)
 				)
 			)
@@ -3551,7 +3551,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f077d049-521c-40b8-8014-3e010a0418dc")
-		(property "Reference" "C39"
+		(property "Reference" "C43"
 			(at 92.456 43.688 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3615,7 +3615,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2"
-					(reference "C39")
+					(reference "C43")
 					(unit 1)
 				)
 			)
