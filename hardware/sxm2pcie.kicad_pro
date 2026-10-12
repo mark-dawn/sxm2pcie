@@ -504,6 +504,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -580,44 +581,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
-      "/GPU NVLink/NVL0.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU NVLink/NVL0{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU NVLink/NVL1.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU NVLink/NVL1{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU NVLink/NVL2.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU NVLink/NVL2{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU NVLink/NVL3.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU NVLink/NVL3{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU NVLink/NVL4.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU NVLink/NVL4{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU NVLink/NVL5.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU NVLink/NVL5{NVL}": [
-        "HighSpeed"
-      ],
       "/GPU/HRDT0+": [
         "HighSpeed_100"
       ],
@@ -810,528 +775,6 @@
       "/GPU/HTDR9-": [
         "HighSpeed_100"
       ],
-      "/GPU/NVL0.NVCLK+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL0.NVCLK-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL0.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL0{NVL NVCLK+ NVCLK-}": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX0+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX0-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX1+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX1-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX2+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX2-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX3+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX3-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX4+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX4-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX5+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX5-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX6+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX6-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX7+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.RX7-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX0+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX0-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX1+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX1-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX2+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX2-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX3+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX3-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX4+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX4-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX5+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX5-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX6+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX6-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX7+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1.TX7-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL1{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX0+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX0-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX1+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX1-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX2+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX2-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX3+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX3-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX4+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX4-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX5+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX5-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX6+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX6-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX7+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.RX7-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX0+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX0-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX1+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX1-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX2+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX2-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX3+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX3-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX4+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX4-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX5+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX5-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX6+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX6-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX7+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2.TX7-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL2{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX0+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX0-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX1+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX1-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX2+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX2-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX3+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX3-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX4+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX4-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX5+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX5-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX6+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX6-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX7+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.RX7-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX0+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX0-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX1+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX1-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX2+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX2-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX3+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX3-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX4+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX4-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX5+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX5-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX6+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX6-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX7+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3.TX7-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL3{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX0+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX0-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX1+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX1-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX2+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX2-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX3+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX3-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX4+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX4-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX5+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX5-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX6+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX6-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX7+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.RX7-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX0+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX0-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX1+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX1-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX2+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX2-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX3+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX3-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX4+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX4-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX5+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX5-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX6+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX6-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX7+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4.TX7-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL4{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX0+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX0-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX1+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX1-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX2+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX2-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX3+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX3-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX4+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX4-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX5+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX5-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX6+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX6-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX7+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.RX7-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX0+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX0-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX1+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX1-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX2+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX2-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX3+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX3-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX4+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX4-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX5+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX5-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX6+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX6-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX7+": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5.TX7-": [
-        "HighSpeed"
-      ],
-      "/GPU/NVL5{NVL}": [
-        "HighSpeed"
-      ],
       "/GPU/REFCLK+": [
         "HighSpeed_100"
       ],
@@ -1341,52 +784,10 @@
       "/GPU/{PCIE}": [
         "HighSpeed_100"
       ],
-      "/GPU_NVLink/NVL0.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU_NVLink/NVL0{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU_NVLink/NVL1.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU_NVLink/NVL1{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU_NVLink/NVL2.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU_NVLink/NVL2{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU_NVLink/NVL3.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU_NVLink/NVL3{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU_NVLink/NVL4.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU_NVLink/NVL4{NVL}": [
-        "HighSpeed"
-      ],
-      "/GPU_NVLink/NVL5.NVL": [
-        "HighSpeed"
-      ],
-      "/GPU_NVLink/NVL5{NVL}": [
-        "HighSpeed"
-      ],
       "/IO/NVCLK+": [
         "HighSpeed_85"
       ],
       "/IO/NVCLK-": [
-        "HighSpeed_85"
-      ],
-      "/IO/NVL0.NVCLK+": [
-        "HighSpeed_85"
-      ],
-      "/IO/NVL0.NVCLK-": [
         "HighSpeed_85"
       ],
       "/IO/NVL0.R0+": [
@@ -1437,54 +838,6 @@
       "/IO/NVL0.R7-": [
         "HighSpeed_85"
       ],
-      "/IO/NVL0.RX0+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX0-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX1+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX1-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX2+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX2-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX3+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX3-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX4+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX4-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX5+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX5-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX6+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX6-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX7+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.RX7-": [
-        "HighSpeed"
-      ],
       "/IO/NVL0.T0+": [
         "HighSpeed_85"
       ],
@@ -1531,57 +884,6 @@
         "HighSpeed_85"
       ],
       "/IO/NVL0.T7-": [
-        "HighSpeed_85"
-      ],
-      "/IO/NVL0.TX0+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX0-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX1+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX1-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX2+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX2-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX3+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX3-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX4+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX4-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX5+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX5-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX6+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX6-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX7+": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0.TX7-": [
-        "HighSpeed"
-      ],
-      "/IO/NVL0{NVL NVCLK+ NVCLK-}": [
         "HighSpeed_85"
       ],
       "/IO/NVL0{NVL}": [
@@ -2085,30 +1387,6 @@
       "/IO/{NVCLK+ NVCLK-}": [
         "HighSpeed_85"
       ],
-      "/NL0.CLK+": [
-        "HighSpeed"
-      ],
-      "/NL0.CLK-": [
-        "HighSpeed"
-      ],
-      "/NVL0.CLK+": [
-        "HighSpeed_85"
-      ],
-      "/NVL0.CLK-": [
-        "HighSpeed_85"
-      ],
-      "/NVLink/NL0.CLK+": [
-        "HighSpeed"
-      ],
-      "/NVLink/NL0.CLK-": [
-        "HighSpeed"
-      ],
-      "/NVLink/NVL0.CLK+": [
-        "HighSpeed_85"
-      ],
-      "/NVLink/NVL0.CLK-": [
-        "HighSpeed_85"
-      ],
       "/PCIe connection/HR0+": [
         "HighSpeed_100"
       ],
@@ -2204,54 +1482,6 @@
       ],
       "/PCIe connection/HR9-": [
         "HighSpeed_100"
-      ],
-      "/PCIe connection/~{HR0-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR1-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR10-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR11-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR12-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR13-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR14-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR15-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR2-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR3-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR4-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR5-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR6-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR7-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR8-}": [
-        "HighSpeed"
-      ],
-      "/PCIe connection/~{HR9-}": [
-        "HighSpeed"
       ]
     },
     "netclass_patterns": [
@@ -2447,7 +1677,7 @@
         "uuid": "7736022a-ad1f-429f-9204-0148684ab97d"
       }
     ],
-    "used_designators": "L1,#FLG1-3,#PWR19-22,#PWR24-49,R5-13,R15-19,D1,C1-52,F1-4,U1-4,C?1-4,J7-12",
+    "used_designators": "#FLG1-3,#PWR19-22,#PWR24-49,C1-52,C?1-4,D1,F1-4,J7-12,L1,R5-13,R15-19,U1-4",
     "variants": []
   },
   "sheets": [
@@ -2484,7 +1714,7 @@
       "Power Alarm Integration"
     ],
     [
-      "e162a609-a19d-4c77-83ed-218636266cfd",
+      "775bb945-c985-4be6-90e1-9bda5d714def",
       "NvLink on SlimSAS2"
     ],
     [
@@ -2492,7 +1722,7 @@
       "NvLink on SlimSAS1"
     ],
     [
-      "0938472b-dbee-4a6d-993e-228ac3503435",
+      "27aa7530-fd49-4e38-9b92-203e887b4735",
       "NvLink on SlimSAS3"
     ]
   ],
