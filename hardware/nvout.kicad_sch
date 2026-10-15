@@ -4550,7 +4550,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 50.8) (xy 132.08 50.8)
+			(xy 116.84 50.8) (xy 132.08 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5074,7 +5074,7 @@
 	)
 	(hierarchical_label "NVCLK_{plug}"
 		(shape input)
-		(at 115.57 50.8 180)
+		(at 116.84 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)

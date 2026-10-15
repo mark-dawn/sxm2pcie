@@ -784,6 +784,27 @@
       "/GPU/{PCIE}": [
         "HighSpeed_100"
       ],
+      "/IO/Daughterboard Connector/NvL.CLK4+": [
+        "HighSpeed_85"
+      ],
+      "/IO/Daughterboard Connector/NvL.CLK4-": [
+        "HighSpeed_85"
+      ],
+      "/IO/Daughterboard Connector/NvL.CLK5+": [
+        "HighSpeed_85"
+      ],
+      "/IO/Daughterboard Connector/NvL.CLK5-": [
+        "HighSpeed_85"
+      ],
+      "/IO/Daughterboard Connector/NvL.CLK6+": [
+        "HighSpeed_85"
+      ],
+      "/IO/Daughterboard Connector/NvL.CLK6-": [
+        "HighSpeed_85"
+      ],
+      "/IO/Daughterboard Connector/NvL{CLK_{[4..6]}+ CLK_{[4..6]}-}": [
+        "HighSpeed_85"
+      ],
       "/IO/NVCLK+": [
         "HighSpeed_85"
       ],
@@ -1384,6 +1405,42 @@
       "/IO/NVL5{NVL}": [
         "HighSpeed_85"
       ],
+      "/IO/NvOnSAS_{1}.CLK_{in}+": [
+        "HighSpeed_85"
+      ],
+      "/IO/NvOnSAS_{1}.CLK_{in}-": [
+        "HighSpeed_85"
+      ],
+      "/IO/NvOnSAS_{1}.CLK_{out}+": [
+        "HighSpeed_85"
+      ],
+      "/IO/NvOnSAS_{1}.CLK_{out}-": [
+        "HighSpeed_85"
+      ],
+      "/IO/NvOnSAS_{1}{CLK_{in}- CLK_{in}+}": [
+        "HighSpeed_85"
+      ],
+      "/IO/NvOnSAS_{1}{CLK_{out}- CLK_{out}+}": [
+        "HighSpeed_85"
+      ],
+      "/IO/NvOnSAS_{2}.CLK_{out}+": [
+        "HighSpeed_85"
+      ],
+      "/IO/NvOnSAS_{2}.CLK_{out}-": [
+        "HighSpeed_85"
+      ],
+      "/IO/NvOnSAS_{2}{CLK_{out}- CLK_{out}+}": [
+        "HighSpeed_85"
+      ],
+      "/IO/NvOnSAS_{3}.CLK_{out}+": [
+        "HighSpeed_85"
+      ],
+      "/IO/NvOnSAS_{3}.CLK_{out}-": [
+        "HighSpeed_85"
+      ],
+      "/IO/NvOnSAS_{3}{CLK_{out}- CLK_{out}+}": [
+        "HighSpeed_85"
+      ],
       "/IO/{NVCLK+ NVCLK-}": [
         "HighSpeed_85"
       ],
@@ -1724,6 +1781,10 @@
     [
       "27aa7530-fd49-4e38-9b92-203e887b4735",
       "NvLink on SlimSAS3"
+    ],
+    [
+      "5822ef5d-2a1d-4061-88cd-79d89967d7eb",
+      "Daughterboard Connector"
     ]
   ],
   "text_variables": {},

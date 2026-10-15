@@ -1,0 +1,85 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "68e49159-3b3d-453e-ae7e-fd6157b32fab")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "NvL_{6}{NVL}"
+		(shape bidirectional)
+		(at 80.01 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3cf8fbed-65ea-4750-a37d-43787afd6430")
+	)
+	(hierarchical_label "NvL{CLK_{[4..6]}+ CLK_{[4..6]}-}"
+		(shape input)
+		(at 85.09 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5466b9d0-e6c4-4589-86f0-a8b99c23ab55")
+	)
+	(hierarchical_label "~{NVCLKREQ_{6}}"
+		(shape output)
+		(at 171.45 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "85647b24-f826-4186-971c-2733da8bf12a")
+	)
+	(hierarchical_label "~{NVCLKREQ_{4}}"
+		(shape output)
+		(at 171.45 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bba8fc1b-aa64-4187-acd2-7af09d26a492")
+	)
+	(hierarchical_label "NvL_{5}{NVL}"
+		(shape bidirectional)
+		(at 80.01 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bca5f789-33a9-440d-a47c-ed5e014bbcea")
+	)
+	(hierarchical_label "~{NVCLKREQ_{5}}"
+		(shape output)
+		(at 171.45 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c6d40cef-778d-41e0-b4f2-d8ca8b47e260")
+	)
+	(hierarchical_label "NvL_{4}{NVL}"
+		(shape bidirectional)
+		(at 80.01 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fe2620c7-8a9f-434d-a1b8-9c304d70b488")
+	)
+)
