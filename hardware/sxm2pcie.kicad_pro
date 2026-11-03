@@ -1542,6 +1542,12 @@
       ],
       "/PCIe connection/HR9-": [
         "HighSpeed_100"
+      ],
+      "Net-(U5Clocks-CLKIN0+)": [
+        "HighSpeed_100"
+      ],
+      "Net-(U5Clocks-~{CLKIN0-})": [
+        "HighSpeed_100"
       ]
     },
     "netclass_patterns": [

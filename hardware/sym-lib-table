@@ -8,4 +8,5 @@
 	(lib (name "Connector_Amphenol_SlimSAS-Ultraport") (type "KiCad") (uri "${KIPRJMOD}/lib/Connector_Amphenol_SlimSAS-Ultraport.kicad_sym") (options "") (descr ""))
 	(lib (name "Converter_DCDC_TI") (type "KiCad") (uri "${KIPRJMOD}/lib/Converter_DCDC_TI.kicad_sym") (options "") (descr ""))
 	(lib (name "LMKDB12xx") (type "KiCad") (uri "${KIPRJMOD}/lib/LMKDB12xx.kicad_sym") (options "") (descr ""))
+	(lib (name "sctf_crystals") (type "KiCad") (uri "${KIPRJMOD}/lib/sctf_crystals.kicad_sym") (options "") (descr ""))
 )

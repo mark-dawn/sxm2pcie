@@ -1199,7 +1199,7 @@
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:VQFN-48-1EP_6x6mm_P0.4mm_EP4.1x4.1mm_ThermalVias"
-			(at 0 0 0)
+			(at -0.254 -19.558 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1632,7 +1632,7 @@
 		(symbol "LMKDB1208_2_0"
 			(unit_name "Power")
 			(pin power_in line
-				(at 0 12.7 270)
+				(at 0 8.89 270)
 				(length 2.54)
 				(name "VDD"
 					(effects
@@ -1650,7 +1650,7 @@
 				)
 			)
 			(pin power_in line
-				(at -11.43 5.08 0)
+				(at 11.43 2.54 180)
 				(length 2.54)
 				(name "VDDI_{0}"
 					(effects
@@ -1668,7 +1668,7 @@
 				)
 			)
 			(pin power_in line
-				(at -11.43 2.54 0)
+				(at 11.43 0 180)
 				(length 2.54)
 				(name "VDDI_{1}"
 					(effects
@@ -1686,7 +1686,7 @@
 				)
 			)
 			(pin power_in line
-				(at -11.43 -1.27 0)
+				(at -11.43 1.27 0)
 				(length 2.54)
 				(name "VDDO_BANK_{1}"
 					(effects
@@ -1704,7 +1704,7 @@
 				)
 			)
 			(pin power_in line
-				(at -11.43 -1.27 0)
+				(at -11.43 1.27 0)
 				(length 2.54)
 				(hide yes)
 				(name "VDDO_BANK_{1}"
@@ -1723,7 +1723,7 @@
 				)
 			)
 			(pin power_in line
-				(at -11.43 -1.27 0)
+				(at -11.43 1.27 0)
 				(length 2.54)
 				(hide yes)
 				(name "VDDO_BANK_{1}"
@@ -1742,7 +1742,7 @@
 				)
 			)
 			(pin power_in line
-				(at -11.43 -3.81 0)
+				(at -11.43 -1.27 0)
 				(length 2.54)
 				(name "VDDO_BANK_{0}"
 					(effects
@@ -1760,7 +1760,7 @@
 				)
 			)
 			(pin power_in line
-				(at 11.43 0 180)
+				(at 11.43 -3.81 180)
 				(length 2.54)
 				(name "VDDA"
 					(effects
@@ -1778,7 +1778,7 @@
 				)
 			)
 			(pin power_in line
-				(at -11.43 -3.81 0)
+				(at -11.43 -1.27 0)
 				(length 2.54)
 				(hide yes)
 				(name "VDDO_BANK_{0}"
@@ -1797,7 +1797,7 @@
 				)
 			)
 			(pin power_in line
-				(at -11.43 -3.81 0)
+				(at -11.43 -1.27 0)
 				(length 2.54)
 				(hide yes)
 				(name "VDDO_BANK_{0}"
@@ -1816,7 +1816,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -12.7 90)
+				(at 0 -10.16 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -1834,7 +1834,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -12.7 90)
+				(at 0 -10.16 90)
 				(length 2.54)
 				(hide yes)
 				(name "GND"
@@ -1856,8 +1856,8 @@
 		(symbol "LMKDB1208_2_1"
 			(unit_name "Power")
 			(rectangle
-				(start -8.89 10.16)
-				(end 8.89 -10.16)
+				(start -8.89 6.35)
+				(end 8.89 -7.62)
 				(stroke
 					(width 0)
 					(type solid)
