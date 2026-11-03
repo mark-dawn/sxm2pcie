@@ -5106,7 +5106,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "022dad58-c3b0-4638-9d1f-02c0d82679cd")
-		(property "Reference" "J?"
+		(property "Reference" "J7"
 			(at 68.58 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5400,11 +5400,11 @@
 					(unit 1)
 				)
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2/27aa7530-fd49-4e38-9b92-203e887b4735"
-					(reference "J?")
+					(reference "J9")
 					(unit 1)
 				)
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2/775bb945-c985-4be6-90e1-9bda5d714def"
-					(reference "J?")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -5422,7 +5422,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "310524e3-7939-4f0b-8f97-78322a1fc75d")
-		(property "Reference" "R?"
+		(property "Reference" "R21"
 			(at 160.02 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5486,15 +5486,15 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2/0071c5a8-e788-4bcd-94ca-c27a692eb1d5"
-					(reference "R?")
+					(reference "R23")
 					(unit 1)
 				)
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2/27aa7530-fd49-4e38-9b92-203e887b4735"
-					(reference "R?")
+					(reference "R25")
 					(unit 1)
 				)
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2/775bb945-c985-4be6-90e1-9bda5d714def"
-					(reference "R?")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -5598,7 +5598,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6bad5dfd-5c08-4458-a408-00b22b819f14")
-		(property "Reference" "R?"
+		(property "Reference" "R20"
 			(at 160.02 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5662,15 +5662,15 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2/0071c5a8-e788-4bcd-94ca-c27a692eb1d5"
-					(reference "R?")
+					(reference "R22")
 					(unit 1)
 				)
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2/27aa7530-fd49-4e38-9b92-203e887b4735"
-					(reference "R?")
+					(reference "R24")
 					(unit 1)
 				)
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2/775bb945-c985-4be6-90e1-9bda5d714def"
-					(reference "R?")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -5689,7 +5689,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4d01f35-9a16-4698-95fe-569f2929d5cc")
-		(property "Reference" "J?"
+		(property "Reference" "J7"
 			(at 140.97 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5983,11 +5983,11 @@
 					(unit 2)
 				)
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2/27aa7530-fd49-4e38-9b92-203e887b4735"
-					(reference "J?")
+					(reference "J9")
 					(unit 2)
 				)
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2/775bb945-c985-4be6-90e1-9bda5d714def"
-					(reference "J?")
+					(reference "J7")
 					(unit 2)
 				)
 			)

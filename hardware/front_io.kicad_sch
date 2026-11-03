@@ -5411,7 +5411,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15077c53-b5e5-409a-b29d-f511f194c260")
-		(property "Reference" "U?"
+		(property "Reference" "U5"
 			(at 147.32 174.8023 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5614,7 +5614,7 @@
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2"
-					(reference "U?")
+					(reference "U5")
 					(unit 2)
 				)
 			)
@@ -6243,7 +6243,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "956b0d87-d61f-4ffd-a1b6-dfb2c1ab8a11")
-		(property "Reference" "U?"
+		(property "Reference" "U5"
 			(at 207.01 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6297,156 +6297,156 @@
 			)
 		)
 		(pin "20"
-			(uuid "e3a8b8c5-6fa9-48e2-8c3e-d887e02ed532")
+			(uuid "e3a8b8c5-6fa9-48e2-8c3e-d887e02ed533")
 		)
 		(pin "37"
-			(uuid "a5f3f2b7-4b96-42eb-900f-cd802b184df0")
+			(uuid "a5f3f2b7-4b96-42eb-900f-cd802b184df1")
 		)
 		(pin "38"
-			(uuid "06409867-cfb9-4c5b-a23a-ba42287a4b1a")
+			(uuid "06409867-cfb9-4c5b-a23a-ba42287a4b1b")
 		)
 		(pin "18"
-			(uuid "9efa3e4b-143f-406c-a8c5-53ccbfdd9166")
+			(uuid "9efa3e4b-143f-406c-a8c5-53ccbfdd9167")
 		)
 		(pin "32"
-			(uuid "5228e78c-92e7-460f-8052-2e19afd69e2d")
+			(uuid "5228e78c-92e7-460f-8052-2e19afd69e2e")
 		)
 		(pin "24"
-			(uuid "cc5eec01-9ece-4676-8422-203f1cc14a71")
+			(uuid "cc5eec01-9ece-4676-8422-203f1cc14a72")
 		)
 		(pin "27"
-			(uuid "e95df867-495d-416d-a9c1-d3d3dd3063ca")
+			(uuid "e95df867-495d-416d-a9c1-d3d3dd3063cb")
 		)
 		(pin "33"
-			(uuid "b42aa3fd-f789-48af-81e8-58aa2d1cfe0a")
+			(uuid "b42aa3fd-f789-48af-81e8-58aa2d1cfe0b")
 		)
 		(pin "17"
-			(uuid "05af5ce3-790b-41a4-be08-2a6766d5d7ed")
+			(uuid "05af5ce3-790b-41a4-be08-2a6766d5d7ee")
 		)
 		(pin "26"
-			(uuid "675d3a7b-67b1-4df8-bab1-444562fcada6")
+			(uuid "675d3a7b-67b1-4df8-bab1-444562fcada7")
 		)
 		(pin "14"
-			(uuid "7f474ba0-e1ae-4696-a888-b87e020e0c5f")
+			(uuid "7f474ba0-e1ae-4696-a888-b87e020e0c60")
 		)
 		(pin "23"
-			(uuid "03aff9ce-fe87-432b-b17c-492c69529164")
+			(uuid "03aff9ce-fe87-432b-b17c-492c69529165")
 		)
 		(pin "8"
-			(uuid "3545fe91-3ae0-4381-81b3-a0b04d5b3a63")
+			(uuid "3545fe91-3ae0-4381-81b3-a0b04d5b3a64")
 		)
 		(pin "5"
-			(uuid "8fd6bf9f-d829-4bce-b19d-825c5dbe16a5")
+			(uuid "8fd6bf9f-d829-4bce-b19d-825c5dbe16a6")
 		)
 		(pin "10"
-			(uuid "0a5ccb49-a654-4462-9ec3-938b6c861064")
+			(uuid "0a5ccb49-a654-4462-9ec3-938b6c861065")
 		)
 		(pin "15"
-			(uuid "2f84530e-a28d-4699-8fa0-c065b0ccea1d")
+			(uuid "2f84530e-a28d-4699-8fa0-c065b0ccea1e")
 		)
 		(pin "22"
-			(uuid "bf9b0551-e019-44f0-8cc1-450c087bba4d")
+			(uuid "bf9b0551-e019-44f0-8cc1-450c087bba4e")
 		)
 		(pin "11"
-			(uuid "36bca2ea-37d4-47f3-8580-24a1d23a0897")
+			(uuid "36bca2ea-37d4-47f3-8580-24a1d23a0898")
 		)
 		(pin "19"
-			(uuid "c9a6a946-ee68-43d6-93fe-7a67d7cb9acb")
+			(uuid "c9a6a946-ee68-43d6-93fe-7a67d7cb9acc")
 		)
 		(pin "16"
-			(uuid "5d53ef40-1a7b-4955-b16a-6389e86a2bac")
+			(uuid "5d53ef40-1a7b-4955-b16a-6389e86a2bad")
 		)
 		(pin "7"
-			(uuid "3032d616-6a3e-4ef8-8c07-5c8010058043")
+			(uuid "3032d616-6a3e-4ef8-8c07-5c8010058044")
 		)
 		(pin "4"
-			(uuid "0f539604-b11d-4fc8-94e1-e7d1e3850b9c")
+			(uuid "0f539604-b11d-4fc8-94e1-e7d1e3850b9d")
 		)
 		(pin "40"
-			(uuid "c1d5fb0a-3a5d-47ed-85e3-649556e30b06")
+			(uuid "c1d5fb0a-3a5d-47ed-85e3-649556e30b07")
 		)
 		(pin "1"
-			(uuid "09a5417a-864c-4728-a9c0-48f36177a2a8")
+			(uuid "09a5417a-864c-4728-a9c0-48f36177a2a9")
 		)
 		(pin "49"
-			(uuid "c37f58e2-c3ed-428a-87bc-49d523da024e")
+			(uuid "c37f58e2-c3ed-428a-87bc-49d523da024f")
 		)
 		(pin "48"
-			(uuid "941ce763-3a4b-4f72-ab3f-c6fb2546f466")
+			(uuid "941ce763-3a4b-4f72-ab3f-c6fb2546f467")
 		)
 		(pin "47"
-			(uuid "2cbefdae-f5de-4fe0-9f89-49ad5ecc1530")
+			(uuid "2cbefdae-f5de-4fe0-9f89-49ad5ecc1531")
 		)
 		(pin "39"
-			(uuid "040b5d90-87f0-4cf7-a3a0-b2dab0203c8c")
+			(uuid "040b5d90-87f0-4cf7-a3a0-b2dab0203c8d")
 		)
 		(pin "31"
-			(uuid "d4e2dd7f-2ec1-4e2e-b681-4c679bca5020")
+			(uuid "d4e2dd7f-2ec1-4e2e-b681-4c679bca5021")
 		)
 		(pin "30"
-			(uuid "aa49bdc1-d889-4d11-80cd-23fdbbd88422")
+			(uuid "aa49bdc1-d889-4d11-80cd-23fdbbd88423")
 		)
 		(pin "28"
-			(uuid "b3b30b46-3d0e-4e9b-ad80-a6bb31d1ff21")
+			(uuid "b3b30b46-3d0e-4e9b-ad80-a6bb31d1ff22")
 		)
 		(pin "21"
-			(uuid "90077008-6cac-420c-9443-38a351e332b3")
+			(uuid "90077008-6cac-420c-9443-38a351e332b4")
 		)
 		(pin "13"
-			(uuid "32429c61-a081-49c8-a469-d11776fd421b")
+			(uuid "32429c61-a081-49c8-a469-d11776fd421c")
 		)
 		(pin "12"
-			(uuid "194257c0-3bf5-4b37-bdd4-b160ce1b57ff")
+			(uuid "194257c0-3bf5-4b37-bdd4-b160ce1b5800")
 		)
 		(pin "6"
-			(uuid "c454bed0-11df-4cb8-a903-0dc592f53060")
+			(uuid "c454bed0-11df-4cb8-a903-0dc592f53061")
 		)
 		(pin "2"
-			(uuid "b8971cfa-dd78-4b10-83b0-3a94d19b6bf8")
+			(uuid "b8971cfa-dd78-4b10-83b0-3a94d19b6bf9")
 		)
 		(pin "29"
-			(uuid "ccc032a5-1f45-4296-97b8-2893ab2f732a")
+			(uuid "ccc032a5-1f45-4296-97b8-2893ab2f732b")
 		)
 		(pin "45"
-			(uuid "8d2d75e2-01a3-49e4-9b6a-cbc0c0f9687c")
+			(uuid "8d2d75e2-01a3-49e4-9b6a-cbc0c0f9687d")
 		)
 		(pin "41"
-			(uuid "ef41fcca-a0ff-4309-9b53-0ff11d54b08a")
+			(uuid "ef41fcca-a0ff-4309-9b53-0ff11d54b08b")
 		)
 		(pin "3"
-			(uuid "920bfe33-2a87-4670-89eb-91e87c0b595f")
+			(uuid "920bfe33-2a87-4670-89eb-91e87c0b5960")
 		)
 		(pin "44"
-			(uuid "5dd1c500-6a32-43bb-83de-2e2a17253a44")
+			(uuid "5dd1c500-6a32-43bb-83de-2e2a17253a45")
 		)
 		(pin "43"
-			(uuid "450b2afa-76fc-42db-ab14-fcacded832d5")
+			(uuid "450b2afa-76fc-42db-ab14-fcacded832d6")
 		)
 		(pin "42"
-			(uuid "440890e0-ab59-46f2-85a5-5e8bd97192f5")
+			(uuid "440890e0-ab59-46f2-85a5-5e8bd97192f6")
 		)
 		(pin "36"
-			(uuid "d286d9db-0a70-4c25-997e-04a875d20fd1")
+			(uuid "d286d9db-0a70-4c25-997e-04a875d20fd2")
 		)
 		(pin "35"
-			(uuid "67af496b-9f1e-44c2-af96-e10f98f73ce2")
+			(uuid "67af496b-9f1e-44c2-af96-e10f98f73ce3")
 		)
 		(pin "34"
-			(uuid "301cc35a-2bc5-44bb-869f-20f5849d5d44")
+			(uuid "301cc35a-2bc5-44bb-869f-20f5849d5d45")
 		)
 		(pin "25"
-			(uuid "5ff0619f-2474-4639-a678-c22209cb081d")
+			(uuid "5ff0619f-2474-4639-a678-c22209cb081e")
 		)
 		(pin "46"
-			(uuid "1e7887b7-e158-4f4c-a0c7-5abd99ed2aae")
+			(uuid "1e7887b7-e158-4f4c-a0c7-5abd99ed2aaf")
 		)
 		(pin "9"
-			(uuid "676461e3-dc6e-4059-b73d-9106a3ed8669")
+			(uuid "676461e3-dc6e-4059-b73d-9106a3ed866a")
 		)
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2"
-					(reference "U?")
+					(reference "U5")
 					(unit 3)
 				)
 			)
@@ -6622,7 +6622,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9f8b66b-c18b-446d-aa41-93fbd3d335bc")
-		(property "Reference" "U?"
+		(property "Reference" "U5"
 			(at 152.908 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6676,156 +6676,156 @@
 			)
 		)
 		(pin "20"
-			(uuid "e3a8b8c5-6fa9-48e2-8c3e-d887e02ed532")
+			(uuid "e3a8b8c5-6fa9-48e2-8c3e-d887e02ed534")
 		)
 		(pin "37"
-			(uuid "a5f3f2b7-4b96-42eb-900f-cd802b184df0")
+			(uuid "a5f3f2b7-4b96-42eb-900f-cd802b184df2")
 		)
 		(pin "38"
-			(uuid "06409867-cfb9-4c5b-a23a-ba42287a4b1a")
+			(uuid "06409867-cfb9-4c5b-a23a-ba42287a4b1c")
 		)
 		(pin "18"
-			(uuid "9efa3e4b-143f-406c-a8c5-53ccbfdd9166")
+			(uuid "9efa3e4b-143f-406c-a8c5-53ccbfdd9168")
 		)
 		(pin "32"
-			(uuid "5228e78c-92e7-460f-8052-2e19afd69e2d")
+			(uuid "5228e78c-92e7-460f-8052-2e19afd69e2f")
 		)
 		(pin "24"
-			(uuid "cc5eec01-9ece-4676-8422-203f1cc14a71")
+			(uuid "cc5eec01-9ece-4676-8422-203f1cc14a73")
 		)
 		(pin "27"
-			(uuid "e95df867-495d-416d-a9c1-d3d3dd3063ca")
+			(uuid "e95df867-495d-416d-a9c1-d3d3dd3063cc")
 		)
 		(pin "33"
-			(uuid "b42aa3fd-f789-48af-81e8-58aa2d1cfe0a")
+			(uuid "b42aa3fd-f789-48af-81e8-58aa2d1cfe0c")
 		)
 		(pin "17"
-			(uuid "05af5ce3-790b-41a4-be08-2a6766d5d7ed")
+			(uuid "05af5ce3-790b-41a4-be08-2a6766d5d7ef")
 		)
 		(pin "26"
-			(uuid "675d3a7b-67b1-4df8-bab1-444562fcada6")
+			(uuid "675d3a7b-67b1-4df8-bab1-444562fcada8")
 		)
 		(pin "14"
-			(uuid "7f474ba0-e1ae-4696-a888-b87e020e0c5f")
+			(uuid "7f474ba0-e1ae-4696-a888-b87e020e0c61")
 		)
 		(pin "23"
-			(uuid "03aff9ce-fe87-432b-b17c-492c69529164")
+			(uuid "03aff9ce-fe87-432b-b17c-492c69529166")
 		)
 		(pin "8"
-			(uuid "3545fe91-3ae0-4381-81b3-a0b04d5b3a63")
+			(uuid "3545fe91-3ae0-4381-81b3-a0b04d5b3a65")
 		)
 		(pin "5"
-			(uuid "8fd6bf9f-d829-4bce-b19d-825c5dbe16a5")
+			(uuid "8fd6bf9f-d829-4bce-b19d-825c5dbe16a7")
 		)
 		(pin "10"
-			(uuid "0a5ccb49-a654-4462-9ec3-938b6c861064")
+			(uuid "0a5ccb49-a654-4462-9ec3-938b6c861066")
 		)
 		(pin "15"
-			(uuid "2f84530e-a28d-4699-8fa0-c065b0ccea1d")
+			(uuid "2f84530e-a28d-4699-8fa0-c065b0ccea1f")
 		)
 		(pin "22"
-			(uuid "bf9b0551-e019-44f0-8cc1-450c087bba4d")
+			(uuid "bf9b0551-e019-44f0-8cc1-450c087bba4f")
 		)
 		(pin "11"
-			(uuid "36bca2ea-37d4-47f3-8580-24a1d23a0897")
+			(uuid "36bca2ea-37d4-47f3-8580-24a1d23a0899")
 		)
 		(pin "19"
-			(uuid "c9a6a946-ee68-43d6-93fe-7a67d7cb9acb")
+			(uuid "c9a6a946-ee68-43d6-93fe-7a67d7cb9acd")
 		)
 		(pin "16"
-			(uuid "5d53ef40-1a7b-4955-b16a-6389e86a2bac")
+			(uuid "5d53ef40-1a7b-4955-b16a-6389e86a2bae")
 		)
 		(pin "7"
-			(uuid "3032d616-6a3e-4ef8-8c07-5c8010058043")
+			(uuid "3032d616-6a3e-4ef8-8c07-5c8010058045")
 		)
 		(pin "4"
-			(uuid "0f539604-b11d-4fc8-94e1-e7d1e3850b9c")
+			(uuid "0f539604-b11d-4fc8-94e1-e7d1e3850b9e")
 		)
 		(pin "40"
-			(uuid "c1d5fb0a-3a5d-47ed-85e3-649556e30b06")
+			(uuid "c1d5fb0a-3a5d-47ed-85e3-649556e30b08")
 		)
 		(pin "1"
-			(uuid "09a5417a-864c-4728-a9c0-48f36177a2a8")
+			(uuid "09a5417a-864c-4728-a9c0-48f36177a2aa")
 		)
 		(pin "49"
-			(uuid "c37f58e2-c3ed-428a-87bc-49d523da024e")
+			(uuid "c37f58e2-c3ed-428a-87bc-49d523da0250")
 		)
 		(pin "48"
-			(uuid "941ce763-3a4b-4f72-ab3f-c6fb2546f466")
+			(uuid "941ce763-3a4b-4f72-ab3f-c6fb2546f468")
 		)
 		(pin "47"
-			(uuid "2cbefdae-f5de-4fe0-9f89-49ad5ecc1530")
+			(uuid "2cbefdae-f5de-4fe0-9f89-49ad5ecc1532")
 		)
 		(pin "39"
-			(uuid "040b5d90-87f0-4cf7-a3a0-b2dab0203c8c")
+			(uuid "040b5d90-87f0-4cf7-a3a0-b2dab0203c8e")
 		)
 		(pin "31"
-			(uuid "d4e2dd7f-2ec1-4e2e-b681-4c679bca5020")
+			(uuid "d4e2dd7f-2ec1-4e2e-b681-4c679bca5022")
 		)
 		(pin "30"
-			(uuid "aa49bdc1-d889-4d11-80cd-23fdbbd88422")
+			(uuid "aa49bdc1-d889-4d11-80cd-23fdbbd88424")
 		)
 		(pin "28"
-			(uuid "b3b30b46-3d0e-4e9b-ad80-a6bb31d1ff21")
+			(uuid "b3b30b46-3d0e-4e9b-ad80-a6bb31d1ff23")
 		)
 		(pin "21"
-			(uuid "90077008-6cac-420c-9443-38a351e332b3")
+			(uuid "90077008-6cac-420c-9443-38a351e332b5")
 		)
 		(pin "13"
-			(uuid "32429c61-a081-49c8-a469-d11776fd421b")
+			(uuid "32429c61-a081-49c8-a469-d11776fd421d")
 		)
 		(pin "12"
-			(uuid "194257c0-3bf5-4b37-bdd4-b160ce1b57ff")
+			(uuid "194257c0-3bf5-4b37-bdd4-b160ce1b5801")
 		)
 		(pin "6"
-			(uuid "c454bed0-11df-4cb8-a903-0dc592f53060")
+			(uuid "c454bed0-11df-4cb8-a903-0dc592f53062")
 		)
 		(pin "2"
-			(uuid "b8971cfa-dd78-4b10-83b0-3a94d19b6bf8")
+			(uuid "b8971cfa-dd78-4b10-83b0-3a94d19b6bfa")
 		)
 		(pin "29"
-			(uuid "ccc032a5-1f45-4296-97b8-2893ab2f732a")
+			(uuid "ccc032a5-1f45-4296-97b8-2893ab2f732c")
 		)
 		(pin "45"
-			(uuid "8d2d75e2-01a3-49e4-9b6a-cbc0c0f9687c")
+			(uuid "8d2d75e2-01a3-49e4-9b6a-cbc0c0f9687e")
 		)
 		(pin "41"
-			(uuid "ef41fcca-a0ff-4309-9b53-0ff11d54b08a")
+			(uuid "ef41fcca-a0ff-4309-9b53-0ff11d54b08c")
 		)
 		(pin "3"
-			(uuid "920bfe33-2a87-4670-89eb-91e87c0b595f")
+			(uuid "920bfe33-2a87-4670-89eb-91e87c0b5961")
 		)
 		(pin "44"
-			(uuid "5dd1c500-6a32-43bb-83de-2e2a17253a44")
+			(uuid "5dd1c500-6a32-43bb-83de-2e2a17253a46")
 		)
 		(pin "43"
-			(uuid "450b2afa-76fc-42db-ab14-fcacded832d5")
+			(uuid "450b2afa-76fc-42db-ab14-fcacded832d7")
 		)
 		(pin "42"
-			(uuid "440890e0-ab59-46f2-85a5-5e8bd97192f5")
+			(uuid "440890e0-ab59-46f2-85a5-5e8bd97192f7")
 		)
 		(pin "36"
-			(uuid "d286d9db-0a70-4c25-997e-04a875d20fd1")
+			(uuid "d286d9db-0a70-4c25-997e-04a875d20fd3")
 		)
 		(pin "35"
-			(uuid "67af496b-9f1e-44c2-af96-e10f98f73ce2")
+			(uuid "67af496b-9f1e-44c2-af96-e10f98f73ce4")
 		)
 		(pin "34"
-			(uuid "301cc35a-2bc5-44bb-869f-20f5849d5d44")
+			(uuid "301cc35a-2bc5-44bb-869f-20f5849d5d46")
 		)
 		(pin "25"
-			(uuid "5ff0619f-2474-4639-a678-c22209cb081d")
+			(uuid "5ff0619f-2474-4639-a678-c22209cb081f")
 		)
 		(pin "46"
-			(uuid "1e7887b7-e158-4f4c-a0c7-5abd99ed2aae")
+			(uuid "1e7887b7-e158-4f4c-a0c7-5abd99ed2ab0")
 		)
 		(pin "9"
-			(uuid "676461e3-dc6e-4059-b73d-9106a3ed8669")
+			(uuid "676461e3-dc6e-4059-b73d-9106a3ed866b")
 		)
 		(instances
 			(project "sxm2pcie"
 				(path "/7736022a-ad1f-429f-9204-0148684ab97d/d55b387d-fff6-465a-9f25-d0831717cee2"
-					(reference "U?")
+					(reference "U5")
 					(unit 1)
 				)
 			)
