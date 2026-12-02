@@ -4,6 +4,9 @@
 	(generator_version "10.0")
 	(uuid "603c8815-7da4-4b65-8f7f-d4db0e53bc6c")
 	(paper "A5")
+	(title_block
+		(title "SXM2 Adapter")
+	)
 	(lib_symbols
 		(symbol "74xGxx_mod:SN74LVC1G08"
 			(exclude_from_sim no)

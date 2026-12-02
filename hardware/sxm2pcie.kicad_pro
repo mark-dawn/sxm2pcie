@@ -805,9 +805,6 @@
       "/IO/Daughterboard Connector/NvL.CLK6-": [
         "HighSpeed_85"
       ],
-      "/IO/Daughterboard Connector/NvL{CLK_{[4..6]}+ CLK_{[4..6]}-}": [
-        "HighSpeed_85"
-      ],
       "/IO/NVCLK+": [
         "HighSpeed_85"
       ],
@@ -1423,25 +1420,16 @@
       "/IO/NvOnSAS_{1}{CLK_{in}- CLK_{in}+}": [
         "HighSpeed_85"
       ],
-      "/IO/NvOnSAS_{1}{CLK_{out}- CLK_{out}+}": [
-        "HighSpeed_85"
-      ],
       "/IO/NvOnSAS_{2}.CLK_{out}+": [
         "HighSpeed_85"
       ],
       "/IO/NvOnSAS_{2}.CLK_{out}-": [
         "HighSpeed_85"
       ],
-      "/IO/NvOnSAS_{2}{CLK_{out}- CLK_{out}+}": [
-        "HighSpeed_85"
-      ],
       "/IO/NvOnSAS_{3}.CLK_{out}+": [
         "HighSpeed_85"
       ],
       "/IO/NvOnSAS_{3}.CLK_{out}-": [
-        "HighSpeed_85"
-      ],
-      "/IO/NvOnSAS_{3}{CLK_{out}- CLK_{out}+}": [
         "HighSpeed_85"
       ],
       "/IO/{NVCLK+ NVCLK-}": [
@@ -1543,10 +1531,10 @@
       "/PCIe connection/HR9-": [
         "HighSpeed_100"
       ],
-      "Net-(U5Clocks-CLKIN0+)": [
+      "Net-(OSC1-CLK+)": [
         "HighSpeed_100"
       ],
-      "Net-(U5Clocks-~{CLKIN0-})": [
+      "Net-(OSC1-~{CLK}-)": [
         "HighSpeed_100"
       ]
     },
@@ -1743,7 +1731,7 @@
         "uuid": "7736022a-ad1f-429f-9204-0148684ab97d"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR19-22,#PWR24-49,C1-52,C?1-4,D1,F1-4,J7-12,L1,R5-13,R15-25,U1-5",
+    "used_designators": "#FLG1-3,#PWR19-22,#PWR24-49,C1-59,C?1-4,D1,F1-4,FB1,J7-12,L1,OSC1,R5-13,R15-30,U1-5",
     "variants": []
   },
   "sheets": [

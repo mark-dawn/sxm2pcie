@@ -2289,7 +2289,7 @@
 	)
 	(symbol
 		(lib_id "Nvidia_SXM:PlaceHolder_MEG-Array_84740-202LF")
-		(at 149.86 172.72 0)
+		(at 146.05 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -2300,7 +2300,7 @@
 		(fields_autoplaced yes)
 		(uuid "462ad102-b860-4e78-b04f-63efab5864e1")
 		(property "Reference" "J5"
-			(at 154.94 170.815 0)
+			(at 151.13 170.815 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2311,7 +2311,7 @@
 			)
 		)
 		(property "Value" "MEG-Array® - 84740-202LF 40x10"
-			(at 154.94 173.355 0)
+			(at 151.13 173.355 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2322,7 +2322,7 @@
 			)
 		)
 		(property "Footprint" "Nvidia_SXM:Mock-AMPHENOL_84740-202LF"
-			(at 149.86 172.72 0)
+			(at 146.05 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2333,7 +2333,7 @@
 			)
 		)
 		(property "Datasheet" "file://${KIPRJMOD}/../docs/gs-20-033.pdf"
-			(at 149.86 163.83 0)
+			(at 146.05 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2344,7 +2344,7 @@
 			)
 		)
 		(property "Description" "Placeholder only for pick and place machines"
-			(at 154.94 175.26 0)
+			(at 151.13 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2367,7 +2367,7 @@
 	)
 	(symbol
 		(lib_id "Nvidia_SXM:PlaceHolder_MEG-Array_84740-202LF")
-		(at 149.86 187.96 0)
+		(at 146.05 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -2378,7 +2378,7 @@
 		(fields_autoplaced yes)
 		(uuid "53a02c0f-c50d-4635-95bd-f2e78b38dbbe")
 		(property "Reference" "J6"
-			(at 154.94 186.055 0)
+			(at 151.13 186.055 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2389,7 +2389,7 @@
 			)
 		)
 		(property "Value" "MEG-Array® - 84740-202LF 40x10"
-			(at 154.94 188.595 0)
+			(at 151.13 188.595 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2400,7 +2400,7 @@
 			)
 		)
 		(property "Footprint" "Nvidia_SXM:Mock-AMPHENOL_84740-202LF"
-			(at 149.86 187.96 0)
+			(at 146.05 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2411,7 +2411,7 @@
 			)
 		)
 		(property "Datasheet" "file://${KIPRJMOD}/../docs/gs-20-033.pdf"
-			(at 149.86 179.07 0)
+			(at 146.05 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2422,7 +2422,7 @@
 			)
 		)
 		(property "Description" "Placeholder only for pick and place machines"
-			(at 154.94 190.5 0)
+			(at 151.13 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
